@@ -1,25 +1,25 @@
 # Solbeat — State of the Solana Network
 
-> Generated 2026-11-29T10:37:56Z · zero API keys · Python stdlib + public endpoints
+> Generated 2026-11-29T11:08:31Z · zero API keys · Python stdlib + public endpoints
 
 ## Analyst commentary
 
-Epoch 1100 is 29% complete (~18h remaining), with the cluster processing ~1,120 TPS (1,120 non-vote). Measured slot time is 214ms — live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $368.1K of Real Economic Value over the last 24h ($256/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $69.31 (-2.1% / 24h). Decentralization: Nakamoto coefficient 18, 652 active validators, 0.0% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 1 signal(s) flagged — see Signals below.
+Epoch 1100 is 31% complete (~18h remaining), with the cluster processing ~1,210 TPS (1,210 non-vote). Measured slot time is 214ms — live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $368.6K of Real Economic Value over the last 24h ($256/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $69.76 (-1.3% / 24h). Decentralization: Nakamoto coefficient 18, 652 active validators, 0.0% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 1 signal(s) flagged — see Signals below.
 
 ## Network performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Slot | 475,327,148 |
-| Block height | 453,339,483 |
-| Epoch | 1100 (29.43% complete, ~18.1h left) |
-| TPS (10 min avg) | 1,120 |
-| Non-vote TPS | 1,120 |
-| Slot time (measured) | 213.5 ms |
+| Slot | 475,335,754 |
+| Block height | 453,348,085 |
+| Epoch | 1100 (31.42% complete, ~17.6h left) |
+| TPS (10 min avg) | 1,210 |
+| Non-vote TPS | 1,210 |
+| Slot time (measured) | 213.6 ms |
 | Confirmation time (measured) | 0.21 s |
 | Finality time (measured) | 0.21 s — **Alpenglow active** |
-| Est. daily transactions | 101,144,029 |
+| Est. daily transactions | 99,883,790 |
 | Median priority fee | 0.0 µ-lamports/CU |
 | Avg fee per user tx (24h) | $0.0029 |
 | Node version | 4.4.2 |
@@ -28,17 +28,17 @@ Epoch 1100 is 29% complete (~18h remaining), with the cluster processing ~1,120 
 
 | Metric | Value |
 |---|---|
-| SOL price | $69.31 (-2.1%/24h) |
-| Market cap | $41.1B |
-| **REV (24h)** | **$368.1K** (fees $291.3K + Jito tips $76.8K) |
+| SOL price | $69.76 (-1.3%/24h) |
+| Market cap | $41.3B |
+| **REV (24h)** | **$368.6K** (fees $291.3K + Jito tips $77.3K) |
 | Chain TVL | $4.5B |
 | Stablecoin supply | $13.1B |
-| DEX volume (24h) | $1000.0M (-3.1%/1d) |
+| DEX volume (24h) | $949.9M (-7.9%/1d) |
 | Tokenized equities (xStocks TVL) | n/a |
-| Circulating supply | 592,485,532 SOL |
+| Circulating supply | 592,485,527 SOL |
 | Inflation | 3.54% |
 
-Top DEXs by 24h volume: PumpSwap ($192.1M), BisonFi ($111.4M), Orca DEX ($103.0M), pump.fun ($94.9M), Meteora DLMM ($91.8M)
+Top DEXs by 24h volume: PumpSwap ($192.1M), BisonFi ($111.4M), Orca DEX ($103.0M), Meteora DLMM ($91.8M), pump.fun ($85.5M)
 
 ## Validators
 
@@ -72,18 +72,18 @@ Top DEXs by 24h volume: PumpSwap ($192.1M), BisonFi ($111.4M), Orca DEX ($103.0M
 
 ## Solana Pulse — sentiment (experimental)
 
-**45/100 — Neutral** · composite of keyless signals (not financial advice)
+**43/100 — Neutral** · composite of keyless signals (not financial advice)
 
 | Component | Score |
 |---|---|
-| momentum | 45.1 |
+| momentum | 43.2 |
 ## Ecosystem pulse
 
 | Program | Activity (tx/min, sampled) |
 |---|---|
-| Jupiter v6 | 955 |
-| Raydium AMM v4 | 420 |
-| Orca Whirlpool | 955 |
+| Jupiter v6 | 735 |
+| Raydium AMM v4 | 371 |
+| Orca Whirlpool | 735 |
 | Pump.fun | 1,500 |
 | Tensor | 0 |
 | Magic Eden v2 | 35 |
@@ -94,34 +94,34 @@ Top DEXs by 24h volume: PumpSwap ($192.1M), BisonFi ($111.4M), Orca DEX ($103.0M
 | Binance (hot) | 9,300,003 |
 | Binance (cold) | 66 |
 | OKX (attributed) | 59,502 |
-| Coinbase (hot) | 50,061 |
+| Coinbase (hot) | 50,002 |
 
 ## Upgrades & news
 
-- **SIMD-0525 (slot-time reduction)**: first step (350ms) confirmed ACTIVE — measured slot time 214ms · proposal merged.
+- **SIMD-0525 (slot-time reduction)**: first step (350ms) confirmed ACTIVE — measured slot time 214ms.
 - **Alpenglow (SIMD-0236)**: consensus overhaul (~150ms finality) targeted for activation via Agave v4.3; BLS-key registration at 100.0% of stake.
-- **Agave**: latest release v4.4.2 · running 4.4.2 on the polled node.
+- **Agave**: latest release None · running 4.4.2 on the polled node.
 - **Status page**: All Systems Operational (0 unresolved incidents).
 
 ## Data sources & provenance
 
 | Source | Status | Latency |
 |---|---|---|
-| solana_rpc | OK | 9516 ms |
-| solana_rpc_validators | OK | 239 ms |
-| coingecko | OK | 1719 ms |
-| defillama_tvl | OK | 42 ms |
-| defillama_dex | OK | 1178 ms |
-| defillama_fees | OK | 4761 ms |
-| defillama_stablecoins | OK | 812 ms |
-| defillama_xstocks | FAILED | 839 ms |
-| jito_kobe | OK | 124 ms |
-| stakewiz | OK | 1401 ms |
-| github | OK | 763 ms |
+| solana_rpc | OK | 9142 ms |
+| solana_rpc_validators | OK | 220 ms |
+| coingecko | OK | 1671 ms |
+| defillama_tvl | OK | 45 ms |
+| defillama_dex | OK | 633 ms |
+| defillama_fees | OK | 2161 ms |
+| defillama_stablecoins | OK | 77 ms |
+| defillama_xstocks | FAILED | 30 ms |
+| jito_kobe | OK | 191 ms |
+| stakewiz | OK | 1454 ms |
+| github | FAILED | 6148 ms |
 | solana_com_news | FAILED | 54 ms |
-| sentiment | FAILED | 7069 ms |
-| solana_status_page | OK | 148 ms |
-| solana_rpc_whales | OK | 963 ms |
-| solana_rpc_programs | OK | 1760 ms |
+| sentiment | FAILED | 10745 ms |
+| solana_status_page | OK | 208 ms |
+| solana_rpc_whales | OK | 1084 ms |
+| solana_rpc_programs | OK | 1729 ms |
 
 *REV methodology: chain base+priority fees (DeFiLlama) + Jito MEV tips (Kobe API), following the Blockworks definition. All endpoints keyless.*
