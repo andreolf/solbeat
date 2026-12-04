@@ -1,44 +1,44 @@
 # Solbeat — State of the Solana Network
 
-> Generated 2026-12-04T01:00:19Z · zero API keys · Python stdlib + public endpoints
+> Generated 2026-12-04T01:30:41Z · zero API keys · Python stdlib + public endpoints
 
 ## Analyst commentary
 
-Epoch 1104 is 59% complete (~11h remaining), with the cluster processing ~1,663 TPS (1,663 non-vote). Measured slot time is 215ms — live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $464.0K of Real Economic Value over the last 24h ($322/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $69.12 (-2.5% / 24h). Decentralization: Nakamoto coefficient 18, 639 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 1 signal(s) flagged — see Signals below.
+Epoch 1104 is 61% complete (~10h remaining), with the cluster processing ~2,124 TPS (2,124 non-vote). Measured slot time is 213ms — live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $542.2K of Real Economic Value over the last 24h ($377/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $69.01 (-2.9% / 24h). Decentralization: Nakamoto coefficient 18, 639 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 1 signal(s) flagged — see Signals below.
 
 ## Network performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Slot | 477,181,160 |
-| Block height | 455,191,922 |
-| Epoch | 1104 (58.6% complete, ~10.7h left) |
-| TPS (10 min avg) | 1,663 |
-| Non-vote TPS | 1,663 |
-| Slot time (measured) | 214.8 ms |
-| Confirmation time (measured) | 0.43 s |
-| Finality time (measured) | 0.43 s — **Alpenglow active** |
-| Est. daily transactions | 183,325,134 |
+| Slot | 477,189,710 |
+| Block height | 455,200,464 |
+| Epoch | 1104 (60.58% complete, ~10.1h left) |
+| TPS (10 min avg) | 2,124 |
+| Non-vote TPS | 2,124 |
+| Slot time (measured) | 212.7 ms |
+| Confirmation time (measured) | 0.21 s |
+| Finality time (measured) | 0.21 s — **Alpenglow active** |
+| Est. daily transactions | 179,246,712 |
 | Median priority fee | 0.0 µ-lamports/CU |
-| Avg fee per user tx (24h) | $0.0020 |
+| Avg fee per user tx (24h) | $0.0025 |
 | Node version | 4.4.2 |
 
 ## Economic indicators
 
 | Metric | Value |
 |---|---|
-| SOL price | $69.12 (-2.5%/24h) |
-| Market cap | $41.0B |
-| **REV (24h)** | **$464.0K** (fees $363.6K + Jito tips $100.4K) |
+| SOL price | $69.01 (-2.9%/24h) |
+| Market cap | $40.9B |
+| **REV (24h)** | **$542.2K** (fees $441.0K + Jito tips $101.3K) |
 | Chain TVL | $4.5B |
-| Stablecoin supply | $12.7B |
-| DEX volume (24h) | $1.8B (53.9%/1d) |
+| Stablecoin supply | $12.1B |
+| DEX volume (24h) | $1.9B (62.2%/1d) |
 | Tokenized equities (xStocks TVL) | n/a |
-| Circulating supply | 592,947,431 SOL |
+| Circulating supply | 592,947,420 SOL |
 | Inflation | 3.53% |
 
-Top DEXs by 24h volume: Orca DEX ($536.3M), Raydium AMM ($262.5M), BisonFi ($148.2M), Meteora DLMM ($146.3M), Manifest Trade ($142.1M)
+Top DEXs by 24h volume: Orca DEX ($543.3M), Raydium AMM ($257.9M), PumpSwap ($160.9M), BisonFi ($148.2M), Meteora DLMM ($146.3M)
 
 ## Validators
 
@@ -68,31 +68,31 @@ Top DEXs by 24h volume: Orca DEX ($536.3M), Raydium AMM ($262.5M), BisonFi ($148
 
 ## Signals (anomaly detection)
 
-- **[WARNING]** Stablecoin supply contraction (z=-2.5 vs its recent baseline)
+- **[SERIOUS]** Stablecoin supply contraction (z=-3.1 vs its recent baseline)
 
 ## Solana Pulse — sentiment (experimental)
 
-**49/100 — Neutral** · composite of keyless signals (not financial advice)
+**51/100 — Neutral** · composite of keyless signals (not financial advice)
 
 | Component | Score |
 |---|---|
-| community | 71.2 |
+| community | 71.7 |
 | fear greed | 6 |
-| momentum | 58.1 |
-| news | 58 |
+| momentum | 57.8 |
+| news | 74 |
 
-Crypto Fear & Greed: 6 (Extreme Fear) · CoinGecko votes bullish: 71.15% · headline tone (48h): +1
+Crypto Fear & Greed: 6 (Extreme Fear) · CoinGecko votes bullish: 71.7% · headline tone (48h): +3
 
 ## Ecosystem pulse
 
 | Program | Activity (tx/min, sampled) |
 |---|---|
-| Jupiter v6 | 1,409 |
-| Raydium AMM v4 | 369 |
-| Orca Whirlpool | 1,409 |
+| Jupiter v6 | 963 |
+| Raydium AMM v4 | 963 |
+| Orca Whirlpool | 1,500 |
 | Pump.fun | 1,500 |
 | Tensor | 0 |
-| Magic Eden v2 | 22 |
+| Magic Eden v2 | 26 |
 | Marinade | 0 |
 
 | Exchange wallet | Balance (SOL) |
@@ -100,11 +100,11 @@ Crypto Fear & Greed: 6 (Extreme Fear) · CoinGecko votes bullish: 71.15% · head
 | Binance (hot) | 9,300,003 |
 | Binance (cold) | 66 |
 | OKX (attributed) | 32,281 |
-| Coinbase (hot) | 12,100 |
+| Coinbase (hot) | 4,493 |
 
 ## Upgrades & news
 
-- **SIMD-0525 (slot-time reduction)**: first step (350ms) confirmed ACTIVE — measured slot time 215ms · proposal merged.
+- **SIMD-0525 (slot-time reduction)**: first step (350ms) confirmed ACTIVE — measured slot time 213ms · proposal merged.
 - **Alpenglow (SIMD-0236)**: consensus overhaul (~150ms finality) targeted for activation via Agave v4.3; BLS-key registration at 100.0% of stake.
 - **Agave**: latest release v4.4.2 · running 4.4.2 on the polled node.
 - **Status page**: All Systems Operational (0 unresolved incidents).
@@ -113,21 +113,21 @@ Crypto Fear & Greed: 6 (Extreme Fear) · CoinGecko votes bullish: 71.15% · head
 
 | Source | Status | Latency |
 |---|---|---|
-| solana_rpc | OK | 9382 ms |
-| solana_rpc_validators | OK | 100 ms |
-| coingecko | OK | 3703 ms |
-| defillama_tvl | OK | 36 ms |
-| defillama_dex | OK | 67 ms |
-| defillama_fees | OK | 670 ms |
-| defillama_stablecoins | OK | 65 ms |
-| defillama_xstocks | FAILED | 38 ms |
-| jito_kobe | OK | 210 ms |
-| stakewiz | OK | 645 ms |
-| github | OK | 620 ms |
-| solana_com_news | FAILED | 24 ms |
-| sentiment | OK | 1979 ms |
-| solana_status_page | OK | 46 ms |
-| solana_rpc_whales | OK | 737 ms |
-| solana_rpc_programs | OK | 1361 ms |
+| solana_rpc | OK | 9537 ms |
+| solana_rpc_validators | OK | 80 ms |
+| coingecko | OK | 1586 ms |
+| defillama_tvl | OK | 38 ms |
+| defillama_dex | OK | 768 ms |
+| defillama_fees | OK | 671 ms |
+| defillama_stablecoins | OK | 52 ms |
+| defillama_xstocks | FAILED | 7009 ms |
+| jito_kobe | OK | 117 ms |
+| stakewiz | OK | 657 ms |
+| github | OK | 608 ms |
+| solana_com_news | FAILED | 26 ms |
+| sentiment | OK | 2048 ms |
+| solana_status_page | OK | 113 ms |
+| solana_rpc_whales | OK | 723 ms |
+| solana_rpc_programs | OK | 1319 ms |
 
 *REV methodology: chain base+priority fees (DeFiLlama) + Jito MEV tips (Kobe API), following the Blockworks definition. All endpoints keyless.*
