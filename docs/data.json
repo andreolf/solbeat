@@ -1,280 +1,20 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-06T14:43:50Z",
+ "generated_at": "2026-12-06T15:14:15Z",
  "generator": "solbeat",
  "network": {
   "health": "ok",
   "node_version": "4.5.0-rc.1",
-  "chain_time": "2026-12-06T14:43:41Z",
-  "chain_clock_drift_s": 11,
-  "epoch": 1106,
-  "slot": 478219660,
-  "block_height": 456228823,
-  "epoch_slot_index": 427660,
+  "chain_time": "2026-12-06T15:14:07Z",
+  "chain_clock_drift_s": 9,
+  "epoch": 1107,
+  "slot": 478228234,
+  "block_height": 456237383,
+  "epoch_slot_index": 4234,
   "epoch_slots_total": 432000,
-  "epoch_progress_pct": 99.0,
-  "tx_count_total": 570010439431,
+  "epoch_progress_pct": 0.98,
+  "tx_count_total": 570014307274,
   "perf_series": [
-   {
-    "tps": 1512.9,
-    "nonvote_tps": 1512.9,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1458.7,
-    "nonvote_tps": 1458.7,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1610.0,
-    "nonvote_tps": 1610.0,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1286.0,
-    "nonvote_tps": 1286.0,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1493.1,
-    "nonvote_tps": 1493.1,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1374.3,
-    "nonvote_tps": 1374.3,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1196.6,
-    "nonvote_tps": 1196.6,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1378.5,
-    "nonvote_tps": 1378.5,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1356.4,
-    "nonvote_tps": 1356.4,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1198.4,
-    "nonvote_tps": 1198.4,
-    "slot_ms": 209.8
-   },
-   {
-    "tps": 1124.7,
-    "nonvote_tps": 1124.7,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 985.3,
-    "nonvote_tps": 985.3,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1005.0,
-    "nonvote_tps": 1005.0,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1395.2,
-    "nonvote_tps": 1395.2,
-    "slot_ms": 209.8
-   },
-   {
-    "tps": 1044.9,
-    "nonvote_tps": 1044.9,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1187.5,
-    "nonvote_tps": 1187.5,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1150.9,
-    "nonvote_tps": 1150.9,
-    "slot_ms": 221.4
-   },
-   {
-    "tps": 945.8,
-    "nonvote_tps": 945.8,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1293.8,
-    "nonvote_tps": 1293.8,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1362.0,
-    "nonvote_tps": 1362.0,
-    "slot_ms": 209.1
-   },
-   {
-    "tps": 1177.2,
-    "nonvote_tps": 1177.2,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1193.2,
-    "nonvote_tps": 1193.2,
-    "slot_ms": 219.8
-   },
-   {
-    "tps": 1175.2,
-    "nonvote_tps": 1175.2,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1144.1,
-    "nonvote_tps": 1144.1,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1039.8,
-    "nonvote_tps": 1039.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 992.7,
-    "nonvote_tps": 992.7,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1091.5,
-    "nonvote_tps": 1091.5,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1297.8,
-    "nonvote_tps": 1297.8,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1349.2,
-    "nonvote_tps": 1349.2,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1588.1,
-    "nonvote_tps": 1588.1,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1305.8,
-    "nonvote_tps": 1305.8,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1927.3,
-    "nonvote_tps": 1927.3,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1344.7,
-    "nonvote_tps": 1344.7,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1652.4,
-    "nonvote_tps": 1652.4,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1407.3,
-    "nonvote_tps": 1407.3,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1624.6,
-    "nonvote_tps": 1624.6,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1237.2,
-    "nonvote_tps": 1237.2,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1352.5,
-    "nonvote_tps": 1352.5,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1072.0,
-    "nonvote_tps": 1072.0,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1019.3,
-    "nonvote_tps": 1019.3,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1183.0,
-    "nonvote_tps": 1183.0,
-    "slot_ms": 209.1
-   },
-   {
-    "tps": 1128.8,
-    "nonvote_tps": 1128.8,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1182.6,
-    "nonvote_tps": 1182.6,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1137.7,
-    "nonvote_tps": 1137.7,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1181.9,
-    "nonvote_tps": 1181.9,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1320.0,
-    "nonvote_tps": 1320.0,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1272.6,
-    "nonvote_tps": 1272.6,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1423.8,
-    "nonvote_tps": 1423.8,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1466.0,
-    "nonvote_tps": 1466.0,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1575.4,
-    "nonvote_tps": 1575.4,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1500.7,
-    "nonvote_tps": 1500.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1430.6,
-    "nonvote_tps": 1430.6,
-    "slot_ms": 213.5
-   },
    {
     "tps": 1253.2,
     "nonvote_tps": 1253.2,
@@ -2179,112 +1919,262 @@
     "tps": 1884.8,
     "nonvote_tps": 1884.8,
     "slot_ms": 217.4
+   },
+   {
+    "tps": 1799.5,
+    "nonvote_tps": 1799.5,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1963.6,
+    "nonvote_tps": 1963.6,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 2299.8,
+    "nonvote_tps": 2299.8,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1737.3,
+    "nonvote_tps": 1737.3,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1853.5,
+    "nonvote_tps": 1853.5,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 2102.9,
+    "nonvote_tps": 2102.9,
+    "slot_ms": 209.1
+   },
+   {
+    "tps": 1701.9,
+    "nonvote_tps": 1701.9,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1989.0,
+    "nonvote_tps": 1989.0,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1985.7,
+    "nonvote_tps": 1985.7,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 2038.6,
+    "nonvote_tps": 2038.6,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1937.3,
+    "nonvote_tps": 1937.3,
+    "slot_ms": 209.1
+   },
+   {
+    "tps": 2139.9,
+    "nonvote_tps": 2139.9,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1988.3,
+    "nonvote_tps": 1988.3,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1777.5,
+    "nonvote_tps": 1777.5,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1954.4,
+    "nonvote_tps": 1954.4,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2322.6,
+    "nonvote_tps": 2322.6,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2246.2,
+    "nonvote_tps": 2246.1,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 2414.8,
+    "nonvote_tps": 2414.8,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 2095.1,
+    "nonvote_tps": 2095.1,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 2477.2,
+    "nonvote_tps": 2477.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2537.5,
+    "nonvote_tps": 2537.5,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 2389.8,
+    "nonvote_tps": 2389.8,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 2596.2,
+    "nonvote_tps": 2596.2,
+    "slot_ms": 209.8
+   },
+   {
+    "tps": 2185.0,
+    "nonvote_tps": 2185.0,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1920.8,
+    "nonvote_tps": 1920.8,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2573.4,
+    "nonvote_tps": 2573.4,
+    "slot_ms": 209.8
+   },
+   {
+    "tps": 1939.3,
+    "nonvote_tps": 1939.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 2124.9,
+    "nonvote_tps": 2124.9,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 2231.8,
+    "nonvote_tps": 2231.8,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 2213.5,
+    "nonvote_tps": 2213.5,
+    "slot_ms": 211.3
    }
   ],
-  "tps": 1924.7,
-  "nonvote_tps": 1924.7,
-  "slot_time_ms": 213.9,
-  "est_daily_txs": 123859348,
-  "est_daily_nonvote_txs": 123859348,
+  "tps": 2271.2,
+  "nonvote_tps": 2271.2,
+  "slot_time_ms": 211.8,
+  "est_daily_txs": 129728780,
+  "est_daily_nonvote_txs": 129728759,
   "conf_lag_slots": 1,
   "final_lag_slots": 1,
   "confirmation_s": 0.21,
   "finality_s": 0.21,
-  "supply_total_sol": 638770792,
-  "supply_circulating_sol": 593056871,
-  "inflation_total_pct": 3.53,
+  "supply_total_sol": 638831682,
+  "supply_circulating_sol": 593112078,
+  "inflation_total_pct": 3.52,
   "priority_fee_median": 0.0,
   "priority_fee_p90": 0,
   "priority_fee_nonzero_share_pct": 0.0
  },
  "validators": {
-  "active_count": 639,
-  "delinquent_count": 35,
-  "delinquent_stake_pct": 0.06,
-  "total_stake_sol": 416118878,
+  "active_count": 640,
+  "delinquent_count": 34,
+  "delinquent_stake_pct": 0.05,
+  "total_stake_sol": 415666810,
   "nakamoto_coefficient": 18,
   "top10_stake_pct": 24.8,
   "top20_stake_pct": 35.9,
-  "avg_commission_pct": 13.4,
-  "median_commission_pct": 5,
+  "avg_commission_pct": 13.3,
+  "median_commission_pct": 5.0,
   "top_validators": [
    {
     "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
-    "stake_sol": 16348281,
-    "stake_pct": 3.93,
+    "stake_sol": 16274084,
+    "stake_pct": 3.92,
     "commission_pct": 0,
     "delinquent": false
    },
    {
     "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
-    "stake_sol": 16113945,
-    "stake_pct": 3.87,
+    "stake_sol": 16122930,
+    "stake_pct": 3.88,
     "commission_pct": 7,
     "delinquent": false
    },
    {
     "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
-    "stake_sol": 11313499,
+    "stake_sol": 11313098,
     "stake_pct": 2.72,
     "commission_pct": 0,
     "delinquent": false
    },
    {
     "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
-    "stake_sol": 10150719,
+    "stake_sol": 10151958,
     "stake_pct": 2.44,
     "commission_pct": 0,
     "delinquent": false
    },
    {
     "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
-    "stake_sol": 10001630,
-    "stake_pct": 2.4,
+    "stake_sol": 10030194,
+    "stake_pct": 2.41,
     "commission_pct": 10,
     "delinquent": false
    },
    {
     "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
-    "stake_sol": 9016646,
+    "stake_sol": 9023172,
     "stake_pct": 2.17,
     "commission_pct": 7,
     "delinquent": false
    },
    {
     "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
-    "stake_sol": 8863798,
+    "stake_sol": 8846835,
     "stake_pct": 2.13,
     "commission_pct": 5,
     "delinquent": false
    },
    {
     "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
-    "stake_sol": 7924552,
-    "stake_pct": 1.9,
+    "stake_sol": 7926475,
+    "stake_pct": 1.91,
     "commission_pct": 7,
     "delinquent": false
    },
    {
     "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
-    "stake_sol": 6929095,
+    "stake_sol": 6930094,
     "stake_pct": 1.67,
     "commission_pct": 0,
     "delinquent": false
    },
    {
     "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
-    "stake_sol": 6367830,
-    "stake_pct": 1.53,
+    "stake_sol": 6389601,
+    "stake_pct": 1.54,
     "commission_pct": 5,
     "delinquent": false
    }
   ]
  },
  "market": {
-  "sol_price_usd": 61.02,
-  "sol_mcap_usd": 36190554831.82834,
-  "sol_vol24h_usd": 5369759750.420117,
-  "sol_change24h_pct": 9.3,
+  "sol_price_usd": 61.4,
+  "sol_mcap_usd": 36412466001.76861,
+  "sol_vol24h_usd": 5135392738.91099,
+  "sol_change24h_pct": 12.18,
   "price_series_30d": [
    116.23,
    109.51,
@@ -2346,11 +2236,11 @@
    68.79,
    57.54,
    56.57,
-   60.98
+   61.42
   ]
  },
  "tvl": {
-  "tvl_usd": 4105276420,
+  "tvl_usd": 4099827322,
   "tvl_series": [
    5879072389,
    5910087978,
@@ -2437,11 +2327,11 @@
    4544997168,
    4588085507,
    4638708213,
-   4654845892,
-   4618009349,
-   4444754113,
-   3956209052,
-   4105276420
+   4654670057,
+   4617833514,
+   4444578278,
+   3956033217,
+   4099827322
   ]
  },
  "dex": {
@@ -2560,7 +2450,7 @@
    2532778956,
    2356675102,
    2229386375,
-   1914424556
+   1903825934
   ]
  },
  "fees": {
@@ -2660,7 +2550,7 @@
   ]
  },
  "stablecoins": {
-  "stablecoin_supply_usd": 12237248367,
+  "stablecoin_supply_usd": 12237334715,
   "stablecoin_series": [
    15471849006,
    15397946144,
@@ -2751,7 +2641,7 @@
    12712063722,
    12089444638,
    12329858874,
-   12237248367
+   12237334715
   ]
  },
  "xstocks": null,
@@ -2760,99 +2650,99 @@
   "jito_epoch_tips_sol": 3869.9
  },
  "stakewiz": {
-  "stakewiz_validator_count": 667,
-  "bls_registered_count": 667,
+  "stakewiz_validator_count": 668,
+  "bls_registered_count": 668,
   "bls_registered_pct": 100.0,
   "bls_stake_pct": 100.0,
   "geo": [
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 16348281,
+    "stake": 16274084,
     "name": "Helius",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 16113944,
+    "stake": 16122930,
     "name": "Figment",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 38.9,
     "lon": -77.0,
-    "stake": 11313499,
+    "stake": 11313098,
     "name": "binance staking",
     "loc": "Washington, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 10150719,
+    "stake": 10151958,
     "name": "Bitwise Onchain Solutions",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 10001630,
+    "stake": 10030193,
     "name": "Kraken 2",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 9016645,
+    "stake": 9023172,
     "name": "Ledger by Figment",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 8863797,
+    "stake": 8846835,
     "name": "Jupiter",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 7924551,
+    "stake": 7926475,
     "name": "Everstake",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 6929094,
+    "stake": 6930093,
     "name": "Staking Facilities \ud83d\udd25",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 6367829,
+    "stake": 6389601,
     "name": "Kiln1",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 6359804,
+    "stake": 6360980,
     "name": "Galaxy",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 45.8,
     "lon": -119.7,
-    "stake": 6010180,
+    "stake": 6033960,
     "name": "Upbit Staking",
     "loc": "Boardman, United States"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 4715852,
+    "stake": 4716475,
     "name": "",
     "loc": "Los Angeles, United States"
    },
@@ -2866,77 +2756,70 @@
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 4439527,
+    "stake": 4435258,
     "name": "OKX Earn",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 4368995,
+    "stake": 4258318,
     "name": "P2P.org",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 4115808,
+    "stake": 4110244,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 4026599,
+    "stake": 4028491,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 53.3,
     "lon": -6.2,
-    "stake": 4016673,
+    "stake": 3990409,
     "name": "",
     "loc": "Dublin, Ireland"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 3967905,
+    "stake": 3967489,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 3909957,
+    "stake": 3945778,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 3904895,
+    "stake": 3918436,
     "name": "",
-    "loc": "London, United Kingdom"
-   },
-   {
-    "lat": 51.5,
-    "lon": -0.1,
-    "stake": 3788057,
-    "name": "Kraken 1",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 40.7,
     "lon": -74.2,
-    "stake": 3777747,
+    "stake": 3778331,
     "name": "",
     "loc": "Newark, United States"
    },
    {
     "lat": 50.0,
     "lon": 8.4,
-    "stake": 3752377,
+    "stake": 3752936,
     "name": "blueshift",
     "loc": "Russelsheim, Germany"
    },
@@ -2948,30 +2831,37 @@
     "loc": "Tokyo, Japan"
    },
    {
+    "lat": 51.5,
+    "lon": -0.1,
+    "stake": 3548372,
+    "name": "Kraken 1",
+    "loc": "London, United Kingdom"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 3293385,
+    "stake": 3293844,
     "name": "Bitwise Onchain Solutions | Jito BAM",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 3259634,
+    "stake": 3255814,
     "name": "Coinbase 04",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 3078119,
+    "stake": 3078569,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 37.6,
     "lon": 127.0,
-    "stake": 2965507,
+    "stake": 2963507,
     "name": "",
     "loc": "Seoul, South Korea"
    },
@@ -2985,14 +2875,14 @@
    {
     "lat": 38.9,
     "lon": -77.0,
-    "stake": 2624533,
+    "stake": 2624902,
     "name": "OtterSec",
     "loc": "Washington, United States"
    },
    {
     "lat": 40.8,
     "lon": -74.1,
-    "stake": 2514321,
+    "stake": 2518409,
     "name": "JitoSOL Prime",
     "loc": "Secaucus, United States"
    },
@@ -3069,7 +2959,7 @@
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 2485284,
+    "stake": 2485599,
     "name": "Twinstake",
     "loc": "Amsterdam, Netherlands"
    },
@@ -3081,25 +2971,25 @@
     "loc": "Stockholm, Sweden"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 2397782,
-    "name": "Drift",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 2394493,
+    "stake": 2394848,
     "name": "Alchemy",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 2365146,
+    "stake": 2365540,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 2329416,
+    "name": "Drift",
+    "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
@@ -3111,7 +3001,7 @@
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 2214569,
+    "stake": 2214880,
     "name": "Luganodes",
     "loc": "Amsterdam, Netherlands"
    },
@@ -3146,14 +3036,14 @@
    {
     "lat": 48.9,
     "lon": 2.4,
-    "stake": 1978522,
+    "stake": 1978639,
     "name": "Anagram Staking",
     "loc": "Aubervilliers, France"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 1938735,
+    "stake": 1939019,
     "name": "Firedancer Development",
     "loc": "Amsterdam, Netherlands"
    },
@@ -3167,7 +3057,7 @@
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 1928660,
+    "stake": 1928931,
     "name": "",
     "loc": "London, United Kingdom"
    },
@@ -3202,63 +3092,70 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1784055,
+    "stake": 1753819,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1657585,
+    "stake": 1660086,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 1623989,
+    "stake": 1630363,
     "name": "Nansen | Stake to Stack Points",
     "loc": "Rotterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 1601214,
+    "stake": 1601802,
     "name": "Bitwise Onchain Solutions 02",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 1601582,
+    "name": "SOL Prime",
+    "loc": "Tokyo, Japan"
+   },
+   {
     "lat": 50.4,
     "lon": 8.1,
-    "stake": 1506929,
+    "stake": 1507143,
     "name": "MAVAN",
     "loc": "Limburg an der Lahn, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1463757,
+    "stake": 1465323,
     "name": "Solana Compass \ud83e\udded Solana For The People",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 53.3,
     "lon": -6.2,
-    "stake": 1462720,
+    "stake": 1462916,
     "name": "Coinbase 05",
     "loc": "Dublin, Ireland"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1462424,
+    "stake": 1459316,
     "name": "Coinbase 03",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 1451792,
+    "stake": 1449497,
     "name": "Forward Industries",
     "loc": "New York City, United States"
    },
@@ -3272,44 +3169,44 @@
    {
     "lat": 50.4,
     "lon": 8.1,
-    "stake": 1432938,
+    "stake": 1433144,
     "name": "",
     "loc": "Limburg an der Lahn, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1401384,
+    "stake": 1401547,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 1384139,
-    "name": "Shinobi Systems \ud83d\ude80 stakeview.app",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1375941,
+    "stake": 1388393,
     "name": "Solana Validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 1334265,
-    "name": "Haus \u2013 Best APY & No Fees",
-    "loc": "Frankfurt am Main, Germany"
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 1384341,
+    "name": "Shinobi Systems \ud83d\ude80 stakeview.app",
+    "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 1327246,
+    "stake": 1339415,
     "name": "melea \ud83d\ude80 SOL \ud83e\udd112K",
     "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 1332726,
+    "name": "Haus \u2013 Best APY & No Fees",
+    "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
@@ -3328,28 +3225,21 @@
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 1316529,
+    "stake": 1318668,
     "name": "Kiln2",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 1315302,
-    "name": "SOL Prime",
-    "loc": "Tokyo, Japan"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1312187,
+    "stake": 1312374,
     "name": "Coinbase 02",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 1298871,
+    "stake": 1298976,
     "name": "Watchtower",
     "loc": "Stockholm, Sweden"
    },
@@ -3363,21 +3253,14 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1253719,
-    "name": "Anchorage Digital",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 1246618,
+    "stake": 1246806,
     "name": "Temporal Emerald",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 1231335,
+    "stake": 1231316,
     "name": "PoH PoS",
     "loc": "Chicago, United States"
    },
@@ -3391,14 +3274,7 @@
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 1156806,
-    "name": "Bella2.0",
-    "loc": "Siauliai, Lithuania"
-   },
-   {
-    "lat": 55.9,
-    "lon": 23.3,
-    "stake": 1154067,
+    "stake": 1154234,
     "name": "Quatro",
     "loc": "Siauliai, Lithuania"
    },
@@ -3410,389 +3286,396 @@
     "loc": "Siauliai, Lithuania"
    },
    {
+    "lat": 55.9,
+    "lon": 23.3,
+    "stake": 1151356,
+    "name": "Bella2.0",
+    "loc": "Siauliai, Lithuania"
+   },
+   {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 1131910,
+    "stake": 1117084,
     "name": "Bybit Staking",
     "loc": "Woerden, Netherlands"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 1108832,
+    "stake": 1108994,
     "name": "Flash",
     "loc": "Siauliai, Lithuania"
    },
    {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 1063463,
-    "name": "",
-    "loc": "New York City, United States"
-   },
-   {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 1057368,
+    "stake": 1057515,
     "name": "Hamsa",
     "loc": "Siauliai, Lithuania"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 1056780,
+    "stake": 1056928,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 1042336,
+    "name": "",
+    "loc": "New York City, United States"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 1037378,
+    "stake": 1037339,
     "name": "Certora Validator",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 1013763,
+    "stake": 1013906,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 1007743,
+    "stake": 1007885,
     "name": "Alpha",
     "loc": "Siauliai, Lithuania"
    },
    {
     "lat": 45.5,
     "lon": -73.6,
-    "stake": 1001333,
+    "stake": 1001422,
     "name": "",
     "loc": "Montreal, Canada"
    },
    {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 996060,
+    "stake": 998775,
     "name": "Overclock",
     "loc": "New York City, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 991831,
+    "stake": 991779,
     "name": "Pumpkin's Pool \u2764\ufe0f",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 915957,
-    "name": "AG 0% fee + ALL MEV profit share",
+    "stake": 977731,
+    "name": "Anchorage Digital",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 911029,
+    "stake": 911409,
     "name": "Ha1iad3",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 900958,
+    "stake": 901124,
     "name": "AiDoL",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 899636,
+    "name": "AG 0% fee + ALL MEV profit share",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 890583,
+    "stake": 890702,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 53.3,
     "lon": -6.2,
-    "stake": 830453,
+    "stake": 830574,
     "name": "",
     "loc": "Dublin, Ireland"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 830180,
+    "stake": 830299,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 40.7,
     "lon": -74.2,
-    "stake": 823492,
+    "stake": 823867,
     "name": "Cavey Cool",
     "loc": "Newark, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 809952,
+    "stake": 810067,
     "name": "",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 802589,
-    "name": "Gemini",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 799984,
+    "stake": 805832,
     "name": "Bitget Wallet",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 34.1,
-    "lon": -118.2,
-    "stake": 786293,
-    "name": "",
-    "loc": "Los Angeles, United States"
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 798887,
+    "name": "Gemini",
+    "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 784478,
+    "stake": 788034,
     "name": "Solflare",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 34.1,
+    "lon": -118.2,
+    "stake": 786405,
+    "name": "",
+    "loc": "Los Angeles, United States"
+   },
+   {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 778107,
+    "stake": 778216,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 776568,
+    "stake": 776680,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 773893,
+    "stake": 774007,
     "name": "Alpha Pro | High APY\ud83d\ude80 100% Reliable \u2b50 VI",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 769183,
+    "stake": 769300,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 32.8,
     "lon": -96.8,
-    "stake": 756436,
+    "stake": 752648,
     "name": "Solana Mobile Validator",
     "loc": "Dallas, United States"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 700781,
+    "stake": 701333,
     "name": "Gate Earn",
     "loc": "Chicago, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 696619,
+    "stake": 695572,
     "name": "Sygnum Validators",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 682099,
+    "stake": 682486,
     "name": "Backpack",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 667266,
-    "name": "Allnodes\u00a0\u26a1\ufe0f 0% fee",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 666778,
+    "stake": 667292,
     "name": "Ledger by Bitwise",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 650789,
+    "stake": 666265,
+    "name": "Allnodes\u00a0\u26a1\ufe0f 0% fee",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 650877,
     "name": "RockawayX Firedancer",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 645742,
+    "stake": 646020,
     "name": "Ghost",
     "loc": "Ogden, United States"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 641560,
+    "stake": 641486,
     "name": "Leapfrog Systems \ud83d\udc8e No Fees",
     "loc": "London, United Kingdom"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 636135,
-    "name": "Coinbase",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 635660,
+    "stake": 635745,
     "name": "Solana Beach Validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 620506,
+    "stake": 620289,
     "name": "validator.com",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 602847,
+    "stake": 618696,
+    "name": "Coinbase",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 602258,
     "name": "Trust Nodes",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 581127,
+    "stake": 581284,
     "name": "Exo Tech",
     "loc": "Chicago, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 552511,
+    "stake": 552931,
     "name": "Bitcoin Suisse",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 545335,
+    "stake": 545486,
     "name": "GREED Academy - funding education",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 542102,
+    "stake": 542219,
     "name": "Orangefin by SOL Strategies",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 532738,
+    "stake": 532815,
     "name": "AP Node",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 41.9,
-    "lon": -87.7,
-    "stake": 523654,
-    "name": "stakefish \ud83d\udc1f",
-    "loc": "Chicago, United States"
-   },
-   {
-    "lat": 59.3,
-    "lon": 18.1,
-    "stake": 520033,
-    "name": "Chainflow",
-    "loc": "Stockholm, Sweden"
-   },
-   {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 516279,
+    "stake": 520957,
     "name": "Quicknode",
     "loc": "New York City, United States"
    },
    {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 514673,
-    "name": "Jito1",
-    "loc": "Tokyo, Japan"
+    "lat": 59.3,
+    "lon": 18.1,
+    "stake": 519565,
+    "name": "Chainflow",
+    "loc": "Stockholm, Sweden"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 503995,
+    "stake": 517117,
+    "name": "stakefish \ud83d\udc1f",
+    "loc": "Chicago, United States"
+   },
+   {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 514559,
+    "name": "Jito1",
+    "loc": "Tokyo, Japan"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 509764,
+    "name": "Velox Validator",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 504485,
+    "name": "Jito3",
+    "loc": "Singapore, Singapore"
+   },
+   {
+    "lat": 41.9,
+    "lon": -87.7,
+    "stake": 504063,
     "name": "Jito4",
     "loc": "Chicago, United States"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 503092,
+    "stake": 503157,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 502145,
-    "name": "Jito3",
-    "loc": "Singapore, Singapore"
-   },
-   {
-    "lat": 53.3,
-    "lon": -6.2,
-    "stake": 502000,
-    "name": "Hello Moon",
-    "loc": "Dublin, Ireland"
-   },
-   {
     "lat": 48.1,
     "lon": 17.1,
-    "stake": 494825,
+    "stake": 494917,
     "name": "Stardust Staking - 0% fee forever + MEV ",
     "loc": "Bratislava, Slovakia"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 489313,
-    "name": "Velox Validator",
-    "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
@@ -3804,9 +3687,23 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 475722,
+    "stake": 475838,
     "name": "Sol Val - 0% Fee/MEV | 50% Block Rewards",
     "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 451403,
+    "name": "Moise",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 450807,
+    "name": "",
+    "loc": "New York City, United States"
    },
    {
     "lat": 40.7,
@@ -3816,319 +3713,319 @@
     "loc": "Newark, United States"
    },
    {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 449752,
-    "name": "",
-    "loc": "New York City, United States"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 449168,
-    "name": "Moise",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 446548,
+    "stake": 446612,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 446532,
+    "stake": 446587,
     "name": "Cogent \u2699\ufe0f  by SOL Strategies",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 435040,
+    "stake": 437908,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 432225,
-    "name": "Hylo",
-    "loc": "Singapore, Singapore"
+    "lat": 53.3,
+    "lon": -6.2,
+    "stake": 420669,
+    "name": "Hello Moon",
+    "loc": "Dublin, Ireland"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 415743,
+    "stake": 415805,
     "name": "RockawayX Infra",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 413460,
+    "stake": 413518,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 411395,
+    "stake": 411450,
     "name": "",
     "loc": "New York City, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 409017,
+    "stake": 408624,
     "name": "Laine \u2764\ufe0f  by SOL Strategies",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 407979,
+    "stake": 408320,
     "name": "Raiku",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 401561,
+    "stake": 401673,
     "name": "Chainode Tech & MEV(0% Fee)",
     "loc": "Siauliai, Lithuania"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 391995,
-    "name": "DFlow",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 389181,
+    "stake": 396682,
     "name": "Lion3d | 0% Forever + Block Rewards Shar",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 392051,
+    "name": "DFlow",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 388343,
+    "stake": 388656,
     "name": "Validator 1",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 30.4,
     "lon": -91.0,
-    "stake": 388314,
+    "stake": 388616,
     "name": "ProStaking",
     "loc": "Shenandoah, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 385510,
+    "stake": 385710,
     "name": "Blueprint",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 385475,
+    "name": "Hylo",
+    "loc": "Singapore, Singapore"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 382596,
+    "stake": 382647,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 378025,
+    "stake": 378362,
     "name": "Stakin by The Tie",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 377408,
+    "stake": 377463,
     "name": "Asymmetric Research",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 372374,
+    "stake": 372681,
     "name": "Aursen",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 51.0,
     "lon": 2.1,
-    "stake": 367073,
+    "stake": 367380,
     "name": "",
     "loc": "Gravelines, France"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 366331,
+    "stake": 367273,
     "name": "Uphold",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 360640,
+    "name": "\ud83c\udf38 SOLGirl MEV \u26a1\ufe0f\ud83d\udc69\u200d\ud83d\udcbb",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 355740,
+    "stake": 355793,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 354594,
-    "name": "",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 352092,
-    "name": "Jito2",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 348823,
+    "stake": 355428,
     "name": "StakeCraft",
     "loc": "Hong Kong, Hong Kong"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 354643,
+    "name": "",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 353277,
+    "name": "Next Finance Tech",
+    "loc": "Singapore, Singapore"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 351298,
+    "name": "Jito2",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 40.7,
     "lon": -74.2,
-    "stake": 347062,
+    "stake": 347561,
     "name": "Phantom Validator",
     "loc": "Newark, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 345260,
+    "stake": 345131,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 345216,
-    "name": "\ud83c\udf38 SOLGirl MEV \u26a1\ufe0f\ud83d\udc69\u200d\ud83d\udcbb",
-    "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 343898,
+    "stake": 343941,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 342525,
-    "name": "Hanabi Staking \ud83c\udf86 | Staking Champions | \u274c",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 342453,
+    "stake": 342553,
     "name": "1dad | Solfege",
     "loc": "Hong Kong, Hong Kong"
    },
    {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 331671,
-    "name": "Next Finance Tech",
-    "loc": "Singapore, Singapore"
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 342383,
+    "name": "Hanabi Staking \ud83c\udf86 | Staking Champions | \u274c",
+    "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 326625,
+    "stake": 326924,
     "name": "Appleyello",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 50.4,
     "lon": 8.1,
-    "stake": 325800,
+    "stake": 326100,
     "name": "Calypso",
     "loc": "Limburg an der Lahn, Germany"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 317297,
+    "stake": 317596,
     "name": "Validatore",
     "loc": "Siauliai, Lithuania"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 315613,
+    "stake": 315856,
     "name": "SolStack by Corvus Labs",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 48.6,
     "lon": 7.7,
-    "stake": 315411,
+    "stake": 315713,
     "name": "Ubik Capital - 0% Fee, MEV",
     "loc": "Strasbourg, France"
    },
    {
     "lat": 43.7,
     "lon": -79.4,
-    "stake": 313754,
+    "stake": 314324,
     "name": "",
     "loc": "Toronto, Canada"
    },
    {
     "lat": 51.0,
     "lon": 2.1,
-    "stake": 310362,
+    "stake": 310404,
     "name": "",
     "loc": "Gravelines, France"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 307693,
+    "stake": 308041,
     "name": "Dawn Labs",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 304230,
-    "name": "",
-    "loc": "Tokyo, Japan"
-   },
-   {
     "lat": 49.2,
     "lon": -123.1,
-    "stake": 303569,
+    "stake": 305521,
     "name": "SolGuardian",
     "loc": "Vancouver, Canada"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 300436,
+    "stake": 304276,
     "name": "",
     "loc": "Tokyo, Japan"
+   },
+   {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 300480,
+    "name": "",
+    "loc": "Tokyo, Japan"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 300064,
+    "name": "Veyrstone",
+    "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 59.3,
@@ -4147,70 +4044,63 @@
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 299803,
+    "stake": 299847,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 299145,
+    "stake": 299753,
     "name": "gripto",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 298752,
-    "name": "Veyrstone",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 298329,
+    "stake": 298893,
     "name": "Albert is Great",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 297407,
-    "name": "Raydium",
-    "loc": "New York City, United States"
-   },
-   {
     "lat": 50.4,
     "lon": 8.1,
-    "stake": 296952,
+    "stake": 298228,
     "name": "S4Mar",
     "loc": "Limburg an der Lahn, Germany"
    },
    {
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 297447,
+    "name": "Raydium",
+    "loc": "New York City, United States"
+   },
+   {
     "lat": 59.9,
     "lon": 10.7,
-    "stake": 296405,
+    "stake": 296695,
     "name": "Titan Analytics",
     "loc": "Oslo, Norway"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 293680,
+    "stake": 293719,
     "name": "Digital Energy",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 288433,
+    "stake": 289054,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 288410,
+    "stake": 288449,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
@@ -4224,1325 +4114,1332 @@
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 285545,
+    "stake": 285649,
     "name": "Lantern",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 52.2,
     "lon": 21.0,
-    "stake": 285484,
+    "stake": 285593,
     "name": "LUX8 Labs | 0% fees",
     "loc": "Warsaw, Poland"
    },
    {
-    "lat": 34.1,
-    "lon": -118.2,
-    "stake": 283116,
-    "name": "4BLOCK 0% Fee + Jito All MEV",
-    "loc": "Los Angeles, United States"
-   },
-   {
     "lat": 53.3,
     "lon": -6.2,
-    "stake": 282890,
+    "stake": 282930,
     "name": "",
     "loc": "Dublin, Ireland"
    },
    {
+    "lat": 34.1,
+    "lon": -118.2,
+    "stake": 282901,
+    "name": "4BLOCK 0% Fee + Jito All MEV",
+    "loc": "Los Angeles, United States"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 281801,
+    "stake": 281852,
     "name": "Nodz",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.2,
     "lon": 21.0,
-    "stake": 279375,
+    "stake": 279651,
     "name": "JM",
     "loc": "Warsaw, Poland"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 278984,
+    "stake": 278995,
     "name": "Paragon",
     "loc": "Hong Kong, Hong Kong"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 277106,
+    "stake": 277212,
     "name": "Trillium",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 48.1,
     "lon": 17.1,
-    "stake": 274415,
+    "stake": 275036,
     "name": "Spectrum Staking | 0% fees",
     "loc": "Bratislava, Slovakia"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 271513,
+    "stake": 271804,
     "name": "Lifetime 0% fee + full MEV payout | Alph",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 270203,
+    "stake": 271314,
     "name": "SolBlaze",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 268764,
+    "stake": 268800,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 40.5,
     "lon": -74.4,
-    "stake": 268203,
+    "stake": 268714,
     "name": "diman",
     "loc": "Piscataway, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 262127,
+    "stake": 262419,
     "name": "algo|stake",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 261999,
+    "stake": 262060,
     "name": "Adrastea Validator",
     "loc": "Hong Kong, Hong Kong"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 259745,
+    "stake": 259935,
     "name": "Grid Systems",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 259274,
+    "stake": 259563,
     "name": "BrewlabsHQ",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 258733,
+    "stake": 258770,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 255179,
+    "stake": 255286,
     "name": "Radiants",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 255174,
+    "stake": 255285,
     "name": "Solend",
     "loc": "Ogden, United States"
    },
    {
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 252159,
+    "name": "BONK",
+    "loc": "New York City, United States"
+   },
+   {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 251675,
+    "stake": 251711,
     "name": "",
     "loc": "Stockholm, Sweden"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 251066,
+    "stake": 251102,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 48.1,
     "lon": 17.1,
-    "stake": 249014,
+    "stake": 248510,
     "name": "NuFi",
     "loc": "Bratislava, Slovakia"
    },
    {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 248556,
-    "name": "BONK",
-    "loc": "New York City, United States"
-   },
-   {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 246665,
+    "stake": 246957,
     "name": "Block Parliament \ud83e\udd89",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 244716,
+    "stake": 244810,
     "name": "Stakeware",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 40.9,
+    "lon": -74.1,
+    "stake": 239713,
+    "name": "Orca",
+    "loc": "Passaic, United States"
+   },
+   {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 237874,
+    "stake": 238162,
     "name": "Unruggable",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 237627,
+    "stake": 237665,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 40.9,
-    "lon": -74.1,
-    "stake": 236833,
-    "name": "Orca",
-    "loc": "Passaic, United States"
-   },
-   {
     "lat": 50.0,
     "lon": 8.4,
-    "stake": 234938,
+    "stake": 235215,
     "name": "BLOCKSIZE",
     "loc": "Russelsheim, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 233288,
+    "stake": 233999,
     "name": "Meria",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 229035,
+    "stake": 229324,
     "name": "Tree Validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 228485,
+    "stake": 228775,
     "name": "Prompt Logic",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 226017,
+    "stake": 226304,
     "name": "SuperteamDE x Staking Facilities | Publi",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 225316,
+    "stake": 225930,
     "name": "Nordic Staking 0% fee top APY 3+ years",
     "loc": "Rotterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 224347,
+    "stake": 225057,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 59.9,
     "lon": 10.7,
-    "stake": 224311,
+    "stake": 224531,
     "name": "nordstar \u2b50 reliable staking +MEV",
     "loc": "Oslo, Norway"
    },
    {
     "lat": 38.9,
     "lon": -77.0,
-    "stake": 223653,
+    "stake": 223684,
     "name": "GlobalStake [Bare Metal]",
     "loc": "Washington, United States"
    },
    {
+    "lat": 51.5,
+    "lon": -0.1,
+    "stake": 222100,
+    "name": "Anza",
+    "loc": "London, United Kingdom"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 221223,
+    "stake": 221518,
     "name": "Valigator Open",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 220661,
+    "stake": 220969,
     "name": "Puffin",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 51.5,
-    "lon": -0.1,
-    "stake": 218828,
-    "name": "Anza",
-    "loc": "London, United Kingdom"
-   },
-   {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 218791,
+    "stake": 218930,
     "name": "Staker Space",
     "loc": "Rotterdam, Netherlands"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 218524,
+    "stake": 218811,
     "name": "Fidelity Center for Applied Technology (",
     "loc": "Chicago, United States"
    },
    {
-    "lat": 47.6,
-    "lon": -122.3,
-    "stake": 216959,
-    "name": "Pigs in Blankets",
-    "loc": "Seattle, United States"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 216406,
+    "stake": 216510,
     "name": "Michigan Blockchain",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 215879,
+    "stake": 216260,
     "name": "",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 215664,
+    "stake": 215947,
     "name": "MX Validator",
     "loc": "New York City, United States"
    },
    {
+    "lat": 44.4,
+    "lon": 26.1,
+    "stake": 213846,
+    "name": "Valid Blocks",
+    "loc": "Bucharest, Romania"
+   },
+   {
     "lat": 48.2,
     "lon": 16.4,
-    "stake": 213620,
+    "stake": 213720,
     "name": "Code-Breader",
     "loc": "Vienna, Austria"
    },
    {
     "lat": 55.9,
     "lon": -4.3,
-    "stake": 213310,
+    "stake": 213595,
     "name": "Rustiq Technology",
     "loc": "Glasgow, United Kingdom"
    },
    {
-    "lat": 44.4,
-    "lon": 26.1,
-    "stake": 213236,
-    "name": "Valid Blocks",
-    "loc": "Bucharest, Romania"
-   },
-   {
-    "lat": 42.0,
-    "lon": -88.0,
-    "stake": 212882,
-    "name": "Starke Finance",
-    "loc": "Elk Grove, United States"
-   },
-   {
     "lat": 45.5,
     "lon": -73.6,
-    "stake": 212231,
+    "stake": 212510,
     "name": "some name",
     "loc": "Montreal, Canada"
    },
    {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 212084,
+    "stake": 212497,
     "name": "Paws\ud83d\udc3e 0% Fee/MEV",
     "loc": "Rotterdam, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 211630,
+    "stake": 211735,
     "name": "Y8 Crypto",
     "loc": "London, United Kingdom"
    },
    {
+    "lat": 42.0,
+    "lon": -88.0,
+    "stake": 210763,
+    "name": "Starke Finance",
+    "loc": "Elk Grove, United States"
+   },
+   {
     "lat": -34.6,
     "lon": -58.4,
-    "stake": 210347,
+    "stake": 210629,
     "name": "ReFi Hub",
     "loc": "Buenos Aires, Argentina"
    },
    {
     "lat": 61.2,
     "lon": -149.9,
-    "stake": 209776,
+    "stake": 209612,
     "name": "Yonta Labs - LST 0%Fee MEV -",
     "loc": "Anchorage, United States"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 209032,
-    "name": "Bubbles",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 208014,
-    "name": "0base.vc \ud83c\uddf0\ud83c\uddf7 | MEV \ud83d\udd25",
-    "loc": "New York City, United States"
-   },
-   {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 207654,
+    "stake": 207850,
     "name": "CeriumXYZ \ud83d\udd25\ud83d\udc83",
     "loc": "New York City, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 207418,
+    "stake": 207698,
     "name": "STEAK.NET \ud83e\udd69",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 207656,
+    "name": "0base.vc \ud83c\uddf0\ud83c\uddf7 | MEV \ud83d\udd25",
+    "loc": "New York City, United States"
+   },
+   {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 205855,
+    "stake": 205883,
     "name": "",
     "loc": "Woerden, Netherlands"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 205097,
+    "stake": 205382,
     "name": "huglester",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 204684,
+    "stake": 204969,
     "name": "",
     "loc": "Ogden, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 203905,
+    "stake": 204188,
     "name": "Stake.org",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 200268,
-    "name": "fd1.zip \ud83d\udce6",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 199972,
+    "stake": 202037,
     "name": "Step Finance",
     "loc": "Hong Kong, Hong Kong"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 200782,
+    "name": "fd1.zip \ud83d\udce6",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 43.7,
     "lon": -79.4,
-    "stake": 199872,
+    "stake": 199898,
     "name": "Beachside",
     "loc": "Toronto, Canada"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 198631,
+    "stake": 198911,
     "name": "myhauz",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 198224,
-    "name": "H2O Nodes\ud83d\udca7",
+    "stake": 198486,
+    "name": "Bubbles",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 43.7,
     "lon": -79.4,
-    "stake": 198069,
+    "stake": 198353,
     "name": "Iggyz",
     "loc": "Toronto, Canada"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 198258,
+    "name": "H2O Nodes\ud83d\udca7",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 56.9,
+    "lon": 24.1,
+    "stake": 198023,
+    "name": "nodtech",
+    "loc": "Riga, Latvia"
+   },
+   {
+    "lat": 47.6,
+    "lon": -122.3,
+    "stake": 197894,
+    "name": "Pigs in Blankets",
+    "loc": "Seattle, United States"
+   },
+   {
     "lat": 59.9,
     "lon": 10.7,
-    "stake": 197478,
+    "stake": 197608,
     "name": "South",
     "loc": "Oslo, Norway"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 196331,
+    "stake": 197093,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 195804,
+    "stake": 195960,
     "name": "Decentra",
     "loc": "Hong Kong, Hong Kong"
    },
    {
-    "lat": 56.9,
-    "lon": 24.1,
-    "stake": 195189,
-    "name": "nodtech",
-    "loc": "Riga, Latvia"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 194417,
+    "stake": 194517,
     "name": "A Unicorn Julia",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 193658,
+    "name": "Hive Validator",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 193522,
+    "stake": 193594,
     "name": "Simpdigit",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 193441,
-    "name": "Hive Validator",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 193022,
+    "stake": 193046,
     "name": "7Zm1pE4FubFYZDyAQ5Labh3A4cxDcvve1s3WCRgE",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 192457,
+    "stake": 192509,
     "name": "Stake City",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 192229,
+    "stake": 192317,
     "name": "MCF",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 191867,
+    "stake": 192108,
     "name": "Pine Stake",
     "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 191159,
+    "stake": 191581,
     "name": "MonkeDAO",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 191132,
+    "stake": 191133,
     "name": "P-OPS Team",
     "loc": "Chicago, United States"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 187964,
-    "name": "FastX",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 53.3,
-    "lon": -6.3,
-    "stake": 187526,
-    "name": "Vault X | 0% fee +MEV",
-    "loc": "South Dublin, Ireland"
-   },
-   {
     "lat": 40.8,
     "lon": -111.9,
-    "stake": 186244,
+    "stake": 187915,
     "name": "ParaFi Technologies",
     "loc": "Salt Lake City, United States"
    },
    {
+    "lat": 53.3,
+    "lon": -6.3,
+    "stake": 187901,
+    "name": "Vault X | 0% fee +MEV",
+    "loc": "South Dublin, Ireland"
+   },
+   {
     "lat": 44.4,
     "lon": 26.1,
-    "stake": 185442,
+    "stake": 185288,
     "name": "Coverlet+MEV | 0% ALL FEES \u2705",
     "loc": "Bucharest, Romania"
    },
    {
+    "lat": 33.7,
+    "lon": -84.4,
+    "stake": 185232,
+    "name": "StakeNode777",
+    "loc": "Atlanta, United States"
+   },
+   {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 184708,
+    "stake": 184994,
     "name": "",
     "loc": "Ogden, United States"
    },
    {
     "lat": 48.6,
     "lon": 7.7,
-    "stake": 184640,
+    "stake": 184719,
     "name": "johndoe",
     "loc": "Strasbourg, France"
    },
    {
     "lat": 48.6,
     "lon": 7.7,
-    "stake": 183978,
+    "stake": 184059,
     "name": "maxfillipov",
     "loc": "Strasbourg, France"
    },
    {
-    "lat": 33.7,
-    "lon": -84.4,
-    "stake": 183939,
-    "name": "StakeNode777",
-    "loc": "Atlanta, United States"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 183117,
+    "stake": 183569,
     "name": "Syncnode | 0% Fees  | Genesis Validator",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 182940,
+    "stake": 183037,
     "name": "Absolute Guard",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 14.4,
-    "stake": 182155,
+    "stake": 182220,
     "name": "Grassets Tech | Jito-BAM | IBRL",
     "loc": "Prague, Czechia"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 181080,
-    "name": "1000X.sh",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 181017,
-    "name": "WIZE Validator",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 180970,
+    "stake": 181257,
     "name": "TruFin by Twinstake",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 181104,
+    "name": "WIZE Validator",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 180610,
+    "stake": 181053,
+    "name": "1000X.sh",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 180900,
     "name": "Hypo Nyms",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 179948,
+    "stake": 180103,
     "name": "Stronghold",
     "loc": "Rotterdam, Netherlands"
    },
    {
     "lat": 49.8,
     "lon": 24.0,
-    "stake": 178666,
+    "stake": 178993,
     "name": "CyberVillage",
     "loc": "Lviv, Ukraine"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 178950,
+    "name": "MARVEL+MEV!",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 178184,
+    "stake": 178466,
     "name": "Omakase",
     "loc": "Chicago, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 176898,
+    "stake": 176975,
     "name": "Moonlet",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 176357,
-    "name": "MARVEL+MEV!",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 175063,
+    "stake": 175338,
     "name": "LootGo",
     "loc": "Singapore, Singapore"
    },
    {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 174328,
-    "name": "Stakely | 0% fee",
-    "loc": "Tokyo, Japan"
-   },
-   {
     "lat": 48.6,
     "lon": 7.7,
-    "stake": 173801,
+    "stake": 174087,
     "name": "PK",
     "loc": "Strasbourg, France"
    },
    {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 173547,
+    "name": "Stakely | 0% fee",
+    "loc": "Tokyo, Japan"
+   },
+   {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 172105,
+    "stake": 172391,
     "name": "",
     "loc": "Stockholm, Sweden"
    },
    {
     "lat": 52.5,
     "lon": 13.4,
-    "stake": 171833,
+    "stake": 172108,
     "name": "Neodyme",
     "loc": "Berlin, Germany"
    },
    {
-    "lat": -23.5,
-    "lon": -46.6,
-    "stake": 171814,
-    "name": "Jaguar",
-    "loc": "Sao Paulo, Brazil"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 170886,
-    "name": "JStaking: 0% fee \u00b7 top returns",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 170815,
-    "name": "Rakurai | High TPS | High rewards",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 170753,
-    "name": "Solstice",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 170268,
+    "stake": 171509,
     "name": "SunshineVR",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 170154,
+    "stake": 171496,
+    "name": "Jaguar",
+    "loc": "Sao Paulo, Brazil"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 171091,
+    "name": "Rakurai | High TPS | High rewards",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 170933,
+    "name": "JStaking: 0% fee \u00b7 top returns",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": -23.5,
+    "lon": -46.6,
+    "stake": 170439,
     "name": "capy",
     "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 169972,
+    "stake": 170248,
     "name": "Latitude.sh",
     "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 169109,
+    "stake": 169780,
     "name": "ART3MIS.CLOUD \u2618\ufe0f",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 168936,
+    "stake": 168964,
     "name": "Rocket",
     "loc": "Siauliai, Lithuania"
    },
    {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 168817,
-    "name": "SOL Strategies",
-    "loc": "New York City, United States"
-   },
-   {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 168027,
-    "name": "Daiko",
-    "loc": "Singapore, Singapore"
-   },
-   {
-    "lat": 59.9,
-    "lon": 10.7,
-    "stake": 167831,
-    "name": "SolanaBull \ud83d\ude80",
-    "loc": "Oslo, Norway"
-   },
-   {
-    "lat": 44.1,
-    "lon": -121.3,
-    "stake": 167818,
-    "name": "Soldea Kitchen",
-    "loc": "Bend, United States"
-   },
-   {
     "lat": 45.5,
     "lon": -122.7,
-    "stake": 167486,
+    "stake": 168947,
     "name": "zim.one | 0\ufe0f\u20e30\ufe0f\u20e3",
     "loc": "Portland, United States"
    },
    {
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 168898,
+    "name": "SOL Strategies",
+    "loc": "New York City, United States"
+   },
+   {
+    "lat": 59.9,
+    "lon": 10.7,
+    "stake": 168641,
+    "name": "SolanaBull \ud83d\ude80",
+    "loc": "Oslo, Norway"
+   },
+   {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 168267,
+    "name": "Daiko",
+    "loc": "Singapore, Singapore"
+   },
+   {
+    "lat": 44.1,
+    "lon": -121.3,
+    "stake": 168207,
+    "name": "Soldea Kitchen",
+    "loc": "Bend, United States"
+   },
+   {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 167170,
+    "stake": 167456,
     "name": "\u2b50StepByStep\u2b50 Jito BAM",
     "loc": "Stockholm, Sweden"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 166724,
-    "name": "GateOmega | SolCircl.app",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 20.6,
     "lon": -100.4,
-    "stake": 166610,
+    "stake": 166928,
     "name": "Bernardo Beacon",
     "loc": "Santiago de Queretaro, Mexico"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 166452,
+    "stake": 166594,
+    "name": "GateOmega | SolCircl.app",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 166539,
     "name": "cookie",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 165408,
+    "stake": 165664,
     "name": "GooseFX - 0% Fees",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 163187,
-    "name": "stake.systems",
-    "loc": "Amsterdam, Netherlands"
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 164647,
+    "name": "FastX",
+    "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 163022,
+    "stake": 163043,
     "name": "Temporal Topaz",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 49.6,
     "lon": 6.1,
-    "stake": 162288,
+    "stake": 162967,
     "name": "Stakeconomy \ud83d\ude80 Jito MEV + Triton.One",
     "loc": "Luxembourg, Luxembourg"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 162698,
+    "name": "stake.systems",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 159660,
+    "stake": 161873,
     "name": "Allied Validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 159380,
+    "stake": 159316,
     "name": "\ud83e\uddd1\u200d\ud83c\udf73 Customized Rewards (5.48% APY)",
     "loc": "Siauliai, Lithuania"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 159072,
+    "stake": 159116,
     "name": "WEB34EVER \u221e POSTHUMAN",
     "loc": "Ogden, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 158625,
+    "stake": 158892,
     "name": "Stellium",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 158048,
+    "name": "SolBrothers",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 157832,
+    "name": "Solstice",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 157620,
+    "stake": 157434,
     "name": "Block Logic +MEV +Triton",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 156934,
-    "name": "SolBrothers",
-    "loc": "Frankfurt am Main, Germany"
+    "lat": 42.7,
+    "lon": 23.3,
+    "stake": 156271,
+    "name": "LimeChain",
+    "loc": "Sofia, Bulgaria"
    },
    {
     "lat": 34.7,
     "lon": 135.5,
-    "stake": 155840,
+    "stake": 155888,
     "name": "vladika",
     "loc": "Osaka, Japan"
    },
    {
-    "lat": 44.1,
-    "lon": -121.3,
-    "stake": 154472,
-    "name": "LuSOL +MEV",
-    "loc": "Bend, United States"
-   },
-   {
-    "lat": 45.5,
-    "lon": -73.6,
-    "stake": 154262,
-    "name": "Golden Tower Staking",
-    "loc": "Montreal, Canada"
-   },
-   {
-    "lat": 22.3,
-    "lon": 114.2,
-    "stake": 152971,
-    "name": "Solya",
-    "loc": "Hong Kong, Hong Kong"
-   },
-   {
-    "lat": 33.0,
-    "lon": -96.7,
-    "stake": 152646,
-    "name": "Kevred",
-    "loc": "Plano, United States"
-   },
-   {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 152181,
-    "name": "CryptoVik",
-    "loc": "Singapore, Singapore"
-   },
-   {
-    "lat": 59.3,
-    "lon": 18.1,
-    "stake": 152061,
-    "name": "Fly to the Moon Validator",
-    "loc": "Stockholm, Sweden"
-   },
-   {
-    "lat": 40.6,
-    "lon": -3.6,
-    "stake": 151962,
-    "name": "4CRYPTO",
-    "loc": "San Sebastian de los Reyes, Spain"
+    "lat": 34.1,
+    "lon": -118.2,
+    "stake": 155504,
+    "name": "Sign Labs \ud83e\udd1f",
+    "loc": "Los Angeles, United States"
    },
    {
     "lat": 38.9,
     "lon": -77.0,
-    "stake": 151713,
+    "stake": 154823,
     "name": "SoLyrae",
     "loc": "Washington, United States"
    },
    {
+    "lat": 44.1,
+    "lon": -121.3,
+    "stake": 154771,
+    "name": "LuSOL +MEV",
+    "loc": "Bend, United States"
+   },
+   {
+    "lat": 33.0,
+    "lon": -96.7,
+    "stake": 153695,
+    "name": "Kevred",
+    "loc": "Plano, United States"
+   },
+   {
+    "lat": 59.3,
+    "lon": 18.1,
+    "stake": 153230,
+    "name": "Fly to the Moon Validator",
+    "loc": "Stockholm, Sweden"
+   },
+   {
+    "lat": 22.3,
+    "lon": 114.2,
+    "stake": 153223,
+    "name": "Solya",
+    "loc": "Hong Kong, Hong Kong"
+   },
+   {
+    "lat": 40.6,
+    "lon": -3.6,
+    "stake": 152699,
+    "name": "4CRYPTO",
+    "loc": "San Sebastian de los Reyes, Spain"
+   },
+   {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 152262,
+    "name": "CryptoVik",
+    "loc": "Singapore, Singapore"
+   },
+   {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 151305,
+    "stake": 151629,
     "name": "Hubra",
     "loc": "Chicago, United States"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 151030,
+    "stake": 151075,
     "name": "LunaNova",
     "loc": "London, United Kingdom"
    },
    {
-    "lat": 42.7,
-    "lon": 23.3,
-    "stake": 150652,
-    "name": "LimeChain",
-    "loc": "Sofia, Bulgaria"
-   },
-   {
-    "lat": 48.6,
-    "lon": 7.7,
-    "stake": 148675,
-    "name": "HashKey Cloud",
-    "loc": "Strasbourg, France"
-   },
-   {
     "lat": 37.5,
     "lon": -6.0,
-    "stake": 148616,
+    "stake": 148638,
     "name": "Low Fee Validation TOP API \ud83d\udd25",
     "loc": "La Rinconada, Spain"
    },
    {
-    "lat": 34.1,
-    "lon": -118.2,
-    "stake": 147033,
-    "name": "Sunshine",
-    "loc": "Los Angeles, United States"
+    "lat": 48.6,
+    "lon": 7.7,
+    "stake": 148507,
+    "name": "HashKey Cloud",
+    "loc": "Strasbourg, France"
    },
    {
     "lat": 52.2,
     "lon": 21.0,
-    "stake": 146920,
+    "stake": 147349,
     "name": "Solana Ukraine \ud83c\uddfa\ud83c\udde6",
     "loc": "Warsaw, Poland"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 146226,
-    "name": "Sign Labs \ud83e\udd1f",
+    "stake": 147088,
+    "name": "Sunshine",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 145743,
+    "stake": 145818,
     "name": "Project Super",
     "loc": "Hong Kong, Hong Kong"
    },
    {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 145356,
-    "name": "Windfall",
-    "loc": "Singapore, Singapore"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 145338,
+    "stake": 145423,
     "name": "Vault",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 20.6,
-    "lon": -100.4,
-    "stake": 143578,
-    "name": "Fast Runner",
-    "loc": "Santiago de Queretaro, Mexico"
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 145415,
+    "name": "Windfall",
+    "loc": "Singapore, Singapore"
+   },
+   {
+    "lat": 52.2,
+    "lon": 21.0,
+    "stake": 144651,
+    "name": "Marco Polo 0% Fee +MEV",
+    "loc": "Warsaw, Poland"
    },
    {
     "lat": 59.9,
     "lon": 10.7,
-    "stake": 143545,
+    "stake": 144096,
     "name": "L0vd 0% fee +MEV",
     "loc": "Oslo, Norway"
    },
    {
+    "lat": 20.6,
+    "lon": -100.4,
+    "stake": 143851,
+    "name": "Fast Runner",
+    "loc": "Santiago de Queretaro, Mexico"
+   },
+   {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 143437,
+    "stake": 143749,
     "name": "Cirro",
     "loc": "Hong Kong, Hong Kong"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 143351,
-    "name": "xFin Labs",
+    "stake": 143523,
+    "name": "\ud83e\uddec HelixNode 0% fee \ud83e\uddec",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 143241,
-    "name": "\ud83e\uddec HelixNode 0% fee \ud83e\uddec",
+    "stake": 143448,
+    "name": "xFin Labs",
     "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 45.5,
+    "lon": -73.6,
+    "stake": 143417,
+    "name": "Golden Tower Staking",
+    "loc": "Montreal, Canada"
    },
    {
     "lat": 53.6,
     "lon": 10.0,
-    "stake": 141393,
+    "stake": 141460,
     "name": "Yurbason",
     "loc": "Hamburg, Germany"
    },
    {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 140966,
+    "stake": 141152,
     "name": "Stake.Cake",
     "loc": "Rotterdam, Netherlands"
    },
    {
-    "lat": 52.2,
-    "lon": 21.0,
-    "stake": 140615,
-    "name": "Marco Polo 0% Fee +MEV",
-    "loc": "Warsaw, Poland"
-   },
-   {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 140159,
+    "stake": 140226,
     "name": "CatalystX - Innovation OnChain",
     "loc": "Rotterdam, Netherlands"
    },
    {
-    "lat": 37.3,
-    "lon": -121.9,
-    "stake": 140035,
-    "name": "Solid State Nodes",
-    "loc": "San Jose, United States"
-   },
-   {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 139408,
+    "stake": 140110,
     "name": "Superteam Brazil",
     "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 138434,
+    "stake": 139220,
     "name": "Gotas",
     "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 138319,
+    "stake": 138339,
     "name": "",
     "loc": "Woerden, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 138273,
+    "stake": 138293,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 138107,
+    "stake": 138176,
     "name": "StakeThat +MEV",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 137737,
+    "stake": 137902,
     "name": "THW Validator",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 137632,
+    "stake": 137703,
     "name": "The Library",
     "loc": "Singapore, Singapore"
    },
    {
-    "lat": 41.9,
-    "lon": -87.7,
-    "stake": 136274,
-    "name": "Chive \ud83c\udf31: 0% Fee + bonus via chSol",
-    "loc": "Chicago, United States"
+    "lat": 52.4,
+    "lon": 4.6,
+    "stake": 137409,
+    "name": "CyberAlex \ud83d\udc51 MEV",
+    "loc": "Haarlem, Netherlands"
    },
    {
-    "lat": 22.3,
-    "lon": 114.2,
-    "stake": 136240,
-    "name": "Nova Consortium",
-    "loc": "Hong Kong, Hong Kong"
-   },
-   {
-    "lat": -23.5,
-    "lon": -46.6,
-    "stake": 134021,
-    "name": "Cloak",
-    "loc": "Sao Paulo, Brazil"
+    "lat": 59.9,
+    "lon": 30.3,
+    "stake": 136985,
+    "name": "Easytoken.me",
+    "loc": "Saint Petersburg, Russian Federation"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 133574,
-    "name": "RevTec | 100% Block Reward",
+    "stake": 136931,
+    "name": "Zephyr",
     "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 22.3,
+    "lon": 114.2,
+    "stake": 136550,
+    "name": "Nova Consortium",
+    "loc": "Hong Kong, Hong Kong"
+   },
+   {
+    "lat": 41.9,
+    "lon": -87.7,
+    "stake": 135943,
+    "name": "InfiniteSOL",
+    "loc": "Chicago, United States"
    },
    {
     "lat": 48.6,
     "lon": 7.7,
-    "stake": 133278,
+    "stake": 134789,
     "name": "polkachu.com",
     "loc": "Strasbourg, France"
    },
    {
+    "lat": -23.5,
+    "lon": -46.6,
+    "stake": 134730,
+    "name": "Cloak",
+    "loc": "Sao Paulo, Brazil"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 133242,
+    "stake": 134178,
     "name": "AiSol",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 41.9,
+    "lon": -87.7,
+    "stake": 133919,
+    "name": "Chive \ud83c\udf31: 0% Fee + bonus via chSol",
+    "loc": "Chicago, United States"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 133543,
+    "name": "RevTec | 100% Block Reward",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 132858,
+    "stake": 132919,
     "name": "Solana Japan Validator\ud83c\uddef\ud83c\uddf5",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 132599,
+    "stake": 132825,
     "name": "Lumos Maxima",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 132544,
+    "stake": 132471,
     "name": "AndrewInUA",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 132329,
+    "stake": 132367,
     "name": "Lifinity Protocol",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 59.9,
-    "lon": 30.3,
-    "stake": 131937,
-    "name": "Easytoken.me",
-    "loc": "Saint Petersburg, Russian Federation"
-   },
-   {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 131667,
+    "stake": 131888,
     "name": "JDO Mainnet Validator",
     "loc": "Stockholm, Sweden"
    },
    {
-    "lat": 37.3,
-    "lon": -121.9,
-    "stake": 130529,
-    "name": "LEVMA - 0% fee",
-    "loc": "San Jose, United States"
+    "lat": -23.5,
+    "lon": -46.6,
+    "stake": 130605,
+    "name": "Famous Foxes",
+    "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 129787,
+    "stake": 129862,
     "name": "Validation Cloud",
     "loc": "Chicago, United States"
    },
    {
     "lat": 38.9,
     "lon": -77.0,
-    "stake": 129558,
+    "stake": 129424,
     "name": "Solayer Validator [5% Commission + 100% ",
     "loc": "Washington, United States"
-   },
-   {
-    "lat": -23.5,
-    "lon": -46.6,
-    "stake": 129476,
-    "name": "Famous Foxes",
-    "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": 40.7,
@@ -5554,498 +5451,505 @@
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 128704,
+    "stake": 128980,
     "name": "LakeStake",
     "loc": "Chicago, United States"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 128003,
+    "stake": 128023,
     "name": "PHASE",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 41.9,
-    "lon": -87.7,
-    "stake": 127211,
-    "name": "Stake Shark",
-    "loc": "Chicago, United States"
-   },
-   {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 126523,
-    "name": "Theta",
-    "loc": "Tokyo, Japan"
-   },
-   {
-    "lat": 22.3,
-    "lon": 114.2,
-    "stake": 126178,
-    "name": "AVNU",
-    "loc": "Hong Kong, Hong Kong"
-   },
-   {
     "lat": 33.7,
     "lon": -84.4,
-    "stake": 126140,
+    "stake": 127265,
     "name": "Anode \u26a1\ufe0f Beta",
     "loc": "Atlanta, United States"
    },
    {
+    "lat": 41.9,
+    "lon": -87.7,
+    "stake": 126968,
+    "name": "Stake Shark",
+    "loc": "Chicago, United States"
+   },
+   {
+    "lat": 52.2,
+    "lon": 21.0,
+    "stake": 126542,
+    "name": "Aurora Validator",
+    "loc": "Warsaw, Poland"
+   },
+   {
+    "lat": 52.2,
+    "lon": 21.0,
+    "stake": 126540,
+    "name": "Mira Validator",
+    "loc": "Warsaw, Poland"
+   },
+   {
+    "lat": 22.3,
+    "lon": 114.2,
+    "stake": 126344,
+    "name": "AVNU",
+    "loc": "Hong Kong, Hong Kong"
+   },
+   {
+    "lat": -23.5,
+    "lon": -46.6,
+    "stake": 126167,
+    "name": "ABREU Foundation",
+    "loc": "Sao Paulo, Brazil"
+   },
+   {
     "lat": 40.7,
     "lon": -74.2,
-    "stake": 125679,
+    "stake": 125699,
     "name": "Temporal Opal",
     "loc": "Newark, United States"
    },
    {
     "lat": 34.7,
     "lon": 135.5,
-    "stake": 125523,
+    "stake": 125548,
     "name": "Limitless Systems",
     "loc": "Osaka, Japan"
    },
    {
-    "lat": -23.5,
-    "lon": -46.6,
-    "stake": 125403,
-    "name": "ABREU Foundation",
-    "loc": "Sao Paulo, Brazil"
-   },
-   {
-    "lat": 53.6,
-    "lon": 10.0,
-    "stake": 125344,
-    "name": "Capital Alliance \ud83d\udd25",
-    "loc": "Hamburg, Germany"
-   },
-   {
-    "lat": 52.2,
-    "lon": 21.0,
-    "stake": 124130,
-    "name": "Aurora Validator",
-    "loc": "Warsaw, Poland"
-   },
-   {
     "lat": 20.6,
     "lon": -100.4,
-    "stake": 124101,
+    "stake": 125373,
     "name": "Dragon Trust Stake",
     "loc": "Santiago de Queretaro, Mexico"
    },
    {
+    "lat": 37.3,
+    "lon": -121.9,
+    "stake": 125028,
+    "name": "Solid State Nodes",
+    "loc": "San Jose, United States"
+   },
+   {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 124927,
+    "name": "Theta",
+    "loc": "Tokyo, Japan"
+   },
+   {
+    "lat": 34.1,
+    "lon": -118.2,
+    "stake": 123923,
+    "name": "OranG3cluB",
+    "loc": "Los Angeles, United States"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 123824,
+    "stake": 123843,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 123704,
+    "stake": 123766,
     "name": "Squads",
     "loc": "Los Angeles, United States"
    },
    {
-    "lat": 41.9,
-    "lon": -87.7,
-    "stake": 123084,
-    "name": "PENGU Validator",
-    "loc": "Chicago, United States"
-   },
-   {
-    "lat": 52.2,
-    "lon": 21.0,
-    "stake": 122835,
-    "name": "Mira Validator",
-    "loc": "Warsaw, Poland"
-   },
-   {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 122648,
-    "name": "MAVAN Infrastructure",
-    "loc": "Singapore, Singapore"
-   },
-   {
-    "lat": 34.1,
-    "lon": -118.2,
-    "stake": 122480,
-    "name": "OranG3cluB",
-    "loc": "Los Angeles, United States"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.6,
-    "stake": 122350,
-    "name": "CyberAlex \ud83d\udc51 MEV",
-    "loc": "Haarlem, Netherlands"
-   },
-   {
     "lat": 47.0,
     "lon": 32.0,
-    "stake": 121881,
+    "stake": 123603,
     "name": "ex1arey",
     "loc": "Mykolaiv, Ukraine"
    },
    {
+    "lat": 41.9,
+    "lon": -87.7,
+    "stake": 123337,
+    "name": "PENGU Validator",
+    "loc": "Chicago, United States"
+   },
+   {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 122691,
+    "name": "MAVAN Infrastructure",
+    "loc": "Singapore, Singapore"
+   },
+   {
     "lat": 44.4,
     "lon": 26.1,
-    "stake": 121863,
+    "stake": 122569,
     "name": "01node",
     "loc": "Bucharest, Romania"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 121408,
+    "stake": 121660,
     "name": "0node.io",
     "loc": "Ogden, United States"
    },
    {
     "lat": 40.5,
     "lon": -74.4,
-    "stake": 121369,
+    "stake": 121289,
     "name": "Satellite Staking",
     "loc": "Piscataway, United States"
    },
    {
+    "lat": 37.3,
+    "lon": -121.9,
+    "stake": 120078,
+    "name": "LEVMA - 0% fee",
+    "loc": "San Jose, United States"
+   },
+   {
+    "lat": 53.6,
+    "lon": 10.0,
+    "stake": 119625,
+    "name": "Capital Alliance \ud83d\udd25",
+    "loc": "Hamburg, Germany"
+   },
+   {
     "lat": 51.5,
     "lon": -0.6,
-    "stake": 118898,
+    "stake": 119263,
     "name": "fat tails lab",
     "loc": "Slough, United Kingdom"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 118815,
+    "stake": 118930,
     "name": "cp0x_by_STAKRspace",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 41.9,
-    "lon": -87.7,
-    "stake": 117925,
-    "name": "InfiniteSOL",
-    "loc": "Chicago, United States"
+    "lat": 59.9,
+    "lon": 10.7,
+    "stake": 117963,
+    "name": "Luke",
+    "loc": "Oslo, Norway"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 117098,
+    "stake": 117182,
     "name": "STEALTH",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 116423,
+    "stake": 116350,
     "name": "11ama Validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 116021,
+    "stake": 116206,
     "name": "Choplet Studios",
     "loc": "Hong Kong, Hong Kong"
    },
    {
-    "lat": 59.9,
-    "lon": 10.7,
-    "stake": 115576,
-    "name": "Luke",
-    "loc": "Oslo, Norway"
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 115339,
+    "name": "Sec3",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 37.3,
+    "lon": -121.9,
+    "stake": 115287,
+    "name": "Sextant",
+    "loc": "San Jose, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 114581,
+    "stake": 114732,
     "name": "Tapedrive",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 114593,
+    "name": "Moutai Validator \ud83d\ude80 Performant, Secure an",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 114249,
+    "name": "Solana Vibe Station",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 114141,
+    "stake": 114215,
     "name": "DICS - Degen Infrastructure Core Service",
     "loc": "Ogden, United States"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 114134,
-    "name": "Sec3",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 113900,
-    "name": "Solana Vibe Station",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 113580,
-    "name": "Moutai Validator \ud83d\ude80 Performant, Secure an",
+    "stake": 113883,
+    "name": "T-STAKE Systems",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 112985,
+    "stake": 113066,
     "name": "Charity Soul",
     "loc": "Hong Kong, Hong Kong"
    },
    {
-    "lat": 40.7,
-    "lon": -74.0,
-    "stake": 112392,
-    "name": "The Lode (Sentries)",
-    "loc": "New York City, United States"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 112217,
+    "stake": 112871,
     "name": "Edgevana",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 34.1,
-    "lon": -118.2,
-    "stake": 112183,
-    "name": "EvasMainnet",
-    "loc": "Los Angeles, United States"
+    "lat": 40.7,
+    "lon": -74.0,
+    "stake": 112545,
+    "name": "The Lode (Sentries)",
+    "loc": "New York City, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 112001,
+    "stake": 112290,
     "name": "bloXroute EU",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 111938,
+    "stake": 112249,
+    "name": "EvasMainnet",
+    "loc": "Los Angeles, United States"
+   },
+   {
+    "lat": 34.1,
+    "lon": -118.2,
+    "stake": 112022,
     "name": "Solana Qubits",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 111917,
+    "stake": 111991,
     "name": "The Chimpions",
     "loc": "Hong Kong, Hong Kong"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 111201,
-    "name": "Zephyr",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 111195,
-    "name": "T-STAKE Systems",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 110971,
+    "stake": 110955,
     "name": "Blossom",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 110607,
+    "stake": 110863,
     "name": "Magic Eden Validator",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 110586,
+    "stake": 110845,
     "name": "Tane",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 110408,
+    "stake": 110421,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 20.6,
-    "lon": -100.4,
-    "stake": 110245,
-    "name": "MAS DeFi",
-    "loc": "Santiago de Queretaro, Mexico"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 109652,
+    "stake": 110030,
     "name": "KEY3",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 109199,
+    "stake": 109437,
     "name": "Axis",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 20.6,
+    "lon": -100.4,
+    "stake": 109427,
+    "name": "MAS DeFi",
+    "loc": "Santiago de Queretaro, Mexico"
+   },
+   {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 109188,
+    "stake": 109242,
     "name": "Kyzzen",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 108739,
+    "stake": 108926,
     "name": "Bay3",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 108055,
+    "stake": 108099,
     "name": "Ded Monkes",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 107864,
+    "stake": 107929,
     "name": "Nebula Node",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 107165,
+    "stake": 107235,
     "name": "Huisky Staking",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 106615,
+    "stake": 106679,
     "name": "Eyenotion",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 106256,
+    "stake": 106318,
     "name": "Luna Labs",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 103671,
+    "stake": 103675,
     "name": "Project 0 Horizon",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 103548,
+    "stake": 103620,
     "name": "Black Sea Gold",
     "loc": "Stockholm, Sweden"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 103387,
+    "stake": 103436,
     "name": "TdrSys",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 37.3,
-    "lon": -121.9,
-    "stake": 103180,
-    "name": "Sextant",
-    "loc": "San Jose, United States"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 102856,
-    "name": "",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 102688,
+    "stake": 103333,
     "name": "Stand With Ukraine | 0% Commission + MEV",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 50.4,
-    "lon": 8.1,
-    "stake": 102545,
-    "name": "0% Fees | Easy 2 Stake | Jito MEV",
-    "loc": "Limburg an der Lahn, Germany"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 102204,
-    "name": "MeshMap",
-    "loc": "Amsterdam, Netherlands"
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 102869,
+    "name": "",
+    "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 102179,
+    "stake": 102467,
     "name": "\u4f5b\u91d1\u75af Solana Chinese Community",
     "loc": "Ogden, United States"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 102246,
+    "name": "MeshMap",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 101780,
+    "stake": 101853,
     "name": "LI.FI",
     "loc": "Hong Kong, Hong Kong"
    },
    {
+    "lat": 50.4,
+    "lon": 8.1,
+    "stake": 101817,
+    "name": "0% Fees | Easy 2 Stake | Jito MEV",
+    "loc": "Limburg an der Lahn, Germany"
+   },
+   {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 100610,
+    "stake": 100884,
     "name": "mallow",
     "loc": "Sao Paulo, Brazil"
    },
    {
     "lat": 53.5,
     "lon": -2.2,
-    "stake": 100299,
+    "stake": 100314,
     "name": "Table Rock Jungle Lodge",
     "loc": "Manchester, United Kingdom"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 100125,
+    "stake": 100124,
     "name": "Go by Jupiter",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 100023,
+    "name": "\ud83e\ude90 To The Stars \ud83e\ude90",
+    "loc": "Tokyo, Japan"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 100018,
+    "name": "Banana Business (BB)",
     "loc": "Frankfurt am Main, Germany"
    },
    {
@@ -6056,247 +5960,219 @@
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 99775,
-    "name": "Banana Business (BB)",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 99537,
-    "name": "\ud83e\ude90 To The Stars \ud83e\ude90",
-    "loc": "Tokyo, Japan"
-   },
-   {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 98593,
+    "stake": 98851,
     "name": "DSM-01",
     "loc": "Singapore, Singapore"
    },
    {
+    "lat": -23.5,
+    "lon": -46.6,
+    "stake": 98466,
+    "name": "Yield Lab",
+    "loc": "Sao Paulo, Brazil"
+   },
+   {
     "lat": 40.8,
     "lon": -111.9,
-    "stake": 98192,
+    "stake": 98254,
     "name": "Pesky Penguins \ud83d\udc27\u26a1\ufe0f NOOT NOOT",
     "loc": "Salt Lake City, United States"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 97920,
-    "name": "Raposa Coffee",
-    "loc": "Singapore, Singapore"
-   },
-   {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 97811,
+    "stake": 98082,
     "name": "Somos Validator",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 97781,
+    "stake": 98047,
     "name": "TomYum",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": -23.5,
-    "lon": -46.6,
-    "stake": 97558,
-    "name": "Yield Lab",
-    "loc": "Sao Paulo, Brazil"
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 97980,
+    "name": "Raposa Coffee",
+    "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
-    "lon": 8.7,
-    "stake": 97382,
-    "name": "xSTAKE | 0% fee",
-    "loc": "Frankfurt am Main, Germany"
+    "lon": 14.4,
+    "stake": 97309,
+    "name": "Paddy | Superteam Ireland",
+    "loc": "Prague, Czechia"
    },
    {
     "lat": 36.2,
     "lon": -115.1,
-    "stake": 97356,
+    "stake": 97225,
     "name": "Xandeum Labs low fee + MEV = \ud83d\udd25APY %",
     "loc": "Las Vegas, United States"
    },
    {
     "lat": 50.1,
+    "lon": 8.7,
+    "stake": 97207,
+    "name": "xSTAKE | 0% fee",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
     "lon": 8.5,
-    "stake": 97097,
+    "stake": 97151,
     "name": "Solarius\u2600\ufe0f",
     "loc": "Hattersheim am Main, Germany"
    },
    {
-    "lat": 50.1,
-    "lon": 14.4,
-    "stake": 97069,
-    "name": "Paddy | Superteam Ireland",
-    "loc": "Prague, Czechia"
-   },
-   {
-    "lat": 51.5,
-    "lon": -0.1,
-    "stake": 96484,
-    "name": "",
-    "loc": "London, United Kingdom"
-   },
-   {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 95628,
+    "stake": 95709,
     "name": "Odyssey",
     "loc": "Hong Kong, Hong Kong"
    },
    {
     "lat": 25.8,
     "lon": -80.2,
-    "stake": 95558,
+    "stake": 95627,
     "name": "Nam-dok-mai \ud83e\udd11 stake-earn-repeat",
     "loc": "Miami, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 95033,
+    "stake": 95100,
     "name": "BOOP Wizard",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 55.9,
     "lon": 23.3,
-    "stake": 94735,
+    "stake": 95010,
     "name": "Forbole",
     "loc": "Siauliai, Lithuania"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 93745,
+    "name": "DataHive AI | Missions",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 38.9,
+    "lon": -77.0,
+    "stake": 93704,
+    "name": "Saga DAO",
+    "loc": "Washington, United States"
+   },
+   {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 93604,
+    "stake": 93699,
     "name": "Vybe Validator",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 93481,
-    "name": "DataHive AI | Missions",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 93434,
+    "stake": 93489,
     "name": "Wave",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 38.9,
-    "lon": -77.0,
-    "stake": 93260,
-    "name": "Saga DAO",
-    "loc": "Washington, United States"
+    "lat": 41.9,
+    "lon": -87.7,
+    "stake": 93405,
+    "name": "EAT TRIBE",
+    "loc": "Chicago, United States"
    },
    {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 92871,
+    "stake": 93259,
     "name": "Nodance \ud83d\udc83 00",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 52.4,
-    "lon": 4.6,
-    "stake": 92861,
-    "name": "StakeITeasy\ud83d\ude80High APY + low fee\u2705 + MEV\ud83d\udd25",
-    "loc": "Haarlem, Netherlands"
-   },
-   {
-    "lat": 52.4,
     "lon": 4.9,
-    "stake": 92409,
+    "stake": 92461,
     "name": "WestSide \ud83d\udd96",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 52.4,
+    "lon": 4.6,
+    "stake": 92442,
+    "name": "StakeITeasy\ud83d\ude80High APY + low fee\u2705 + MEV\ud83d\udd25",
+    "loc": "Haarlem, Netherlands"
+   },
+   {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 92211,
+    "stake": 92274,
     "name": "Hodl & Hodl LLLP",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 41.9,
-    "lon": -87.7,
-    "stake": 92166,
-    "name": "EAT TRIBE",
-    "loc": "Chicago, United States"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 92069,
-    "name": "rossi-mainnet",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 92020,
+    "stake": 92089,
     "name": "Dicky",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 91975,
-    "name": "[NODERS]",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 91921,
-    "name": "SoLove",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 91725,
+    "stake": 92026,
     "name": "Suzuko Stake",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 91558,
+    "stake": 91620,
     "name": "Mice Stakin'",
     "loc": "Tokyo, Japan"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 91483,
+    "name": "rossi-mainnet",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 91094,
+    "stake": 91160,
     "name": "Dust Eleven",
     "loc": "Tokyo, Japan"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 91112,
+    "name": "[NODERS]",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 42.0,
     "lon": -88.0,
-    "stake": 90160,
+    "stake": 90547,
     "name": "FREEZZ",
     "loc": "Elk Grove, United States"
    },
    {
     "lat": 22.3,
     "lon": 114.2,
-    "stake": 89249,
+    "stake": 89302,
     "name": "Range",
     "loc": "Hong Kong, Hong Kong"
    },
@@ -6308,88 +6184,88 @@
     "loc": "Tokyo, Japan"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 88775,
+    "name": "hokuto validator",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 88394,
+    "stake": 88732,
     "name": "Gojira",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 88210,
+    "stake": 88449,
     "name": "Abacus",
     "loc": "Chicago, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 88086,
+    "stake": 88101,
     "name": "KAST",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 87398,
+    "stake": 87460,
     "name": "Quantix",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 86901,
+    "stake": 86916,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 86240,
-    "name": "",
-    "loc": "Tokyo, Japan"
-   },
-   {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 85963,
+    "stake": 86366,
     "name": "The Mindfolk",
     "loc": "Sao Paulo, Brazil"
    },
    {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 86251,
+    "name": "",
+    "loc": "Tokyo, Japan"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 85075,
+    "name": "SoLove",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 84939,
+    "stake": 84949,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 84219,
+    "stake": 84231,
     "name": "Staking Kiwi",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 83977,
-    "name": "hokuto validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 40.5,
     "lon": -74.4,
-    "stake": 83944,
+    "stake": 84015,
     "name": "Gaxx Validator",
     "loc": "Piscataway, United States"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 82885,
-    "name": "Node Integration",
-    "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 43.7,
@@ -6399,172 +6275,179 @@
     "loc": "Toronto, Canada"
    },
    {
+    "lat": -34.6,
+    "lon": -58.4,
+    "stake": 82332,
+    "name": "Mesh Validator",
+    "loc": "Buenos Aires, Argentina"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 82058,
+    "stake": 82303,
     "name": "Firstset",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 81577,
+    "name": "TopReward - 0% fee and mev, top APY!",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 81117,
+    "stake": 81359,
     "name": "3SDK",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 80881,
+    "stake": 80953,
     "name": "\ud83e\udd16 RoboRun.xyz",
     "loc": "New York City, United States"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 79978,
-    "name": "TopReward - 0% fee and mev, top APY!",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 40.8,
     "lon": -111.9,
-    "stake": 79727,
+    "stake": 79788,
     "name": "Lua Sol Labs",
     "loc": "Salt Lake City, United States"
    },
    {
-    "lat": -34.6,
-    "lon": -58.4,
-    "stake": 79553,
-    "name": "Mesh Validator",
-    "loc": "Buenos Aires, Argentina"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 79389,
+    "stake": 79660,
     "name": "Tinydancer",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 52.5,
     "lon": 13.4,
-    "stake": 78795,
+    "stake": 78645,
     "name": "ERPC",
     "loc": "Berlin, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 78320,
+    "stake": 78499,
     "name": "NTT DOCOMO GLOBAL",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 77390,
+    "stake": 77662,
     "name": "Citizen Node",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": -23.5,
     "lon": -46.6,
-    "stake": 77307,
+    "stake": 77653,
     "name": "Salmon Wallet",
     "loc": "Sao Paulo, Brazil"
    },
    {
-    "lat": 1.3,
-    "lon": 103.9,
-    "stake": 76908,
-    "name": "Mythx",
-    "loc": "Singapore, Singapore"
-   },
-   {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 76900,
+    "stake": 77567,
     "name": "SteakStache",
     "loc": "Ogden, United States"
    },
    {
+    "lat": 1.3,
+    "lon": 103.9,
+    "stake": 77219,
+    "name": "Mythx",
+    "loc": "Singapore, Singapore"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 75919,
+    "stake": 76165,
     "name": "Solplanet Validator",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 75652,
+    "stake": 75920,
     "name": "pico\ud83d\ude44.sol",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 75200,
+    "name": "Kawil",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
     "lat": 51.9,
     "lon": 4.5,
-    "stake": 75018,
+    "stake": 74891,
     "name": "Litx - 0% Commission",
     "loc": "Rotterdam, Netherlands"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 74952,
-    "name": "Kawil",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 74599,
+    "stake": 74671,
     "name": "Aepalizage",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 74227,
+    "stake": 74489,
     "name": "Mellow Yellow",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 74074,
+    "stake": 74346,
     "name": "Pine Analytics",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 72864,
+    "stake": 73091,
     "name": "OneLink Solutions",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 72724,
+    "stake": 72784,
     "name": "Zen Operators",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 40.5,
+    "lon": -74.4,
+    "stake": 72446,
+    "name": "GERSIA",
+    "loc": "Piscataway, United States"
+   },
+   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 72408,
+    "stake": 72230,
     "name": "Solary | +MEV",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 40.5,
-    "lon": -74.4,
-    "stake": 72361,
-    "name": "GERSIA",
-    "loc": "Piscataway, United States"
+    "lat": 51.5,
+    "lon": -0.1,
+    "stake": 72197,
+    "name": "",
+    "loc": "London, United Kingdom"
    },
    {
     "lat": 1.3,
@@ -6576,91 +6459,84 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 70803,
+    "stake": 70840,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.7,
     "lon": 3.2,
-    "stake": 70629,
+    "stake": 70641,
     "name": "",
     "loc": "Wattrelos, France"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 70084,
-    "name": "AutoStake \u26a1\ufe0f 0% fee",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 70029,
+    "stake": 70165,
     "name": "The Vault Research Validator",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 69099,
+    "name": "AutoStake \u26a1\ufe0f 0% fee",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 68083,
+    "stake": 68094,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 32.4,
     "lon": -95.3,
-    "stake": 67878,
+    "stake": 67887,
     "name": "Validatize Validator",
     "loc": "Tyler, United States"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 67497,
+    "stake": 67766,
     "name": "Kisetsu Stake",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 66869,
+    "stake": 67106,
     "name": "Gleam",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 66504,
+    "stake": 66898,
     "name": "Epoch.Day",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 65784,
+    "stake": 66065,
     "name": "Systems",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 63452,
+    "stake": 63707,
     "name": "Vandal",
     "loc": "Tokyo, Japan"
    },
    {
-    "lat": 52.4,
-    "lon": 4.9,
-    "stake": 61974,
-    "name": "livechanger",
-    "loc": "Amsterdam, Netherlands"
-   },
-   {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 61349,
+    "stake": 61359,
     "name": "",
     "loc": "Woerden, Netherlands"
    },
@@ -6674,84 +6550,84 @@
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 60358,
+    "stake": 60704,
     "name": "Blue Sky",
     "loc": "Singapore, Singapore"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 60007,
+    "stake": 60293,
     "name": "Telemetry",
     "loc": "Singapore, Singapore"
    },
    {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 59468,
+    "name": "Lilith",
+    "loc": "Tokyo, Japan"
+   },
+   {
     "lat": 32.8,
     "lon": -96.8,
-    "stake": 59334,
+    "stake": 59342,
     "name": "",
     "loc": "Dallas, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 59291,
+    "stake": 59300,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 59281,
+    "stake": 59289,
     "name": "",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 59209,
+    "stake": 59216,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 32.8,
     "lon": -96.8,
-    "stake": 59205,
+    "stake": 59214,
     "name": "",
     "loc": "Dallas, United States"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 59200,
-    "name": "Lilith",
-    "loc": "Tokyo, Japan"
-   },
-   {
-    "lat": 35.7,
-    "lon": 139.7,
-    "stake": 59061,
+    "stake": 59069,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 41.9,
     "lon": -87.7,
-    "stake": 58941,
+    "stake": 58949,
     "name": "",
     "loc": "Chicago, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 58674,
+    "stake": 58684,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 58275,
+    "stake": 58541,
     "name": "Royal",
     "loc": "Tokyo, Japan"
    },
@@ -6765,7 +6641,7 @@
    {
     "lat": 40.5,
     "lon": -112.1,
-    "stake": 58196,
+    "stake": 58202,
     "name": "",
     "loc": "Bingham, United States"
    },
@@ -6779,100 +6655,100 @@
    {
     "lat": 40.5,
     "lon": -112.1,
-    "stake": 58095,
+    "stake": 58104,
     "name": "",
     "loc": "Bingham, United States"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 57559,
+    "stake": 57827,
     "name": "Janitor",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 57470,
+    "stake": 57739,
     "name": "CH Dev",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 57095,
+    "stake": 57103,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 33.7,
     "lon": -84.4,
-    "stake": 56792,
+    "stake": 56950,
     "name": "SUNREN",
     "loc": "Atlanta, United States"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 56655,
+    "stake": 56923,
     "name": "STEVE",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 40.7,
     "lon": -74.0,
-    "stake": 56085,
+    "stake": 55897,
     "name": "Legends",
     "loc": "New York City, United States"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 54401,
+    "stake": 54409,
     "name": "",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 52922,
+    "stake": 53728,
     "name": "WinStake Labs",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 52859,
+    "stake": 53028,
     "name": "DeepStake",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 52525,
+    "stake": 52227,
     "name": "Mad Lads",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 41.2,
+    "lon": -112.0,
+    "stake": 49629,
+    "name": "1XP",
+    "loc": "Ogden, United States"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 49558,
+    "stake": 49525,
     "name": "Bluestone \ud83d\udc99",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 55.0,
     "lon": 82.9,
-    "stake": 49394,
+    "stake": 49402,
     "name": "Serhio911",
     "loc": "Novosibirsk, Russian Federation"
-   },
-   {
-    "lat": 41.2,
-    "lon": -112.0,
-    "stake": 49360,
-    "name": "1XP",
-    "loc": "Ogden, United States"
    },
    {
     "lat": 50.1,
@@ -6884,7 +6760,7 @@
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 47111,
+    "stake": 47118,
     "name": "Solopia",
     "loc": "Amsterdam, Netherlands"
    },
@@ -6898,105 +6774,133 @@
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 41592,
+    "stake": 41402,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 41093,
+    "name": "Vortex \ud83c\udf2a\ufe0f",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
     "lat": 34.1,
     "lon": -118.2,
-    "stake": 40898,
+    "stake": 40980,
     "name": "Suoha",
     "loc": "Los Angeles, United States"
    },
    {
     "lat": 40.5,
     "lon": -74.4,
-    "stake": 40498,
+    "stake": 40764,
     "name": "crypto-jack-sparrow",
     "loc": "Piscataway, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 40417,
+    "stake": 40682,
     "name": "Polaris Lab",
+    "loc": "Frankfurt am Main, Germany"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 40413,
+    "name": "Node Integration",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 52.4,
+    "lon": 4.9,
+    "stake": 40065,
+    "name": "livechanger",
+    "loc": "Amsterdam, Netherlands"
+   },
+   {
+    "lat": 50.1,
+    "lon": 8.7,
+    "stake": 37612,
+    "name": "VaultImgPoc",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 37615,
-    "name": "VaultImgPoc",
+    "stake": 37269,
+    "name": "BULK",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 41.2,
     "lon": -112.0,
-    "stake": 37246,
+    "stake": 37251,
     "name": "",
     "loc": "Ogden, United States"
    },
    {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 36354,
-    "name": "BULK",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
     "lat": 48.9,
     "lon": 2.4,
-    "stake": 32506,
+    "stake": 32480,
     "name": "Private",
     "loc": "Aubervilliers, France"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 31571,
+    "stake": 31576,
     "name": "Speedlanding Validator",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 31120,
+    "stake": 31124,
     "name": "Rain Works\ud83d\udca7MEV\ud83d\udca70% fees",
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 51.5,
+    "lon": -0.1,
+    "stake": 30256,
+    "name": "Syndica",
+    "loc": "London, United Kingdom"
+   },
+   {
     "lat": 60.2,
     "lon": 24.9,
-    "stake": 30087,
+    "stake": 30091,
     "name": "EAC",
     "loc": "Helsinki, Finland"
    },
    {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 29625,
+    "stake": 29630,
     "name": "P2P.org Labs",
     "loc": "Woerden, Netherlands"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 27735,
+    "stake": 27738,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 25030,
+    "stake": 24964,
     "name": "\ud83c\udf00Quantum Private!",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 24366,
+    "stake": 24364,
     "name": "Going Offline",
     "loc": "Frankfurt am Main, Germany"
    },
@@ -7010,49 +6914,42 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 23737,
+    "stake": 23732,
     "name": "Quantum Crypto",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 43.7,
     "lon": -79.4,
-    "stake": 23367,
+    "stake": 23190,
     "name": "StakeChain",
     "loc": "Toronto, Canada"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 20613,
+    "stake": 20616,
     "name": "U1S1 Validator \ud83d\ude80 Performant, Secure and ",
-    "loc": "Frankfurt am Main, Germany"
-   },
-   {
-    "lat": 50.1,
-    "lon": 8.7,
-    "stake": 20402,
-    "name": "Vortex \ud83c\udf2a\ufe0f",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 32.8,
     "lon": -96.8,
-    "stake": 15771,
+    "stake": 15773,
     "name": "IBRL",
     "loc": "Dallas, United States"
    },
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 15471,
+    "stake": 15474,
     "name": "XStake Validator",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 59.3,
     "lon": 18.1,
-    "stake": 14057,
+    "stake": 14074,
     "name": "",
     "loc": "Stockholm, Sweden"
    },
@@ -7073,70 +6970,63 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 12331,
+    "stake": 12333,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
-    "lat": 45.5,
-    "lon": -73.6,
-    "stake": 12122,
-    "name": "FalconX",
-    "loc": "Montreal, Canada"
+    "lat": 40.7,
+    "lon": -74.2,
+    "stake": 11949,
+    "name": "YYDS Validator \ud83d\ude80 Performant, Secure and ",
+    "loc": "Newark, United States"
    },
    {
     "lat": 25.8,
     "lon": -80.2,
-    "stake": 11874,
+    "stake": 11875,
     "name": "Bitprim SOL Validator",
     "loc": "Miami, United States"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 11575,
+    "stake": 11576,
     "name": "Cryptology",
     "loc": "Amsterdam, Netherlands"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 11437,
+    "stake": 11439,
     "name": "Blockdaemon \ud83e\uddf1\ud83d\udc7f Validator",
     "loc": "London, United Kingdom"
    },
    {
     "lat": 1.3,
     "lon": 103.9,
-    "stake": 11403,
+    "stake": 11404,
     "name": "Coinbase 06",
     "loc": "Singapore, Singapore"
    },
    {
-    "lat": 40.7,
-    "lon": -74.2,
-    "stake": 11288,
-    "name": "YYDS Validator \ud83d\ude80 Performant, Secure and ",
-    "loc": "Newark, United States"
-   },
-   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 10218,
+    "stake": 10219,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 35.7,
     "lon": 139.7,
-    "stake": 10072,
+    "stake": 10130,
     "name": "KESTREL.so",
     "loc": "Tokyo, Japan"
    },
    {
     "lat": 51.5,
     "lon": -0.1,
-    "stake": 9763,
+    "stake": 9765,
     "name": "",
     "loc": "London, United Kingdom"
    },
@@ -7150,35 +7040,35 @@
    {
     "lat": 56.9,
     "lon": 24.1,
-    "stake": 9407,
+    "stake": 9386,
     "name": "MajestySol",
     "loc": "Riga, Latvia"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 9215,
+    "stake": 9217,
     "name": "",
     "loc": "Amsterdam, Netherlands"
    },
    {
-    "lat": 51.5,
-    "lon": -0.1,
-    "stake": 8006,
-    "name": "Syndica",
-    "loc": "London, United Kingdom"
-   },
-   {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 7203,
+    "stake": 7111,
     "name": "Tramplin",
     "loc": "Woerden, Netherlands"
    },
    {
+    "lat": 45.5,
+    "lon": -73.6,
+    "stake": 6760,
+    "name": "FalconX",
+    "loc": "Montreal, Canada"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 5249,
+    "stake": 5192,
     "name": "dogo",
     "loc": "Frankfurt am Main, Germany"
    },
@@ -7192,7 +7082,7 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 2178,
+    "stake": 2179,
     "name": "",
     "loc": "Frankfurt am Main, Germany"
    },
@@ -7220,7 +7110,7 @@
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 664,
+    "stake": 663,
     "name": "Glory to Ukraine",
     "loc": "Amsterdam, Netherlands"
    },
@@ -7234,7 +7124,7 @@
    {
     "lat": 52.1,
     "lon": 4.9,
-    "stake": 531,
+    "stake": 537,
     "name": "P2P.org Turbo",
     "loc": "Woerden, Netherlands"
    },
@@ -7248,7 +7138,7 @@
    {
     "lat": 45.5,
     "lon": -122.7,
-    "stake": 455,
+    "stake": 373,
     "name": "",
     "loc": "Portland, United States"
    },
@@ -7262,14 +7152,14 @@
    {
     "lat": 50.1,
     "lon": 8.7,
-    "stake": 238,
+    "stake": 237,
     "name": "MICOBO",
     "loc": "Frankfurt am Main, Germany"
    },
    {
     "lat": 52.4,
     "lon": 4.9,
-    "stake": 213,
+    "stake": 216,
     "name": "DarkTower",
     "loc": "Amsterdam, Netherlands"
    },
@@ -7421,6 +7311,13 @@
     "loc": "Frankfurt am Main, Germany"
    },
    {
+    "lat": 35.7,
+    "lon": 139.7,
+    "stake": 1,
+    "name": "",
+    "loc": "Tokyo, Japan"
+   },
+   {
     "lat": 50.1,
     "lon": 8.7,
     "stake": 1,
@@ -7446,7 +7343,7 @@
    },
    {
     "country": "United States",
-    "stake_pct": 13.2
+    "stake_pct": 13.3
    },
    {
     "country": "United Kingdom",
@@ -7454,7 +7351,7 @@
    },
    {
     "country": "Japan",
-    "stake_pct": 5.2
+    "stake_pct": 5.3
    },
    {
     "country": "Lithuania",
@@ -7485,31 +7382,31 @@
    "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc": "</a><iframe srcdoc=\"&lt;script nonce=&quot;OaFIMeb3qg5chJOaJukDn1HVXmUj+4ga1bnx/pkkufmDvjlHkbdrm2yJn+g+iG1z4P9VhSrG5VtMG1J4Bh2ds4pmUA9wT95reY48/aZaNr91urGm30oSoUZAdp9BZoHji49B0iR0yI43zgI0tCawRUO1jaKGiTmmuLc/+ulHWMs=&quot;&gt;parent.__poc_chain=1;try{paren",
    "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp": "OKX Earn",
    "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk": "P2P.org",
-   "KRAKEnMdmT4EfM8ykTFH6yLoCd5vNLcQvJwF66Y2dag": "Kraken 1",
    "shft7Fry1js37Hm9wq4dfwcZSp2DyKszeWMvEpjYCQ1": "blueshift",
+   "KRAKEnMdmT4EfM8ykTFH6yLoCd5vNLcQvJwF66Y2dag": "Kraken 1",
    "AuGwcQWqWuNbnrkgERSp8VN6kZeJiM4AZuLMrwbkzg9m": "Bitwise Onchain Solutions | Jito BAM",
    "AaVsZUEnrHUZoXC2oVgTY3GF5GGhzCTBGrjpBtuUWy1H": "Coinbase 04",
    "23XqhxnRHt5gQWHowvyRHDX4Ky6BZyFdYxjTzxx2QEFr": "OtterSec",
    "J1to5o1Q7W7Y2Q7zpETTezv3DyzPMHKDg66X2nZPMr4X": "JitoSOL Prime",
    "Ak5BJzQe2R8qFuyYmaAFPjXuD7XPux3ZNTv52D7rfiqR": "Twinstake",
-   "DriFTm3wM9ugxhCA1K3wVQMSdC4Dv4LNmyZMmZiuHRpp": "Drift",
    "JEJzKYzyYJJjtn6Yb1P7r6YV75TdSNmmJT49sgDoHvmk": "Alchemy",
+   "DriFTm3wM9ugxhCA1K3wVQMSdC4Dv4LNmyZMmZiuHRpp": "Drift",
    "6aow5rTURdbhbeMDrFrbP2GR5vZjMEhktEy87iH1VGPs": "Luganodes",
    "4AUED4uj6nSTuANzaAUnGBPJQRmhpDYDwoWJNkoUUBBW": "Anagram Staking",
    "9Diao4uo6NpeMud7t5wvGnJ3WxDM7iaYxkGtJM36T4dy": "Firedancer Development",
    "2NxEEbhqqj1Qptq5LXLbDTP5tLa9f7PqkU8zNgxbGU9P": "Nansen | Stake to Stack Points",
    "Chorus6Kis8tFHA7AowrPMcRJk3LbApHTYpgSNXzY5KE": "Bitwise Onchain Solutions 02",
+   "hsdtGUwm6TeePfXWgHqLpiLEijvnz177fxHf61BfsLT": "SOL Prime",
    "DierScgiTrz5AM7mddeJLHYNvafym3XhjjdM51AnKevU": "MAVAN",
    "EARNynHRWg6GfyJCmrrizcZxARB3HVzcaasvNa8kBS72": "Solana Compass \ud83e\udded Solana For The People",
    "ERut3CwqVeoa616QBaoHc5jL52RpkXjZZZ7MeaMaCtLi": "Coinbase 05",
    "GqcuMuWq4gKeCuCrD8iAjXTozCET2EP6qJXmZDFsSTWK": "Coinbase 03",
    "3JD3jMmnR6g88qff2WZ3cMHJRjJMUk9yVZtmYTYeFrXf": "Forward Industries",
-   "BLADE1qNA1uNjRgER6DtUFf7FU3c1TWLLdpPeEcKatZ2": "Shinobi Systems \ud83d\ude80 stakeview.app",
    "BbM5kJgrwEj3tYFfBPnjcARB54wDUHkXmLUTkazUmt2x": "Solana Validator",
-   "HxRrsnbc6K8CdEo3LCTrSUkFaDDxv9BdJsTDzBKnUVWH": "Haus \u2013 Best APY & No Fees",
+   "BLADE1qNA1uNjRgER6DtUFf7FU3c1TWLLdpPeEcKatZ2": "Shinobi Systems \ud83d\ude80 stakeview.app",
    "GvZEwtCHZ7YtCkQCaLRVEXsyVvQkRDhJhQgB6akPme1e": "melea \ud83d\ude80 SOL \ud83e\udd112K",
-   "Eqwa3Jo6aa4ugEbPZNcDQyBfVU7dSz3VR8CcDYRrPyh4": "<img src=x onerror=\"window.__pocVal=1\">",
-   "privSGy4XbFCjzEkdLXssV8xMWRWWiWbJeDzh1emUyL": "</a><iframe srcdoc=\"&lt;script nonce=&quot;OaFIMeb3qg5chJOaJukDn1HVXmUj+4ga1bnx/pkkufmDvjlHkbdrm2yJn+g+iG1z4P9VhSrG5VtMG1J4Bh2ds4pmUA9wT95reY48/aZaNr91urGm30oSoUZAdp9BZoHji49B0iR0yI43zgI0tCawRUO1jaKGiTmmuLc/+ulHWMs=&quot;&gt;window.__poc_chain=1&lt;/scrip"
+   "HxRrsnbc6K8CdEo3LCTrSUkFaDDxv9BdJsTDzBKnUVWH": "Haus \u2013 Best APY & No Fees",
+   "Eqwa3Jo6aa4ugEbPZNcDQyBfVU7dSz3VR8CcDYRrPyh4": "<img src=x onerror=\"window.__pocVal=1\">"
   }
  },
  "github": {
@@ -7554,8 +7451,8 @@
    9,
    8
   ],
-  "cg_votes_up_pct": 72.73,
-  "cg_watchlist_users": 1363773,
+  "cg_votes_up_pct": 76.19,
+  "cg_watchlist_users": 1363789,
   "headlines": [
    {
     "title": "Is Solana the Crypto to Beat in 2027? - Nasdaq",
@@ -7573,19 +7470,24 @@
     "tone": -1
    },
    {
-    "title": "Ethereum, Solana, Avalanche Are Booming, so Why Are Prices Down 50%? - CoinMarketCap",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUdvMkx4V3VJcWNWb0dLcVBvc2NsWG96OFl3SXZvbTJoVEhaTElSS25UcnlZem4tR25adUV4aE0yUDhQcDNjS3JwOERtYmpMN045X1hFNkpxVEJhLTJ5N0gtNEYwZTRfZm5hczlQMklDdkJfaEZaOFlDNW16alJVbXFWOTl0NVpFcjAwRDEyR3BEUEpjNklld2txdnBEM1ROSVE?oc=5",
-    "tone": -1
-   },
-   {
     "title": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UamFJbFhNTG5Gekt1bm51QVh5S0N5MVpkVUZHSUhibHM1Y2pTUklOcjJnU3VaRkloQmRRVnVocGJqVTB1eF9yRTRuckwyejVLV25BWFhfeERqRG9YWGR3aWhlZkdreEhmZFUyQ3ln?oc=5",
     "tone": 0
    },
    {
+    "title": "Ethereum, Solana, Avalanche Are Booming, so Why Are Prices Down 50%? - CoinMarketCap",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUdvMkx4V3VJcWNWb0dLcVBvc2NsWG96OFl3SXZvbTJoVEhaTElSS25UcnlZem4tR25adUV4aE0yUDhQcDNjS3JwOERtYmpMN045X1hFNkpxVEJhLTJ5N0gtNEYwZTRfZm5hczlQMklDdkJfaEZaOFlDNW16alJVbXFWOTl0NVpFcjAwRDEyR3BEUEpjNklld2txdnBEM1ROSVE?oc=5",
+    "tone": -1
+   },
+   {
     "title": "Solana to CAD (SOL/CAD) Today | 1 SOL to CAD Live Rate & Calculator - Binance",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UQlJzTEhaNGtRMEo0UWMyd0FwYmpRT3RVeExILUFlZ3NCaFhxdW1peEJwQnhWOHZlWk9ad2pacld3d1ZDbnRaVzVwVXRVTVVYLXI5TEFOUnRkZw?oc=5",
     "tone": 0
+   },
+   {
+    "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash? - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDZpcVUyUmNxbEdDMWJ0WFJSS29iTHZZUmtld0cyMWRjSkJrQTA0bFRNRmZtV19ZV3JMYmRqMl9sRlRKRmRHRkZRWFBQbXdiOUlDdEJjX2tSTXRQTmF6UG1jWWtwb1NNMUpSX3FlV2RzNXFkcjMzNGRId0hFZkhRenlyVE1MeWdkcjVWUU5SQWtzd1dLLXR4NDZtRm1TanZlVkVBZDdTSkt0a0hzT3JzNzNEblgzMjdOY2p3cHVWM2hEWF9CSEE0?oc=5",
+    "tone": -1
    },
    {
     "title": "Solana DeFi lending liquidations reach $32.76 million in selloff - PrimeXBT",
@@ -7601,11 +7503,6 @@
     "title": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
     "tone": 0
-   },
-   {
-    "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDZpcVUyUmNxbEdDMWJ0WFJSS29iTHZZUmtld0cyMWRjSkJrQTA0bFRNRmZtV19ZV3JMYmRqMl9sRlRKRmRHRkZRWFBQbXdiOUlDdEJjX2tSTXRQTmF6UG1jWWtwb1NNMUpSX3FlV2RzNXFkcjMzNGRId0hFZkhRenlyVE1MeWdkcjVWUU5SQWtzd1dLLXR4NDZtRm1TanZlVkVBZDdTSkt0a0hzT3JzNzNEblgzMjdOY2p3cHVWM2hEWF9CSEE0?oc=5",
-    "tone": -1
    }
   ],
   "headlines_net_tone": -3
@@ -7642,18 +7539,18 @@
   {
    "label": "Coinbase (hot)",
    "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
-   "balance_sol": 41365.5
+   "balance_sol": 40738.2
   }
  ],
  "program_pulse": [
   {
    "program": "Jupiter v6",
-   "tx_per_min": 686.1,
+   "tx_per_min": 1381.6,
    "newest_age_s": 1
   },
   {
    "program": "Raydium AMM v4",
-   "tx_per_min": 358.3,
+   "tx_per_min": 367.1,
    "newest_age_s": 1
   },
   {
@@ -7668,35 +7565,35 @@
   },
   {
    "program": "Tensor",
-   "tx_per_min": 0.3,
-   "newest_age_s": 1131
+   "tx_per_min": 0.2,
+   "newest_age_s": 957
   },
   {
    "program": "Magic Eden v2",
-   "tx_per_min": 23.0,
-   "newest_age_s": 1
+   "tx_per_min": 20.8,
+   "newest_age_s": 5
   },
   {
    "program": "Marinade",
-   "tx_per_min": 0.2,
-   "newest_age_s": 1
+   "tx_per_min": 2.6,
+   "newest_age_s": 571
   }
  ],
  "derived": {
-  "jito_tips24h_usd": 220796,
-  "rev24h_usd": 567616,
-  "rev_per_min_usd": 394.18,
-  "avg_fee_per_tx_usd": 0.0028,
-  "epoch_eta_hours": 0.3,
+  "jito_tips24h_usd": 224374,
+  "rev24h_usd": 571194,
+  "rev_per_min_usd": 396.66,
+  "avg_fee_per_tx_usd": 0.002673,
+  "epoch_eta_hours": 25.2,
   "simd525_step_active": true,
   "alpenglow_active": true,
   "pulse": {
-   "score": 35,
+   "score": 36,
    "label": "Bearish",
    "components": {
-    "community": 72.7,
+    "community": 76.2,
     "fear_greed": 8,
-    "momentum": 23.1,
+    "momentum": 23.6,
     "news": 26
    }
   }
@@ -7704,19 +7601,36 @@
  "anomalies": {
   "findings": [
    {
+    "metric": "tps",
+    "level": "warning",
+    "z": 2.13,
+    "text": "TPS spike: 2,271 vs 12h mean 1,482 (z=+2.1)"
+   },
+   {
     "metric": "tvl",
     "level": "warning",
-    "z": -2.15,
-    "text": "Solana TVL contraction (z=-2.1 vs its recent baseline)"
+    "z": -2.16,
+    "text": "Solana TVL contraction (z=-2.2 vs its recent baseline)"
    },
    {
     "metric": "stablecoins",
     "level": "warning",
     "z": -2.62,
     "text": "Stablecoin supply contraction (z=-2.6 vs its recent baseline)"
+   },
+   {
+    "metric": "price_24h",
+    "level": "warning",
+    "z": null,
+    "text": "SOL moved +12.2% in 24h"
    }
   ],
   "incidents": [
+   {
+    "class": "market_move",
+    "level": "warning",
+    "text": "Market-wide move: SOL price anomaly accompanied by liquidity/volume shifts \u2014 an ecosystem-level repricing rather than an isolated metric."
+   },
    {
     "class": "liquidity_rotation",
     "level": "warning",
@@ -7725,113 +7639,92 @@
   ],
   "all_clear": false
  },
- "commentary": "Epoch 1106 is 99% complete (~0h remaining), with the cluster processing ~1,925 TPS (1,925 non-vote). Measured slot time is 214ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $567.6K of Real Economic Value over the last 24h ($394/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $61.02 (+9.3% / 24h). Decentralization: Nakamoto coefficient 18, 639 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 3 signal(s) flagged \u2014 see Signals below.",
+ "commentary": "Epoch 1107 is 1% complete (~25h remaining), with the cluster processing ~2,271 TPS (2,271 non-vote). Measured slot time is 212ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $571.2K of Real Economic Value over the last 24h ($397/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $61.40 (+12.2% / 24h). Decentralization: Nakamoto coefficient 18, 640 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 6 signal(s) flagged \u2014 see Signals below.",
  "sources": {
   "solana_rpc": {
    "ok": true,
-   "latency_ms": 8720,
-   "fetched_at": "2026-12-06T14:43:59Z"
+   "latency_ms": 9934,
+   "fetched_at": "2026-12-06T15:14:25Z"
   },
   "solana_rpc_validators": {
    "ok": true,
-   "latency_ms": 194,
-   "fetched_at": "2026-12-06T14:43:59Z"
+   "latency_ms": 205,
+   "fetched_at": "2026-12-06T15:14:25Z"
   },
   "coingecko": {
    "ok": true,
-   "latency_ms": 1688,
-   "fetched_at": "2026-12-06T14:44:01Z"
+   "latency_ms": 1649,
+   "fetched_at": "2026-12-06T15:14:27Z"
   },
   "defillama_tvl": {
    "ok": true,
-   "latency_ms": 94,
-   "fetched_at": "2026-12-06T14:44:01Z"
+   "latency_ms": 100,
+   "fetched_at": "2026-12-06T15:14:27Z"
   },
   "defillama_dex": {
    "ok": true,
-   "latency_ms": 1109,
-   "fetched_at": "2026-12-06T14:44:02Z"
+   "latency_ms": 1125,
+   "fetched_at": "2026-12-06T15:14:28Z"
   },
   "defillama_fees": {
    "ok": true,
-   "latency_ms": 935,
-   "fetched_at": "2026-12-06T14:44:03Z"
+   "latency_ms": 951,
+   "fetched_at": "2026-12-06T15:14:29Z"
   },
   "defillama_stablecoins": {
    "ok": true,
-   "latency_ms": 131,
-   "fetched_at": "2026-12-06T14:44:03Z"
+   "latency_ms": 726,
+   "fetched_at": "2026-12-06T15:14:30Z"
   },
   "defillama_xstocks": {
    "ok": false,
-   "latency_ms": 749,
+   "latency_ms": 24,
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload",
-   "fetched_at": "2026-12-06T14:44:04Z"
+   "fetched_at": "2026-12-06T15:14:30Z"
   },
   "jito_kobe": {
    "ok": true,
-   "latency_ms": 193,
-   "fetched_at": "2026-12-06T14:44:04Z"
+   "latency_ms": 148,
+   "fetched_at": "2026-12-06T15:14:30Z"
   },
   "stakewiz": {
    "ok": true,
-   "latency_ms": 1330,
-   "fetched_at": "2026-12-06T14:44:05Z"
+   "latency_ms": 1359,
+   "fetched_at": "2026-12-06T15:14:31Z"
   },
   "github": {
    "ok": true,
-   "latency_ms": 1753,
-   "fetched_at": "2026-12-06T14:44:07Z"
+   "latency_ms": 736,
+   "fetched_at": "2026-12-06T15:14:32Z"
   },
   "solana_com_news": {
    "ok": false,
-   "latency_ms": 44,
+   "latency_ms": 25,
    "error": "HTTP Error 429: Too Many Requests",
-   "fetched_at": "2026-12-06T14:44:07Z"
+   "fetched_at": "2026-12-06T15:14:32Z"
   },
   "sentiment": {
    "ok": true,
-   "latency_ms": 2206,
-   "fetched_at": "2026-12-06T14:44:09Z"
+   "latency_ms": 2487,
+   "fetched_at": "2026-12-06T15:14:34Z"
   },
   "solana_status_page": {
    "ok": true,
-   "latency_ms": 354,
-   "fetched_at": "2026-12-06T14:44:10Z"
+   "latency_ms": 166,
+   "fetched_at": "2026-12-06T15:14:35Z"
   },
   "solana_rpc_whales": {
    "ok": true,
-   "latency_ms": 929,
-   "fetched_at": "2026-12-06T14:44:11Z"
+   "latency_ms": 928,
+   "fetched_at": "2026-12-06T15:14:36Z"
   },
   "solana_rpc_programs": {
    "ok": true,
-   "latency_ms": 1674,
-   "fetched_at": "2026-12-06T14:44:12Z"
+   "latency_ms": 1643,
+   "fetched_at": "2026-12-06T15:14:37Z"
   }
  },
  "history": [
-  {
-   "ts": "2026-12-02T17:54:31Z",
-   "failed_sources": [
-    "defillama_xstocks",
-    "solana_com_news"
-   ],
-   "slot": 476659789,
-   "tps": 2250.1,
-   "nonvote_tps": 2250.1,
-   "slot_ms": 215.3,
-   "conf_s": 0.22,
-   "final_s": 0.22,
-   "delinquent_stake_pct": 0.56,
-   "price": 72.1,
-   "tvl": 4640143805,
-   "rev_usd": 498802,
-   "anomaly_level": "warning",
-   "levels": {
-    "stablecoins": "warning"
-   }
-  },
   {
    "ts": "2026-12-02T18:24:58Z",
    "failed_sources": [
@@ -12423,6 +12316,32 @@
    "levels": {
     "tvl": "warning",
     "stablecoins": "warning",
+    "liquidity_rotation": "warning"
+   }
+  },
+  {
+   "ts": "2026-12-06T15:14:15Z",
+   "failed_sources": [
+    "defillama_xstocks",
+    "solana_com_news"
+   ],
+   "slot": 478228234,
+   "tps": 2271.2,
+   "nonvote_tps": 2271.2,
+   "slot_ms": 211.8,
+   "conf_s": 0.21,
+   "final_s": 0.21,
+   "delinquent_stake_pct": 0.05,
+   "price": 61.4,
+   "tvl": 4099827322,
+   "rev_usd": 571194,
+   "anomaly_level": "warning",
+   "levels": {
+    "tps": "warning",
+    "tvl": "warning",
+    "stablecoins": "warning",
+    "price_24h": "warning",
+    "market_move": "warning",
     "liquidity_rotation": "warning"
    }
   }
