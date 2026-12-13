@@ -1,6 +1,6 @@
 # Solbeat — State of the Solana Network
 
-> Generated 2026-12-13T11:07:38Z · zero API keys · Python stdlib + public endpoints
+> Generated 2026-12-13T11:08:11Z · zero API keys · Python stdlib + public endpoints
 
 ## Analyst commentary
 
@@ -11,9 +11,9 @@ Epoch 1113 is 39% complete (~16h remaining), with the cluster processing ~1,170 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Slot | 480,985,312 |
-| Block height | 458,992,428 |
-| Epoch | 1113 (39.19% complete, ~15.7h left) |
+| Slot | 480,985,468 |
+| Block height | 458,992,584 |
+| Epoch | 1113 (39.23% complete, ~15.6h left) |
 | TPS (10 min avg) | 1,170 |
 | Non-vote TPS | 1,170 |
 | Slot time (measured) | 214.6 ms |
@@ -87,12 +87,12 @@ Crypto Fear & Greed: 7 (Extreme Fear) · CoinGecko votes bullish: 55.17% · head
 
 | Program | Activity (tx/min, sampled) |
 |---|---|
-| Jupiter v6 | 1,500 |
-| Raydium AMM v4 | 391 |
-| Orca Whirlpool | 1,500 |
+| Jupiter v6 | 692 |
+| Raydium AMM v4 | 474 |
+| Orca Whirlpool | 1,284 |
 | Pump.fun | 1,500 |
 | Tensor | 0 |
-| Magic Eden v2 | 41 |
+| Magic Eden v2 | 31 |
 | Marinade | 0 |
 
 | Exchange wallet | Balance (SOL) |
@@ -113,21 +113,21 @@ Crypto Fear & Greed: 7 (Extreme Fear) · CoinGecko votes bullish: 55.17% · head
 
 | Source | Status | Latency |
 |---|---|---|
-| solana_rpc | OK | 9980 ms |
-| solana_rpc_validators | OK | 306 ms |
-| coingecko | OK | 1678 ms |
-| defillama_tvl | OK | 627 ms |
-| defillama_dex | OK | 472 ms |
-| defillama_fees | OK | 1159 ms |
-| defillama_stablecoins | OK | 1038 ms |
-| defillama_xstocks | FAILED | 36 ms |
-| jito_kobe | OK | 263 ms |
-| stakewiz | OK | 1061 ms |
-| github | OK | 764 ms |
-| solana_com_news | FAILED | 101 ms |
-| sentiment | OK | 2262 ms |
-| solana_status_page | OK | 501 ms |
-| solana_rpc_whales | OK | 1184 ms |
-| solana_rpc_programs | OK | 2421 ms |
+| solana_rpc | OK | 9680 ms |
+| solana_rpc_validators | OK | 153 ms |
+| coingecko | OK | 1704 ms |
+| defillama_tvl | OK | 148 ms |
+| defillama_dex | OK | 42 ms |
+| defillama_fees | OK | 898 ms |
+| defillama_stablecoins | OK | 80 ms |
+| defillama_xstocks | FAILED | 20 ms |
+| jito_kobe | OK | 122 ms |
+| stakewiz | OK | 871 ms |
+| github | OK | 713 ms |
+| solana_com_news | FAILED | 51 ms |
+| sentiment | OK | 2024 ms |
+| solana_status_page | OK | 164 ms |
+| solana_rpc_whales | OK | 883 ms |
+| solana_rpc_programs | OK | 1894 ms |
 
 *REV methodology: chain base+priority fees (DeFiLlama) + Jito MEV tips (Kobe API), following the Blockworks definition. All endpoints keyless.*
