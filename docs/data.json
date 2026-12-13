@@ -1,210 +1,20 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-13T16:10:26Z",
+ "generated_at": "2026-12-13T16:40:51Z",
  "generator": "solbeat",
  "network": {
   "health": "ok",
   "node_version": "4.5.0-rc.1",
-  "chain_time": "2026-12-13T16:10:18Z",
-  "chain_clock_drift_s": 9,
+  "chain_time": "2026-12-13T16:40:43Z",
+  "chain_clock_drift_s": 10,
   "epoch": 1113,
-  "slot": 481069851,
-  "block_height": 459076943,
-  "epoch_slot_index": 253851,
+  "slot": 481078337,
+  "block_height": 459085429,
+  "epoch_slot_index": 262337,
   "epoch_slots_total": 432000,
-  "epoch_progress_pct": 58.76,
-  "tx_count_total": 571018245764,
+  "epoch_progress_pct": 60.73,
+  "tx_count_total": 571021006924,
   "perf_series": [
-   {
-    "tps": 1044.0,
-    "nonvote_tps": 1044.0,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1200.4,
-    "nonvote_tps": 1200.4,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1139.3,
-    "nonvote_tps": 1139.3,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1132.8,
-    "nonvote_tps": 1132.8,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1300.3,
-    "nonvote_tps": 1300.3,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 988.2,
-    "nonvote_tps": 988.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1102.7,
-    "nonvote_tps": 1102.7,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1026.5,
-    "nonvote_tps": 1026.5,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 954.9,
-    "nonvote_tps": 954.9,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 917.6,
-    "nonvote_tps": 917.6,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1321.3,
-    "nonvote_tps": 1321.3,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1185.0,
-    "nonvote_tps": 1185.0,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1348.7,
-    "nonvote_tps": 1348.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1195.3,
-    "nonvote_tps": 1195.3,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1362.7,
-    "nonvote_tps": 1362.7,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1048.2,
-    "nonvote_tps": 1048.2,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1181.1,
-    "nonvote_tps": 1181.1,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1644.0,
-    "nonvote_tps": 1644.0,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1689.9,
-    "nonvote_tps": 1689.9,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1491.5,
-    "nonvote_tps": 1491.5,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1361.2,
-    "nonvote_tps": 1361.2,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1528.3,
-    "nonvote_tps": 1528.3,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1484.9,
-    "nonvote_tps": 1484.9,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1388.7,
-    "nonvote_tps": 1388.7,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1295.8,
-    "nonvote_tps": 1295.8,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1233.2,
-    "nonvote_tps": 1233.2,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1153.6,
-    "nonvote_tps": 1153.6,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1147.4,
-    "nonvote_tps": 1147.4,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1033.8,
-    "nonvote_tps": 1033.8,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 910.9,
-    "nonvote_tps": 910.9,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1094.8,
-    "nonvote_tps": 1094.8,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1190.1,
-    "nonvote_tps": 1190.1,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1204.6,
-    "nonvote_tps": 1204.6,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1117.8,
-    "nonvote_tps": 1117.8,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1404.2,
-    "nonvote_tps": 1404.2,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1103.2,
-    "nonvote_tps": 1103.2,
-    "slot_ms": 220.6
-   },
-   {
-    "tps": 1167.1,
-    "nonvote_tps": 1167.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1196.4,
-    "nonvote_tps": 1196.4,
-    "slot_ms": 215.8
-   },
    {
     "tps": 1048.4,
     "nonvote_tps": 1048.4,
@@ -2259,34 +2069,184 @@
     "tps": 1615.7,
     "nonvote_tps": 1615.7,
     "slot_ms": 213.5
+   },
+   {
+    "tps": 1476.9,
+    "nonvote_tps": 1476.9,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1235.4,
+    "nonvote_tps": 1235.4,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1201.1,
+    "nonvote_tps": 1201.1,
+    "slot_ms": 223.0
+   },
+   {
+    "tps": 1316.3,
+    "nonvote_tps": 1316.3,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1431.7,
+    "nonvote_tps": 1431.7,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1370.4,
+    "nonvote_tps": 1370.4,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1679.4,
+    "nonvote_tps": 1679.4,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 1459.0,
+    "nonvote_tps": 1459.0,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1263.0,
+    "nonvote_tps": 1263.0,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1250.7,
+    "nonvote_tps": 1250.7,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1618.2,
+    "nonvote_tps": 1618.2,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1133.0,
+    "nonvote_tps": 1133.0,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1199.7,
+    "nonvote_tps": 1199.7,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1177.5,
+    "nonvote_tps": 1177.5,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1346.8,
+    "nonvote_tps": 1346.8,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1397.3,
+    "nonvote_tps": 1397.3,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1442.3,
+    "nonvote_tps": 1442.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1232.7,
+    "nonvote_tps": 1232.7,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1383.8,
+    "nonvote_tps": 1383.8,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1251.7,
+    "nonvote_tps": 1251.7,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1514.8,
+    "nonvote_tps": 1514.8,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 993.6,
+    "nonvote_tps": 993.6,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1545.4,
+    "nonvote_tps": 1545.4,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2281.4,
+    "nonvote_tps": 2281.4,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2400.8,
+    "nonvote_tps": 2400.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2258.4,
+    "nonvote_tps": 2258.4,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1833.4,
+    "nonvote_tps": 1833.4,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1925.2,
+    "nonvote_tps": 1925.2,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2223.2,
+    "nonvote_tps": 2223.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1590.1,
+    "nonvote_tps": 1590.1,
+    "slot_ms": 212.0
    }
   ],
-  "tps": 1623.4,
-  "nonvote_tps": 1623.4,
-  "slot_time_ms": 215.2,
-  "est_daily_txs": 108920881,
-  "est_daily_nonvote_txs": 108920843,
+  "tps": 1856.6,
+  "nonvote_tps": 1856.6,
+  "slot_time_ms": 213.9,
+  "est_daily_txs": 110728829,
+  "est_daily_nonvote_txs": 110728790,
   "conf_lag_slots": 1,
   "final_lag_slots": 1,
-  "confirmation_s": 0.22,
-  "finality_s": 0.22,
-  "supply_total_sol": 639194610,
-  "supply_circulating_sol": 594326904,
+  "confirmation_s": 0.21,
+  "finality_s": 0.21,
+  "supply_total_sol": 639194602,
+  "supply_circulating_sol": 594326896,
   "inflation_total_pct": 3.51,
   "priority_fee_median": 0.0,
   "priority_fee_p90": 0,
   "priority_fee_nonzero_share_pct": 0.0
  },
  "validators": {
-  "active_count": 638,
-  "delinquent_count": 44,
-  "delinquent_stake_pct": 0.09,
+  "active_count": 637,
+  "delinquent_count": 45,
+  "delinquent_stake_pct": 0.14,
   "total_stake_sol": 414632828,
   "nakamoto_coefficient": 18,
   "top10_stake_pct": 25.0,
   "top20_stake_pct": 35.6,
-  "avg_commission_pct": 13.8,
-  "median_commission_pct": 5.0,
+  "avg_commission_pct": 13.9,
+  "median_commission_pct": 5,
   "top_validators": [
    {
     "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
@@ -2361,10 +2321,10 @@
   ]
  },
  "market": {
-  "sol_price_usd": 57.63,
-  "sol_mcap_usd": 34250394676.448776,
-  "sol_vol24h_usd": 1661647876.6260202,
-  "sol_change24h_pct": -0.84,
+  "sol_price_usd": 57.26,
+  "sol_mcap_usd": 34030831843.210262,
+  "sol_vol24h_usd": 1651530105.4462032,
+  "sol_change24h_pct": -1.08,
   "price_series_30d": [
    104.19,
    105.34,
@@ -2426,11 +2386,11 @@
    57.95,
    57.29,
    57.09,
-   57.63
+   57.25
   ]
  },
  "tvl": {
-  "tvl_usd": 4008069638,
+  "tvl_usd": 4010131157,
   "tvl_series": [
    5922656609,
    5729992685,
@@ -2521,7 +2481,7 @@
    4256378494,
    4028405502,
    3998371271,
-   4008069638
+   4010131157
   ]
  },
  "dex": {
@@ -2535,7 +2495,7 @@
    },
    {
     "name": "Raydium AMM",
-    "vol24h_usd": 90713206
+    "vol24h_usd": 91158484
    },
    {
     "name": "Orca DEX",
@@ -2640,7 +2600,7 @@
    1106304857,
    1107680176,
    684138301,
-   673549448
+   673745046
   ]
  },
  "fees": {
@@ -7620,97 +7580,7 @@
   "simd525_state": "merged"
  },
  "news": null,
- "sentiment": {
-  "fng_value": 7,
-  "fng_label": "Extreme Fear",
-  "fng_series_30d": [
-   13,
-   10,
-   10,
-   12,
-   11,
-   10,
-   12,
-   12,
-   11,
-   11,
-   11,
-   13,
-   11,
-   12,
-   10,
-   11,
-   19,
-   12,
-   12,
-   13,
-   6,
-   9,
-   8,
-   6,
-   7,
-   5,
-   5,
-   5,
-   7,
-   7
-  ],
-  "cg_votes_up_pct": 65.22,
-  "cg_watchlist_users": 1366202,
-  "headlines": [
-   {
-    "title": "Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ybzljRmVad0QxZHN0ZHl5VWlYNkpTdV83WnZ1TVlSbXkxQjY4ZG9oMUxvLW9RV2J3amhSQWRzNGVjcWoxQml6ejdzX2M5dVdyRWxHSzhoVkNqX2YzaG9YY2F5SlM0UVcxemdzMXZNVHpOVnFBZ25IM1hSZnB2SUU?oc=5",
-    "tone": 0
-   },
-   {
-    "title": "Hylo Offers Attacker 10% Bounty After $9.86 Million Solana Exploit: 9 outlets compared - NewsCord",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFVMUlJ1NFBOM3JYVUtfOFM3QndEcjNfMks5bk9pWjkwRUozd0N4eHU1X3g3YXB3SU9ZTjZheDlRVFNmODNQR0xJOGNCXzJOMktYd3o0MlNRZXFBMHRuNTlLM2JmSnNGTFZqT1BrODAxSi1GdzZaS1pJMExqRWREb0tSQXA1d1F2SEU4TTJiYUlKbEZMUGRndUNZbHVMWG9TWmc0cmVFWHR5cHdLUFpWX0M3MEpGdzVQTEJabkJWaFFNTElONXVzaVEyeXBSVnBHRkNJ?oc=5",
-    "tone": -1
-   },
-   {
-    "title": "EFG Bank Completes First Live Tokenized Transaction on Solana, With CHF 206 Billion in Client Assets - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmNlNXgyMVZiTlZuRmNoWEV1MEFBczVWMk5ZbWNzRTJxNWo2bklyRS02UW9CUGFBWUNycTM1WGZZZlpYMlNxMXI3UU13ZDcxQzNDRzdidEZIeW5tX3Z1TGdjNGRDcUNEYzA2dnNHQjdBb0NBLTdiVXdVVERMamt4Z2JUWjFNTTl3eEZ2NHU2NUYwS0VOLWxyN3dCZDYxdF9oaUF6NmVtNHl2VTByTF9GTUJiUDBzS1JWcGVhbmFkY25PdlVXekJpYk1hbWFnWE9xMmh4V0tpVWdJNDZzN203S2Rwa0V4OUZGOWpsVU9RU0hsMG53?oc=5",
-    "tone": 0
-   },
-   {
-    "title": "Can Tron and Solana Benefit From Ethereum\u2019s Shrinking Stablecoin Market Share? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5",
-    "tone": 0
-   },
-   {
-    "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation - B",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
-    "tone": -1
-   },
-   {
-    "title": "Swiss bank EFG completes first live tokenized trades on Solana with SBI and Fireblocks - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejFFU0MxbXBHU2E4UW9BVjREV2hkaEUySEhjRTJSVEc0eWVsajVWMHVQRGEtSFM0VV9heDFqTW9BcTNFajJoNGpBMEJfRVJaRVl4YmdIeS0yY2RFVjFwVlludW83TndmaU9IX1JzVzlYSDBZN2tJTFFUdEZoaWdTU2VpaFhtWXFLMkswOEtNOGViQ2w5VkRDQWJVSUNidW9yYXBvVF9uT0FIRWM?oc=5",
-    "tone": 0
-   },
-   {
-    "title": "Solana DeFi Protocol Hylo Suffers $9.86 Million Hack, Offers Attacker 10% Bounty - bloomingbit",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JclVJdTdVQm8xeGtHNzlvQWlwYnF2YVRUWFpGSTIxTVF5c0RqU2VzU1JzU0tQZkZpcTdjR0hFcW9Ra3pWNEo1T05UR0dsN1dfbmc2MQ?oc=5",
-    "tone": -1
-   },
-   {
-    "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest - The Defiant",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVRKLTZIUThYS24wdWxRM0Y5ZXk5V0FZLVpsaWxIcVhuQUdFM2pzZXlxdERkODdlSjg3T0tSbnplQ0dfelJaWElLV2hodmVUbnlJVUtuWDBidlZyekhzWXppMk5ubVpPYVlQRkh6VUIzcGlsSWd0SnNQMk9ZSjBoeEg4RDdUdWJ4bTZTQTQyM0U?oc=5",
-    "tone": 0
-   },
-   {
-    "title": "Why Loopscale paused two Solana vaults after the Hylo attack - CryptoSlate",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelBxVldtVEhwY0pOOUNsZVVESVR5bzRDNEFrYWg3Vy03RlpJbjFoNFRhblpiSHRMNHkydmxQY1RwU2FGbmhjU1k5cC1xOWRZQzRicUVoWTUtdW9zNm4zZjAzX0k0aTgwdjkxVEQ0X0F4bkQtX0RsNURmMm1Gb1FCd2NIaG5heWVWUEluZThn?oc=5",
-    "tone": 0
-   },
-   {
-    "title": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows - Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hbjlvQW8wVlFWel9NcUJ2REFlUm9HU2hlblg4T2lWdncza016TVFweGRfc1hoQTloQkIzemh5U2RzN1RmQnd2RFFGaDBibEJRWHhTQmRManlpYi1rcXk0N1dJOHBwZ3IxUWFGbmtZek1hb2tZNGNtZFlsUQ?oc=5",
-    "tone": 0
-   }
-  ],
-  "headlines_net_tone": -3
- },
+ "sentiment": null,
  "dune": {
   "enabled": false,
   "note": "keyless by design; set DUNE_API_KEY + DUNE_QUERY_ID to enable this extractor"
@@ -7738,180 +7608,166 @@
   {
    "label": "OKX (attributed)",
    "address": "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2",
-   "balance_sol": 39404.7
+   "balance_sol": 39404.6
   },
   {
    "label": "Coinbase (hot)",
    "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
-   "balance_sol": 16432.7
+   "balance_sol": 16007.2
   }
  ],
  "program_pulse": [
   {
    "program": "Jupiter v6",
-   "tx_per_min": 1025.0,
+   "tx_per_min": 1500.0,
    "newest_age_s": 1
   },
   {
    "program": "Raydium AMM v4",
-   "tx_per_min": 608.9,
-   "newest_age_s": 0
+   "tx_per_min": 890.5,
+   "newest_age_s": 1
   },
   {
    "program": "Orca Whirlpool",
-   "tx_per_min": 1025.0,
-   "newest_age_s": 0
+   "tx_per_min": 1500.0,
+   "newest_age_s": 1
   },
   {
    "program": "Pump.fun",
    "tx_per_min": 1500.0,
-   "newest_age_s": -1
+   "newest_age_s": 0
   },
   {
    "program": "Tensor",
    "tx_per_min": 0.3,
-   "newest_age_s": 222
+   "newest_age_s": 79
   },
   {
    "program": "Magic Eden v2",
-   "tx_per_min": 39.0,
+   "tx_per_min": 42.0,
    "newest_age_s": 8
   },
   {
    "program": "Marinade",
    "tx_per_min": 0.1,
-   "newest_age_s": 2792
+   "newest_age_s": 155
   }
  ],
  "derived": {
-  "jito_tips24h_usd": 75224,
-  "rev24h_usd": 331505,
-  "rev_per_min_usd": 230.21,
-  "avg_fee_per_tx_usd": 0.002353,
-  "epoch_eta_hours": 10.6,
+  "jito_tips24h_usd": 75196,
+  "rev24h_usd": 331477,
+  "rev_per_min_usd": 230.19,
+  "avg_fee_per_tx_usd": 0.002314,
+  "epoch_eta_hours": 10.1,
   "simd525_step_active": true,
   "alpenglow_active": true,
   "pulse": {
-   "score": 34,
+   "score": 28,
    "label": "Bearish",
    "components": {
-    "community": 65.2,
-    "fear_greed": 7,
-    "momentum": 28.6,
-    "news": 26
+    "momentum": 28.0
    }
   }
  },
  "anomalies": {
-  "findings": [],
+  "findings": [
+   {
+    "metric": "tps",
+    "level": "warning",
+    "z": 2.49,
+    "text": "TPS spike: 1,857 vs 12h mean 1,268 (z=+2.5)"
+   }
+  ],
   "incidents": [],
-  "all_clear": true
+  "all_clear": false
  },
- "commentary": "Epoch 1113 is 59% complete (~11h remaining), with the cluster processing ~1,623 TPS (1,623 non-vote). Measured slot time is 215ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $331.5K of Real Economic Value over the last 24h ($230/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.63 (-0.8% / 24h). Decentralization: Nakamoto coefficient 18, 638 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.",
+ "commentary": "Epoch 1113 is 61% complete (~10h remaining), with the cluster processing ~1,857 TPS (1,857 non-vote). Measured slot time is 214ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $331.5K of Real Economic Value over the last 24h ($230/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.26 (-1.1% / 24h). Decentralization: Nakamoto coefficient 18, 637 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: 1 signal(s) flagged \u2014 see Signals below.",
  "sources": {
   "solana_rpc": {
    "ok": true,
-   "latency_ms": 10307,
-   "fetched_at": "2026-12-13T16:10:36Z"
+   "latency_ms": 10197,
+   "fetched_at": "2026-12-13T16:41:01Z"
   },
   "solana_rpc_validators": {
    "ok": true,
-   "latency_ms": 236,
-   "fetched_at": "2026-12-13T16:10:36Z"
+   "latency_ms": 328,
+   "fetched_at": "2026-12-13T16:41:02Z"
   },
   "coingecko": {
    "ok": true,
-   "latency_ms": 1660,
-   "fetched_at": "2026-12-13T16:10:38Z"
+   "latency_ms": 1723,
+   "fetched_at": "2026-12-13T16:41:03Z"
   },
   "defillama_tvl": {
    "ok": true,
-   "latency_ms": 669,
-   "fetched_at": "2026-12-13T16:10:39Z"
+   "latency_ms": 1141,
+   "fetched_at": "2026-12-13T16:41:05Z"
   },
   "defillama_dex": {
    "ok": true,
-   "latency_ms": 908,
-   "fetched_at": "2026-12-13T16:10:39Z"
+   "latency_ms": 918,
+   "fetched_at": "2026-12-13T16:41:06Z"
   },
   "defillama_fees": {
    "ok": true,
-   "latency_ms": 1519,
-   "fetched_at": "2026-12-13T16:10:41Z"
+   "latency_ms": 1509,
+   "fetched_at": "2026-12-13T16:41:07Z"
   },
   "defillama_stablecoins": {
    "ok": true,
-   "latency_ms": 95,
-   "fetched_at": "2026-12-13T16:10:41Z"
+   "latency_ms": 667,
+   "fetched_at": "2026-12-13T16:41:08Z"
   },
   "defillama_xstocks": {
    "ok": false,
-   "latency_ms": 43,
+   "latency_ms": 599,
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload",
-   "fetched_at": "2026-12-13T16:10:41Z"
+   "fetched_at": "2026-12-13T16:41:08Z"
   },
   "jito_kobe": {
    "ok": true,
-   "latency_ms": 344,
-   "fetched_at": "2026-12-13T16:10:41Z"
+   "latency_ms": 252,
+   "fetched_at": "2026-12-13T16:41:09Z"
   },
   "stakewiz": {
    "ok": true,
-   "latency_ms": 1038,
-   "fetched_at": "2026-12-13T16:10:43Z"
+   "latency_ms": 1061,
+   "fetched_at": "2026-12-13T16:41:10Z"
   },
   "github": {
    "ok": true,
-   "latency_ms": 762,
-   "fetched_at": "2026-12-13T16:10:43Z"
+   "latency_ms": 725,
+   "fetched_at": "2026-12-13T16:41:10Z"
   },
   "solana_com_news": {
    "ok": false,
-   "latency_ms": 83,
+   "latency_ms": 81,
    "error": "HTTP Error 429: Too Many Requests",
-   "fetched_at": "2026-12-13T16:10:43Z"
+   "fetched_at": "2026-12-13T16:41:10Z"
   },
   "sentiment": {
-   "ok": true,
-   "latency_ms": 2241,
-   "fetched_at": "2026-12-13T16:10:46Z"
+   "ok": false,
+   "latency_ms": 2333,
+   "error": "HTTP Error 429: Too Many Requests",
+   "fetched_at": "2026-12-13T16:41:13Z"
   },
   "solana_status_page": {
    "ok": true,
-   "latency_ms": 237,
-   "fetched_at": "2026-12-13T16:10:46Z"
+   "latency_ms": 333,
+   "fetched_at": "2026-12-13T16:41:13Z"
   },
   "solana_rpc_whales": {
    "ok": true,
-   "latency_ms": 1113,
-   "fetched_at": "2026-12-13T16:10:47Z"
+   "latency_ms": 1123,
+   "fetched_at": "2026-12-13T16:41:14Z"
   },
   "solana_rpc_programs": {
    "ok": true,
-   "latency_ms": 1882,
-   "fetched_at": "2026-12-13T16:10:49Z"
+   "latency_ms": 1839,
+   "fetched_at": "2026-12-13T16:41:16Z"
   }
  },
  "history": [
-  {
-   "ts": "2026-12-09T18:54:26Z",
-   "failed_sources": [
-    "defillama_xstocks",
-    "solana_com_news"
-   ],
-   "slot": 479504787,
-   "tps": 1756.1,
-   "nonvote_tps": 1756.1,
-   "slot_ms": 215.2,
-   "conf_s": 0.22,
-   "final_s": 0.22,
-   "delinquent_stake_pct": 0.52,
-   "price": 62.46,
-   "tvl": 4353450208,
-   "rev_usd": 384050,
-   "anomaly_level": "ok",
-   "levels": {}
-  },
   {
    "ts": "2026-12-09T19:24:52Z",
    "failed_sources": [
@@ -11784,6 +11640,28 @@
    "rev_usd": 331505,
    "anomaly_level": "ok",
    "levels": {}
+  },
+  {
+   "ts": "2026-12-13T16:40:51Z",
+   "failed_sources": [
+    "defillama_xstocks",
+    "solana_com_news",
+    "sentiment"
+   ],
+   "slot": 481078337,
+   "tps": 1856.6,
+   "nonvote_tps": 1856.6,
+   "slot_ms": 213.9,
+   "conf_s": 0.21,
+   "final_s": 0.21,
+   "delinquent_stake_pct": 0.14,
+   "price": 57.26,
+   "tvl": 4010131157,
+   "rev_usd": 331477,
+   "anomaly_level": "warning",
+   "levels": {
+    "tps": "warning"
+   }
   }
  ]
 }
