@@ -1,659 +1,309 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-14T00:18:37Z",
+ "generated_at": "2026-12-14T00:19:15Z",
  "generator": "solbeat",
  "network": {
   "health": "ok",
-  "node_version": "4.5.0-rc.1",
-  "chain_time": "2026-12-14T00:18:29Z",
+  "node_version": "4.5.0",
+  "chain_time": "2026-12-14T00:19:06Z",
   "chain_clock_drift_s": 10,
   "epoch": 1113,
-  "slot": 481206230,
-  "block_height": 459213262,
-  "epoch_slot_index": 390230,
+  "slot": 481206401,
+  "block_height": 459213433,
+  "epoch_slot_index": 390401,
   "epoch_slots_total": 432000,
-  "epoch_progress_pct": 90.33,
-  "tx_count_total": 571066728037,
+  "epoch_progress_pct": 90.37,
+  "tx_count_total": 571066777657,
   "perf_series": [
    {
-    "tps": 1497.1,
-    "nonvote_tps": 1497.1,
+    "tps": 1497.0,
+    "nonvote_tps": 1497.0,
     "slot_ms": 213.5
    },
    {
-    "tps": 1571.2,
-    "nonvote_tps": 1571.2,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1302.2,
-    "nonvote_tps": 1302.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1379.6,
-    "nonvote_tps": 1379.6,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1188.3,
-    "nonvote_tps": 1188.3,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1301.1,
-    "nonvote_tps": 1301.1,
+    "tps": 1568.3,
+    "nonvote_tps": 1568.3,
     "slot_ms": 216.6
    },
    {
-    "tps": 1729.9,
-    "nonvote_tps": 1729.9,
+    "tps": 1298.4,
+    "nonvote_tps": 1298.4,
     "slot_ms": 215.1
    },
    {
-    "tps": 1224.9,
-    "nonvote_tps": 1224.9,
+    "tps": 1390.7,
+    "nonvote_tps": 1390.7,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1171.9,
+    "nonvote_tps": 1171.9,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1319.3,
+    "nonvote_tps": 1319.3,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1719.2,
+    "nonvote_tps": 1719.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1240.9,
+    "nonvote_tps": 1240.9,
     "slot_ms": 215.1
    },
    {
-    "tps": 1668.7,
-    "nonvote_tps": 1668.7,
+    "tps": 1659.7,
+    "nonvote_tps": 1659.7,
     "slot_ms": 210.5
    },
    {
-    "tps": 1456.8,
-    "nonvote_tps": 1456.8,
+    "tps": 1461.8,
+    "nonvote_tps": 1461.8,
     "slot_ms": 213.5
    },
    {
-    "tps": 1427.4,
-    "nonvote_tps": 1427.4,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1185.3,
-    "nonvote_tps": 1185.3,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1273.0,
-    "nonvote_tps": 1273.0,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1266.0,
-    "nonvote_tps": 1266.0,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1473.8,
-    "nonvote_tps": 1473.8,
+    "tps": 1410.2,
+    "nonvote_tps": 1410.2,
     "slot_ms": 215.8
    },
    {
-    "tps": 1570.9,
-    "nonvote_tps": 1570.9,
+    "tps": 1189.0,
+    "nonvote_tps": 1189.0,
     "slot_ms": 215.1
    },
    {
-    "tps": 1707.2,
-    "nonvote_tps": 1707.2,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1456.2,
-    "nonvote_tps": 1456.2,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1500.8,
-    "nonvote_tps": 1500.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1542.4,
-    "nonvote_tps": 1542.4,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1443.2,
-    "nonvote_tps": 1443.2,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1274.2,
-    "nonvote_tps": 1274.2,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1344.1,
-    "nonvote_tps": 1344.1,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1720.3,
-    "nonvote_tps": 1720.3,
+    "tps": 1275.5,
+    "nonvote_tps": 1275.5,
     "slot_ms": 215.1
    },
    {
-    "tps": 1297.9,
-    "nonvote_tps": 1297.9,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1236.7,
-    "nonvote_tps": 1236.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1369.9,
-    "nonvote_tps": 1369.9,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1813.1,
-    "nonvote_tps": 1813.1,
+    "tps": 1274.8,
+    "nonvote_tps": 1274.8,
     "slot_ms": 217.4
    },
    {
-    "tps": 1438.7,
-    "nonvote_tps": 1438.7,
+    "tps": 1471.5,
+    "nonvote_tps": 1471.5,
     "slot_ms": 215.8
    },
    {
-    "tps": 1569.9,
-    "nonvote_tps": 1569.9,
+    "tps": 1565.8,
+    "nonvote_tps": 1565.8,
     "slot_ms": 216.6
    },
    {
-    "tps": 1431.2,
-    "nonvote_tps": 1431.2,
+    "tps": 1717.9,
+    "nonvote_tps": 1717.9,
     "slot_ms": 215.1
    },
    {
-    "tps": 1600.4,
-    "nonvote_tps": 1600.4,
+    "tps": 1449.7,
+    "nonvote_tps": 1449.7,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1508.9,
+    "nonvote_tps": 1508.9,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1533.5,
+    "nonvote_tps": 1533.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1433.6,
+    "nonvote_tps": 1433.6,
     "slot_ms": 213.5
    },
    {
-    "tps": 1314.9,
-    "nonvote_tps": 1314.9,
+    "tps": 1278.2,
+    "nonvote_tps": 1278.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1365.3,
+    "nonvote_tps": 1365.3,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1703.0,
+    "nonvote_tps": 1703.0,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1295.7,
+    "nonvote_tps": 1295.7,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1229.3,
+    "nonvote_tps": 1229.3,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1376.7,
+    "nonvote_tps": 1376.7,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1823.7,
+    "nonvote_tps": 1823.7,
     "slot_ms": 217.4
    },
    {
-    "tps": 1497.8,
-    "nonvote_tps": 1497.8,
+    "tps": 1429.9,
+    "nonvote_tps": 1429.9,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1580.0,
+    "nonvote_tps": 1580.0,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1415.3,
+    "nonvote_tps": 1415.3,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1606.1,
+    "nonvote_tps": 1606.1,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1314.1,
+    "nonvote_tps": 1314.1,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1495.6,
+    "nonvote_tps": 1495.6,
     "slot_ms": 211.3
    },
    {
-    "tps": 1353.1,
-    "nonvote_tps": 1353.1,
+    "tps": 1353.4,
+    "nonvote_tps": 1353.4,
     "slot_ms": 217.4
    },
    {
-    "tps": 1630.2,
-    "nonvote_tps": 1630.2,
+    "tps": 1632.0,
+    "nonvote_tps": 1632.0,
     "slot_ms": 216.6
    },
    {
-    "tps": 1422.3,
-    "nonvote_tps": 1422.3,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1470.5,
-    "nonvote_tps": 1470.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1795.2,
-    "nonvote_tps": 1795.2,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1971.1,
-    "nonvote_tps": 1971.1,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1876.7,
-    "nonvote_tps": 1876.7,
-    "slot_ms": 220.6
-   },
-   {
-    "tps": 1613.2,
-    "nonvote_tps": 1613.2,
+    "tps": 1419.5,
+    "nonvote_tps": 1419.5,
     "slot_ms": 211.3
    },
    {
-    "tps": 1576.7,
-    "nonvote_tps": 1576.7,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1595.7,
-    "nonvote_tps": 1595.7,
+    "tps": 1492.5,
+    "nonvote_tps": 1492.5,
     "slot_ms": 214.3
    },
    {
-    "tps": 1410.9,
-    "nonvote_tps": 1410.9,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1443.3,
-    "nonvote_tps": 1443.3,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1463.1,
-    "nonvote_tps": 1463.1,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1205.4,
-    "nonvote_tps": 1205.4,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1509.6,
-    "nonvote_tps": 1509.6,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1594.6,
-    "nonvote_tps": 1594.6,
-    "slot_ms": 209.8
-   },
-   {
-    "tps": 1576.3,
-    "nonvote_tps": 1576.3,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1726.2,
-    "nonvote_tps": 1726.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1931.0,
-    "nonvote_tps": 1931.0,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1871.6,
-    "nonvote_tps": 1871.6,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1573.1,
-    "nonvote_tps": 1573.1,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1938.7,
-    "nonvote_tps": 1938.7,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 2184.4,
-    "nonvote_tps": 2184.4,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1821.2,
-    "nonvote_tps": 1821.2,
+    "tps": 1798.5,
+    "nonvote_tps": 1798.5,
     "slot_ms": 212.8
    },
    {
-    "tps": 1474.8,
-    "nonvote_tps": 1474.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1612.1,
-    "nonvote_tps": 1612.1,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 2100.0,
-    "nonvote_tps": 2100.0,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 2218.9,
-    "nonvote_tps": 2218.9,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 2159.1,
-    "nonvote_tps": 2159.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2235.6,
-    "nonvote_tps": 2235.6,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 2306.9,
-    "nonvote_tps": 2306.9,
+    "tps": 1959.8,
+    "nonvote_tps": 1959.8,
     "slot_ms": 215.1
    },
    {
-    "tps": 2167.8,
-    "nonvote_tps": 2167.8,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1925.1,
-    "nonvote_tps": 1925.1,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1757.6,
-    "nonvote_tps": 1757.6,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1941.8,
-    "nonvote_tps": 1941.8,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1710.1,
-    "nonvote_tps": 1710.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1581.7,
-    "nonvote_tps": 1581.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 2075.1,
-    "nonvote_tps": 2075.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2363.2,
-    "nonvote_tps": 2363.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 2077.9,
-    "nonvote_tps": 2077.9,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1893.6,
-    "nonvote_tps": 1893.6,
+    "tps": 1869.2,
+    "nonvote_tps": 1869.2,
     "slot_ms": 219.8
    },
    {
-    "tps": 2011.0,
-    "nonvote_tps": 2011.0,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1908.8,
-    "nonvote_tps": 1908.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1887.5,
-    "nonvote_tps": 1887.5,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1823.9,
-    "nonvote_tps": 1823.9,
-    "slot_ms": 219.8
-   },
-   {
-    "tps": 1758.2,
-    "nonvote_tps": 1758.2,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1774.5,
-    "nonvote_tps": 1774.5,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1706.2,
-    "nonvote_tps": 1706.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1537.9,
-    "nonvote_tps": 1537.9,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1446.5,
-    "nonvote_tps": 1446.5,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1398.6,
-    "nonvote_tps": 1398.6,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1220.4,
-    "nonvote_tps": 1220.4,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1712.2,
-    "nonvote_tps": 1712.2,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1812.7,
-    "nonvote_tps": 1812.7,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1781.7,
-    "nonvote_tps": 1781.7,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1683.4,
-    "nonvote_tps": 1683.4,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1728.8,
-    "nonvote_tps": 1728.8,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1373.8,
-    "nonvote_tps": 1373.8,
-    "slot_ms": 208.3
-   },
-   {
-    "tps": 1276.3,
-    "nonvote_tps": 1276.3,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1701.1,
-    "nonvote_tps": 1701.1,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1950.8,
-    "nonvote_tps": 1950.8,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 2090.7,
-    "nonvote_tps": 2090.7,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 2122.8,
-    "nonvote_tps": 2122.8,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1848.5,
-    "nonvote_tps": 1848.5,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1453.3,
-    "nonvote_tps": 1453.3,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1727.5,
-    "nonvote_tps": 1727.5,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1633.5,
-    "nonvote_tps": 1633.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1799.5,
-    "nonvote_tps": 1799.5,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 2065.3,
-    "nonvote_tps": 2065.3,
-    "slot_ms": 220.6
-   },
-   {
-    "tps": 2362.7,
-    "nonvote_tps": 2362.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1628.9,
-    "nonvote_tps": 1628.9,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1499.0,
-    "nonvote_tps": 1499.0,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1292.0,
-    "nonvote_tps": 1292.0,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1614.8,
-    "nonvote_tps": 1614.8,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1436.6,
-    "nonvote_tps": 1436.6,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1194.7,
-    "nonvote_tps": 1194.7,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1312.4,
-    "nonvote_tps": 1312.4,
+    "tps": 1606.8,
+    "nonvote_tps": 1606.8,
     "slot_ms": 211.3
    },
    {
-    "tps": 1428.4,
-    "nonvote_tps": 1428.4,
-    "slot_ms": 215.8
+    "tps": 1592.8,
+    "nonvote_tps": 1592.8,
+    "slot_ms": 215.1
    },
    {
-    "tps": 1615.3,
-    "nonvote_tps": 1615.3,
+    "tps": 1588.5,
+    "nonvote_tps": 1588.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1405.3,
+    "nonvote_tps": 1405.3,
     "slot_ms": 212.0
    },
    {
-    "tps": 1503.8,
-    "nonvote_tps": 1503.8,
-    "slot_ms": 215.8
+    "tps": 1442.1,
+    "nonvote_tps": 1442.1,
+    "slot_ms": 216.6
    },
    {
-    "tps": 1526.3,
-    "nonvote_tps": 1526.3,
-    "slot_ms": 211.3
+    "tps": 1458.8,
+    "nonvote_tps": 1458.8,
+    "slot_ms": 216.6
    },
    {
-    "tps": 1677.4,
-    "nonvote_tps": 1677.4,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1712.4,
-    "nonvote_tps": 1712.4,
+    "tps": 1214.8,
+    "nonvote_tps": 1214.8,
     "slot_ms": 213.5
    },
    {
-    "tps": 1578.6,
-    "nonvote_tps": 1578.6,
-    "slot_ms": 212.0
+    "tps": 1510.4,
+    "nonvote_tps": 1510.4,
+    "slot_ms": 216.6
    },
    {
-    "tps": 1385.3,
-    "nonvote_tps": 1385.3,
+    "tps": 1605.6,
+    "nonvote_tps": 1605.6,
     "slot_ms": 209.8
    },
    {
-    "tps": 1781.6,
-    "nonvote_tps": 1781.6,
-    "slot_ms": 212.8
+    "tps": 1576.0,
+    "nonvote_tps": 1576.0,
+    "slot_ms": 219.0
    },
    {
-    "tps": 1473.3,
-    "nonvote_tps": 1473.3,
+    "tps": 1730.2,
+    "nonvote_tps": 1730.2,
     "slot_ms": 215.8
    },
    {
-    "tps": 1649.8,
-    "nonvote_tps": 1649.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1442.6,
-    "nonvote_tps": 1442.6,
+    "tps": 1922.0,
+    "nonvote_tps": 1922.0,
     "slot_ms": 216.6
    },
    {
-    "tps": 1510.7,
-    "nonvote_tps": 1510.7,
+    "tps": 1862.9,
+    "nonvote_tps": 1862.9,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1611.6,
+    "nonvote_tps": 1611.6,
     "slot_ms": 215.1
    },
    {
-    "tps": 1383.5,
-    "nonvote_tps": 1383.5,
-    "slot_ms": 215.1
+    "tps": 1926.1,
+    "nonvote_tps": 1926.1,
+    "slot_ms": 218.2
    },
    {
-    "tps": 1690.3,
-    "nonvote_tps": 1690.3,
-    "slot_ms": 215.1
+    "tps": 2167.4,
+    "nonvote_tps": 2167.4,
+    "slot_ms": 213.5
    },
    {
-    "tps": 1480.2,
-    "nonvote_tps": 1480.2,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1561.7,
-    "nonvote_tps": 1561.7,
-    "slot_ms": 217.4
+    "tps": 1804.3,
+    "nonvote_tps": 1804.3,
+    "slot_ms": 213.5
    },
    {
     "tps": 1492.6,
@@ -661,990 +311,1340 @@
     "slot_ms": 211.3
    },
    {
-    "tps": 1401.0,
-    "nonvote_tps": 1401.0,
-    "slot_ms": 214.3
+    "tps": 1628.9,
+    "nonvote_tps": 1628.9,
+    "slot_ms": 216.6
    },
    {
-    "tps": 1366.3,
-    "nonvote_tps": 1366.3,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1816.7,
-    "nonvote_tps": 1816.7,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 2573.7,
-    "nonvote_tps": 2573.7,
-    "slot_ms": 222.2
-   },
-   {
-    "tps": 2049.3,
-    "nonvote_tps": 2049.3,
-    "slot_ms": 209.8
-   },
-   {
-    "tps": 1594.8,
-    "nonvote_tps": 1594.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1791.5,
-    "nonvote_tps": 1791.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1654.6,
-    "nonvote_tps": 1654.6,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1867.0,
-    "nonvote_tps": 1867.0,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1660.2,
-    "nonvote_tps": 1660.2,
+    "tps": 2103.8,
+    "nonvote_tps": 2103.8,
     "slot_ms": 217.4
    },
    {
-    "tps": 1580.2,
-    "nonvote_tps": 1580.2,
-    "slot_ms": 214.3
+    "tps": 2203.1,
+    "nonvote_tps": 2203.1,
+    "slot_ms": 218.2
    },
    {
-    "tps": 1582.4,
-    "nonvote_tps": 1582.4,
-    "slot_ms": 213.5
+    "tps": 2168.0,
+    "nonvote_tps": 2168.0,
+    "slot_ms": 212.8
    },
    {
-    "tps": 1545.9,
-    "nonvote_tps": 1545.9,
+    "tps": 2225.5,
+    "nonvote_tps": 2225.5,
     "slot_ms": 215.1
    },
    {
-    "tps": 1650.8,
-    "nonvote_tps": 1650.8,
-    "slot_ms": 213.5
+    "tps": 2328.2,
+    "nonvote_tps": 2328.2,
+    "slot_ms": 215.8
    },
    {
-    "tps": 1936.7,
-    "nonvote_tps": 1936.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2141.5,
-    "nonvote_tps": 2141.5,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1747.1,
-    "nonvote_tps": 1747.1,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1585.2,
-    "nonvote_tps": 1585.2,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1444.7,
-    "nonvote_tps": 1444.7,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1633.0,
-    "nonvote_tps": 1633.0,
+    "tps": 2150.1,
+    "nonvote_tps": 2150.1,
     "slot_ms": 217.4
    },
    {
-    "tps": 2037.2,
-    "nonvote_tps": 2037.2,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1857.6,
-    "nonvote_tps": 1857.6,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1739.0,
-    "nonvote_tps": 1739.0,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1560.7,
-    "nonvote_tps": 1560.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1779.4,
-    "nonvote_tps": 1779.4,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1900.0,
-    "nonvote_tps": 1900.0,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1593.8,
-    "nonvote_tps": 1593.8,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1438.2,
-    "nonvote_tps": 1438.2,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1336.0,
-    "nonvote_tps": 1336.0,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1554.4,
-    "nonvote_tps": 1554.4,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1625.6,
-    "nonvote_tps": 1625.6,
-    "slot_ms": 219.8
-   },
-   {
-    "tps": 1482.1,
-    "nonvote_tps": 1482.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1243.2,
-    "nonvote_tps": 1243.2,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1346.2,
-    "nonvote_tps": 1346.2,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1329.8,
-    "nonvote_tps": 1329.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1575.3,
-    "nonvote_tps": 1575.3,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1349.0,
-    "nonvote_tps": 1349.0,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1527.0,
-    "nonvote_tps": 1527.0,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1896.4,
-    "nonvote_tps": 1896.4,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1816.8,
-    "nonvote_tps": 1816.8,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1422.0,
-    "nonvote_tps": 1422.0,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1425.5,
-    "nonvote_tps": 1425.5,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1872.0,
-    "nonvote_tps": 1872.0,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1623.7,
-    "nonvote_tps": 1623.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1611.2,
-    "nonvote_tps": 1611.2,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1519.0,
-    "nonvote_tps": 1519.0,
+    "tps": 1916.9,
+    "nonvote_tps": 1916.9,
     "slot_ms": 218.2
    },
    {
-    "tps": 1417.3,
-    "nonvote_tps": 1417.3,
-    "slot_ms": 215.8
+    "tps": 1753.6,
+    "nonvote_tps": 1753.6,
+    "slot_ms": 213.5
    },
    {
-    "tps": 1539.1,
-    "nonvote_tps": 1539.1,
-    "slot_ms": 211.3
+    "tps": 1942.3,
+    "nonvote_tps": 1942.3,
+    "slot_ms": 216.6
    },
    {
-    "tps": 1995.3,
-    "nonvote_tps": 1995.3,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 2048.1,
-    "nonvote_tps": 2048.1,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1929.5,
-    "nonvote_tps": 1929.5,
+    "tps": 1706.3,
+    "nonvote_tps": 1706.3,
     "slot_ms": 212.0
    },
    {
-    "tps": 1674.6,
-    "nonvote_tps": 1674.6,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1967.7,
-    "nonvote_tps": 1967.7,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1854.6,
-    "nonvote_tps": 1854.6,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1906.8,
-    "nonvote_tps": 1906.8,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1720.7,
-    "nonvote_tps": 1720.7,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1719.4,
-    "nonvote_tps": 1719.4,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1811.3,
-    "nonvote_tps": 1811.3,
+    "tps": 1606.7,
+    "nonvote_tps": 1606.7,
     "slot_ms": 214.3
-   },
-   {
-    "tps": 1948.9,
-    "nonvote_tps": 1948.9,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1617.7,
-    "nonvote_tps": 1617.7,
-    "slot_ms": 209.1
-   },
-   {
-    "tps": 1541.2,
-    "nonvote_tps": 1541.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1756.0,
-    "nonvote_tps": 1756.0,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1767.4,
-    "nonvote_tps": 1767.4,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1488.7,
-    "nonvote_tps": 1488.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1519.4,
-    "nonvote_tps": 1519.4,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1782.7,
-    "nonvote_tps": 1782.7,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1534.6,
-    "nonvote_tps": 1534.6,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1752.6,
-    "nonvote_tps": 1752.6,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1567.8,
-    "nonvote_tps": 1567.8,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1746.3,
-    "nonvote_tps": 1746.3,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 2247.2,
-    "nonvote_tps": 2247.2,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1717.2,
-    "nonvote_tps": 1717.2,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1778.3,
-    "nonvote_tps": 1778.3,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1852.8,
-    "nonvote_tps": 1852.8,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1934.1,
-    "nonvote_tps": 1934.1,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 2365.5,
-    "nonvote_tps": 2365.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 3011.1,
-    "nonvote_tps": 3011.1,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 2321.1,
-    "nonvote_tps": 2321.1,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1957.7,
-    "nonvote_tps": 1957.7,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1689.1,
-    "nonvote_tps": 1689.1,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1940.3,
-    "nonvote_tps": 1940.3,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 2027.2,
-    "nonvote_tps": 2027.2,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1707.7,
-    "nonvote_tps": 1707.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1691.0,
-    "nonvote_tps": 1691.0,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1637.6,
-    "nonvote_tps": 1637.6,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2218.9,
-    "nonvote_tps": 2218.9,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1780.3,
-    "nonvote_tps": 1780.3,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 2095.4,
-    "nonvote_tps": 2095.4,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2294.7,
-    "nonvote_tps": 2294.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2402.8,
-    "nonvote_tps": 2402.8,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1910.7,
-    "nonvote_tps": 1910.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1758.8,
-    "nonvote_tps": 1758.8,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1539.9,
-    "nonvote_tps": 1539.9,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1595.0,
-    "nonvote_tps": 1595.0,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1875.0,
-    "nonvote_tps": 1875.0,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1467.0,
-    "nonvote_tps": 1467.0,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1383.0,
-    "nonvote_tps": 1383.0,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1399.0,
-    "nonvote_tps": 1399.0,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1426.8,
-    "nonvote_tps": 1426.8,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1470.0,
-    "nonvote_tps": 1470.0,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1689.0,
-    "nonvote_tps": 1689.0,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1652.2,
-    "nonvote_tps": 1652.2,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1372.1,
-    "nonvote_tps": 1372.1,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1877.5,
-    "nonvote_tps": 1877.5,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1694.9,
-    "nonvote_tps": 1694.9,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1474.2,
-    "nonvote_tps": 1474.2,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1331.4,
-    "nonvote_tps": 1331.4,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1523.1,
-    "nonvote_tps": 1523.1,
-    "slot_ms": 211.3
-   },
-   {
-    "tps": 1724.3,
-    "nonvote_tps": 1724.3,
-    "slot_ms": 215.8
-   },
-   {
-    "tps": 1670.2,
-    "nonvote_tps": 1670.2,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1767.5,
-    "nonvote_tps": 1767.5,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1384.3,
-    "nonvote_tps": 1384.3,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1330.0,
-    "nonvote_tps": 1330.0,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1484.1,
-    "nonvote_tps": 1484.1,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1285.5,
-    "nonvote_tps": 1285.5,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1426.4,
-    "nonvote_tps": 1426.4,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1703.0,
-    "nonvote_tps": 1703.0,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1641.2,
-    "nonvote_tps": 1641.2,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1758.0,
-    "nonvote_tps": 1758.0,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1765.8,
-    "nonvote_tps": 1765.8,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1795.5,
-    "nonvote_tps": 1795.5,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1489.1,
-    "nonvote_tps": 1489.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1615.9,
-    "nonvote_tps": 1615.9,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1537.1,
-    "nonvote_tps": 1537.1,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1290.8,
-    "nonvote_tps": 1290.8,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1529.5,
-    "nonvote_tps": 1529.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1827.2,
-    "nonvote_tps": 1827.2,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1414.5,
-    "nonvote_tps": 1414.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1721.2,
-    "nonvote_tps": 1721.2,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1501.2,
-    "nonvote_tps": 1501.2,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1682.0,
-    "nonvote_tps": 1682.0,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1395.7,
-    "nonvote_tps": 1395.7,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1332.2,
-    "nonvote_tps": 1332.2,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1304.0,
-    "nonvote_tps": 1304.0,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1419.4,
-    "nonvote_tps": 1419.4,
-    "slot_ms": 209.8
-   },
-   {
-    "tps": 1547.2,
-    "nonvote_tps": 1547.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1666.9,
-    "nonvote_tps": 1666.9,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 2060.6,
-    "nonvote_tps": 2060.6,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1987.8,
-    "nonvote_tps": 1987.8,
-    "slot_ms": 210.5
-   },
-   {
-    "tps": 1977.5,
-    "nonvote_tps": 1977.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1527.5,
-    "nonvote_tps": 1527.5,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1587.9,
-    "nonvote_tps": 1587.9,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1845.7,
-    "nonvote_tps": 1845.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1917.2,
-    "nonvote_tps": 1917.2,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2303.8,
-    "nonvote_tps": 2303.8,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1710.1,
-    "nonvote_tps": 1710.1,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1702.1,
-    "nonvote_tps": 1702.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 2069.0,
-    "nonvote_tps": 2069.0,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1763.2,
-    "nonvote_tps": 1763.2,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1632.3,
-    "nonvote_tps": 1632.3,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1767.7,
-    "nonvote_tps": 1767.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1895.0,
-    "nonvote_tps": 1895.0,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1575.3,
-    "nonvote_tps": 1575.3,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1298.7,
-    "nonvote_tps": 1298.7,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1490.6,
-    "nonvote_tps": 1490.6,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1188.7,
-    "nonvote_tps": 1188.7,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1419.0,
-    "nonvote_tps": 1419.0,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1387.1,
-    "nonvote_tps": 1387.1,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1623.8,
-    "nonvote_tps": 1623.8,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1657.8,
-    "nonvote_tps": 1657.8,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1341.5,
-    "nonvote_tps": 1341.5,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1674.2,
-    "nonvote_tps": 1674.2,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1594.6,
-    "nonvote_tps": 1594.6,
-    "slot_ms": 212.0
    },
    {
     "tps": 2077.1,
     "nonvote_tps": 2077.1,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1490.2,
-    "nonvote_tps": 1490.2,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1511.5,
-    "nonvote_tps": 1511.5,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1620.2,
-    "nonvote_tps": 1620.2,
-    "slot_ms": 218.2
-   },
-   {
-    "tps": 1854.3,
-    "nonvote_tps": 1854.3,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1763.9,
-    "nonvote_tps": 1763.9,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1602.4,
-    "nonvote_tps": 1602.4,
-    "slot_ms": 212.8
-   },
-   {
-    "tps": 1594.4,
-    "nonvote_tps": 1594.4,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1516.9,
-    "nonvote_tps": 1516.9,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1340.7,
-    "nonvote_tps": 1340.7,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1281.1,
-    "nonvote_tps": 1281.1,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1545.5,
-    "nonvote_tps": 1545.5,
-    "slot_ms": 215.1
-   },
-   {
-    "tps": 1567.5,
-    "nonvote_tps": 1567.5,
     "slot_ms": 213.5
    },
    {
-    "tps": 1443.3,
-    "nonvote_tps": 1443.3,
+    "tps": 2347.4,
+    "nonvote_tps": 2347.4,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 2082.4,
+    "nonvote_tps": 2082.4,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1907.9,
+    "nonvote_tps": 1907.9,
     "slot_ms": 219.8
    },
    {
-    "tps": 1818.1,
-    "nonvote_tps": 1818.1,
+    "tps": 1986.7,
+    "nonvote_tps": 1986.7,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1908.0,
+    "nonvote_tps": 1908.0,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1908.4,
+    "nonvote_tps": 1908.4,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1813.3,
+    "nonvote_tps": 1813.3,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 1767.2,
+    "nonvote_tps": 1767.2,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1749.3,
+    "nonvote_tps": 1749.3,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1715.8,
+    "nonvote_tps": 1715.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1520.6,
+    "nonvote_tps": 1520.6,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1444.5,
+    "nonvote_tps": 1444.5,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1392.0,
+    "nonvote_tps": 1392.0,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 1226.3,
+    "nonvote_tps": 1226.3,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1724.5,
+    "nonvote_tps": 1724.5,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 1821.1,
+    "nonvote_tps": 1821.1,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1771.8,
+    "nonvote_tps": 1771.8,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1701.3,
+    "nonvote_tps": 1701.3,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1701.8,
+    "nonvote_tps": 1701.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1377.5,
+    "nonvote_tps": 1377.5,
+    "slot_ms": 207.6
+   },
+   {
+    "tps": 1290.7,
+    "nonvote_tps": 1290.7,
     "slot_ms": 215.1
+   },
+   {
+    "tps": 1690.1,
+    "nonvote_tps": 1690.1,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1993.0,
+    "nonvote_tps": 1993.0,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 2055.8,
+    "nonvote_tps": 2055.8,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 2123.3,
+    "nonvote_tps": 2123.3,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1847.1,
+    "nonvote_tps": 1847.1,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1438.9,
+    "nonvote_tps": 1438.9,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1749.2,
+    "nonvote_tps": 1749.2,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1636.8,
+    "nonvote_tps": 1636.8,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1799.0,
+    "nonvote_tps": 1799.0,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 2069.3,
+    "nonvote_tps": 2069.3,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 2357.0,
+    "nonvote_tps": 2357.0,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1630.5,
+    "nonvote_tps": 1630.5,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1476.7,
+    "nonvote_tps": 1476.7,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1291.0,
+    "nonvote_tps": 1291.0,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1613.2,
+    "nonvote_tps": 1613.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1438.5,
+    "nonvote_tps": 1438.5,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1200.6,
+    "nonvote_tps": 1200.6,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1310.4,
+    "nonvote_tps": 1310.4,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1438.9,
+    "nonvote_tps": 1438.9,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1606.8,
+    "nonvote_tps": 1606.8,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1498.8,
+    "nonvote_tps": 1498.8,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1544.8,
+    "nonvote_tps": 1544.8,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1673.2,
+    "nonvote_tps": 1673.2,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1710.3,
+    "nonvote_tps": 1710.3,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1574.6,
+    "nonvote_tps": 1574.6,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1384.3,
+    "nonvote_tps": 1384.3,
+    "slot_ms": 209.8
+   },
+   {
+    "tps": 1770.8,
+    "nonvote_tps": 1770.8,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1485.2,
+    "nonvote_tps": 1485.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1652.5,
+    "nonvote_tps": 1652.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1431.5,
+    "nonvote_tps": 1431.5,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1513.4,
+    "nonvote_tps": 1513.4,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1385.0,
+    "nonvote_tps": 1385.0,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1698.9,
+    "nonvote_tps": 1698.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1467.8,
+    "nonvote_tps": 1467.8,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1564.7,
+    "nonvote_tps": 1564.7,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1490.3,
+    "nonvote_tps": 1490.3,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1409.5,
+    "nonvote_tps": 1409.5,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1359.5,
+    "nonvote_tps": 1359.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1856.8,
+    "nonvote_tps": 1856.8,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 2561.5,
+    "nonvote_tps": 2561.5,
+    "slot_ms": 223.0
+   },
+   {
+    "tps": 2026.3,
+    "nonvote_tps": 2026.3,
+    "slot_ms": 209.1
+   },
+   {
+    "tps": 1596.5,
+    "nonvote_tps": 1596.5,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1796.0,
+    "nonvote_tps": 1796.0,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1653.7,
+    "nonvote_tps": 1653.7,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1863.9,
+    "nonvote_tps": 1863.9,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1677.6,
+    "nonvote_tps": 1677.6,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1554.1,
+    "nonvote_tps": 1554.1,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1589.5,
+    "nonvote_tps": 1589.5,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1553.5,
+    "nonvote_tps": 1553.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1663.7,
+    "nonvote_tps": 1663.7,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1911.1,
+    "nonvote_tps": 1911.1,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2143.5,
+    "nonvote_tps": 2143.5,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 1747.4,
+    "nonvote_tps": 1747.4,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1590.1,
+    "nonvote_tps": 1590.1,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1433.9,
+    "nonvote_tps": 1433.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1644.2,
+    "nonvote_tps": 1644.2,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 2045.8,
+    "nonvote_tps": 2045.8,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1841.7,
+    "nonvote_tps": 1841.7,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1748.5,
+    "nonvote_tps": 1748.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1560.4,
+    "nonvote_tps": 1560.4,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1792.2,
+    "nonvote_tps": 1792.2,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1890.2,
+    "nonvote_tps": 1890.2,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1586.6,
+    "nonvote_tps": 1586.6,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1434.3,
+    "nonvote_tps": 1434.3,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1339.2,
+    "nonvote_tps": 1339.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1547.1,
+    "nonvote_tps": 1547.1,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1642.5,
+    "nonvote_tps": 1642.5,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 1473.1,
+    "nonvote_tps": 1473.1,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1227.3,
+    "nonvote_tps": 1227.3,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1357.7,
+    "nonvote_tps": 1357.7,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1345.0,
+    "nonvote_tps": 1345.0,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1553.9,
+    "nonvote_tps": 1553.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1392.0,
+    "nonvote_tps": 1392.0,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1488.0,
+    "nonvote_tps": 1488.0,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1903.1,
+    "nonvote_tps": 1903.1,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1803.5,
+    "nonvote_tps": 1803.5,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1423.9,
+    "nonvote_tps": 1423.9,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1436.5,
+    "nonvote_tps": 1436.5,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1862.1,
+    "nonvote_tps": 1862.1,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1636.8,
+    "nonvote_tps": 1636.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1617.2,
+    "nonvote_tps": 1617.2,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1500.3,
+    "nonvote_tps": 1500.3,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1420.2,
+    "nonvote_tps": 1420.2,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1565.7,
+    "nonvote_tps": 1565.7,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1994.2,
+    "nonvote_tps": 1994.2,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 2020.3,
+    "nonvote_tps": 2020.3,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1945.4,
+    "nonvote_tps": 1945.4,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1660.3,
+    "nonvote_tps": 1660.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1986.0,
+    "nonvote_tps": 1986.0,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1852.1,
+    "nonvote_tps": 1852.1,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1897.3,
+    "nonvote_tps": 1897.3,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1749.2,
+    "nonvote_tps": 1749.2,
+    "slot_ms": 216.6
    },
    {
     "tps": 1694.0,
     "nonvote_tps": 1694.0,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1548.7,
-    "nonvote_tps": 1548.7,
-    "slot_ms": 219.0
-   },
-   {
-    "tps": 1386.9,
-    "nonvote_tps": 1386.9,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1408.9,
-    "nonvote_tps": 1408.9,
-    "slot_ms": 216.6
-   },
-   {
-    "tps": 1564.8,
-    "nonvote_tps": 1564.8,
-    "slot_ms": 219.8
-   },
-   {
-    "tps": 1505.6,
-    "nonvote_tps": 1505.6,
-    "slot_ms": 217.4
-   },
-   {
-    "tps": 1673.5,
-    "nonvote_tps": 1673.5,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1807.2,
-    "nonvote_tps": 1807.2,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1910.8,
-    "nonvote_tps": 1910.8,
-    "slot_ms": 212.0
-   },
-   {
-    "tps": 1560.1,
-    "nonvote_tps": 1560.1,
-    "slot_ms": 213.5
-   },
-   {
-    "tps": 1603.6,
-    "nonvote_tps": 1603.6,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1254.5,
-    "nonvote_tps": 1254.5,
     "slot_ms": 215.8
    },
    {
-    "tps": 1005.7,
-    "nonvote_tps": 1005.7,
-    "slot_ms": 214.3
-   },
-   {
-    "tps": 1238.9,
-    "nonvote_tps": 1238.9,
+    "tps": 1821.1,
+    "nonvote_tps": 1821.1,
     "slot_ms": 215.1
    },
    {
-    "tps": 1466.0,
-    "nonvote_tps": 1466.0,
+    "tps": 1943.1,
+    "nonvote_tps": 1943.1,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1604.3,
+    "nonvote_tps": 1604.3,
+    "slot_ms": 209.1
+   },
+   {
+    "tps": 1547.4,
+    "nonvote_tps": 1547.4,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1758.4,
+    "nonvote_tps": 1758.4,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 1762.8,
+    "nonvote_tps": 1762.8,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1498.2,
+    "nonvote_tps": 1498.2,
     "slot_ms": 213.5
    },
    {
-    "tps": 1507.4,
-    "nonvote_tps": 1507.4,
+    "tps": 1514.2,
+    "nonvote_tps": 1514.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1792.5,
+    "nonvote_tps": 1792.5,
     "slot_ms": 214.3
    },
    {
-    "tps": 1282.1,
-    "nonvote_tps": 1282.1,
+    "tps": 1526.8,
+    "nonvote_tps": 1526.8,
     "slot_ms": 215.1
+   },
+   {
+    "tps": 1753.6,
+    "nonvote_tps": 1753.6,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1556.1,
+    "nonvote_tps": 1556.1,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1777.6,
+    "nonvote_tps": 1777.6,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 2232.5,
+    "nonvote_tps": 2232.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1717.4,
+    "nonvote_tps": 1717.4,
+    "slot_ms": 219.8
+   },
+   {
+    "tps": 1769.9,
+    "nonvote_tps": 1769.9,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1868.5,
+    "nonvote_tps": 1868.5,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1932.2,
+    "nonvote_tps": 1932.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 2370.2,
+    "nonvote_tps": 2370.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 3020.7,
+    "nonvote_tps": 3020.7,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 2305.7,
+    "nonvote_tps": 2305.7,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1970.1,
+    "nonvote_tps": 1970.1,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1679.9,
+    "nonvote_tps": 1679.9,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1925.9,
+    "nonvote_tps": 1925.9,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 2031.8,
+    "nonvote_tps": 2031.8,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1708.8,
+    "nonvote_tps": 1708.8,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1676.0,
+    "nonvote_tps": 1676.0,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1629.0,
+    "nonvote_tps": 1629.0,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2259.4,
+    "nonvote_tps": 2259.4,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1752.0,
+    "nonvote_tps": 1752.0,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 2107.0,
+    "nonvote_tps": 2107.0,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2315.5,
+    "nonvote_tps": 2315.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2390.6,
+    "nonvote_tps": 2390.6,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1906.9,
+    "nonvote_tps": 1906.9,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1748.3,
+    "nonvote_tps": 1748.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1537.5,
+    "nonvote_tps": 1537.5,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1600.4,
+    "nonvote_tps": 1600.4,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1883.5,
+    "nonvote_tps": 1883.5,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1446.4,
+    "nonvote_tps": 1446.4,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1386.5,
+    "nonvote_tps": 1386.5,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1393.2,
+    "nonvote_tps": 1393.2,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1423.0,
+    "nonvote_tps": 1423.0,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1516.6,
+    "nonvote_tps": 1516.6,
+    "slot_ms": 209.8
+   },
+   {
+    "tps": 1644.8,
+    "nonvote_tps": 1644.8,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1670.5,
+    "nonvote_tps": 1670.5,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1372.4,
+    "nonvote_tps": 1372.4,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1868.3,
+    "nonvote_tps": 1868.3,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1691.8,
+    "nonvote_tps": 1691.8,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1485.6,
+    "nonvote_tps": 1485.6,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 1328.8,
+    "nonvote_tps": 1328.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1520.4,
+    "nonvote_tps": 1520.4,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1738.2,
+    "nonvote_tps": 1738.2,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1644.3,
+    "nonvote_tps": 1644.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1772.7,
+    "nonvote_tps": 1772.7,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1388.2,
+    "nonvote_tps": 1388.2,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1316.3,
+    "nonvote_tps": 1316.3,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1515.8,
+    "nonvote_tps": 1515.8,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1251.6,
+    "nonvote_tps": 1251.6,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1448.0,
+    "nonvote_tps": 1448.0,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1709.7,
+    "nonvote_tps": 1709.7,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1628.3,
+    "nonvote_tps": 1628.3,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1796.0,
+    "nonvote_tps": 1796.0,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1733.0,
+    "nonvote_tps": 1733.0,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1832.6,
+    "nonvote_tps": 1832.6,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1451.6,
+    "nonvote_tps": 1451.6,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1621.3,
+    "nonvote_tps": 1621.3,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1530.6,
+    "nonvote_tps": 1530.6,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1281.5,
+    "nonvote_tps": 1281.5,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1541.3,
+    "nonvote_tps": 1541.3,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1822.3,
+    "nonvote_tps": 1822.3,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1412.2,
+    "nonvote_tps": 1412.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1718.2,
+    "nonvote_tps": 1718.2,
+    "slot_ms": 211.3
+   },
+   {
+    "tps": 1507.9,
+    "nonvote_tps": 1507.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1671.1,
+    "nonvote_tps": 1671.1,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1391.6,
+    "nonvote_tps": 1391.6,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1337.1,
+    "nonvote_tps": 1337.1,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1303.2,
+    "nonvote_tps": 1303.2,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1425.0,
+    "nonvote_tps": 1425.0,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1550.1,
+    "nonvote_tps": 1550.1,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1674.3,
+    "nonvote_tps": 1674.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 2061.3,
+    "nonvote_tps": 2061.3,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1993.2,
+    "nonvote_tps": 1993.2,
+    "slot_ms": 210.5
+   },
+   {
+    "tps": 1961.9,
+    "nonvote_tps": 1961.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1538.5,
+    "nonvote_tps": 1538.5,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1577.8,
+    "nonvote_tps": 1577.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1851.9,
+    "nonvote_tps": 1851.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1938.9,
+    "nonvote_tps": 1938.9,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 2282.1,
+    "nonvote_tps": 2282.1,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1723.7,
+    "nonvote_tps": 1723.7,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 1699.5,
+    "nonvote_tps": 1699.5,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 2078.3,
+    "nonvote_tps": 2078.3,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1751.5,
+    "nonvote_tps": 1751.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1618.2,
+    "nonvote_tps": 1618.2,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1778.5,
+    "nonvote_tps": 1778.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1893.5,
+    "nonvote_tps": 1893.5,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1571.6,
+    "nonvote_tps": 1571.6,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1287.2,
+    "nonvote_tps": 1287.2,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1489.0,
+    "nonvote_tps": 1489.0,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1187.9,
+    "nonvote_tps": 1187.9,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1437.6,
+    "nonvote_tps": 1437.6,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1382.0,
+    "nonvote_tps": 1382.0,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1626.1,
+    "nonvote_tps": 1626.1,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1653.8,
+    "nonvote_tps": 1653.8,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1325.4,
+    "nonvote_tps": 1325.4,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1693.1,
+    "nonvote_tps": 1693.1,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1588.8,
+    "nonvote_tps": 1588.8,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 2085.3,
+    "nonvote_tps": 2085.3,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1473.7,
+    "nonvote_tps": 1473.7,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1536.0,
+    "nonvote_tps": 1536.0,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1613.7,
+    "nonvote_tps": 1613.7,
+    "slot_ms": 216.6
+   },
+   {
+    "tps": 1842.9,
+    "nonvote_tps": 1842.9,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1763.8,
+    "nonvote_tps": 1763.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1600.5,
+    "nonvote_tps": 1600.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1600.3,
+    "nonvote_tps": 1600.3,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1514.8,
+    "nonvote_tps": 1514.8,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1336.5,
+    "nonvote_tps": 1336.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1287.3,
+    "nonvote_tps": 1287.3,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1543.5,
+    "nonvote_tps": 1543.5,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1557.7,
+    "nonvote_tps": 1557.7,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1459.6,
+    "nonvote_tps": 1459.6,
+    "slot_ms": 219.0
+   },
+   {
+    "tps": 1807.6,
+    "nonvote_tps": 1807.6,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1698.2,
+    "nonvote_tps": 1698.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1560.5,
+    "nonvote_tps": 1560.5,
+    "slot_ms": 218.2
+   },
+   {
+    "tps": 1357.3,
+    "nonvote_tps": 1357.3,
+    "slot_ms": 212.8
+   },
+   {
+    "tps": 1425.9,
+    "nonvote_tps": 1425.9,
+    "slot_ms": 215.8
+   },
+   {
+    "tps": 1550.5,
+    "nonvote_tps": 1550.5,
+    "slot_ms": 220.6
+   },
+   {
+    "tps": 1525.3,
+    "nonvote_tps": 1525.3,
+    "slot_ms": 217.4
+   },
+   {
+    "tps": 1668.8,
+    "nonvote_tps": 1668.8,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1812.5,
+    "nonvote_tps": 1812.5,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1907.4,
+    "nonvote_tps": 1907.4,
+    "slot_ms": 212.0
+   },
+   {
+    "tps": 1560.8,
+    "nonvote_tps": 1560.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1591.2,
+    "nonvote_tps": 1591.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1250.6,
+    "nonvote_tps": 1250.6,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1003.9,
+    "nonvote_tps": 1003.9,
+    "slot_ms": 215.1
+   },
+   {
+    "tps": 1261.2,
+    "nonvote_tps": 1261.2,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1457.8,
+    "nonvote_tps": 1457.8,
+    "slot_ms": 214.3
+   },
+   {
+    "tps": 1511.2,
+    "nonvote_tps": 1511.2,
+    "slot_ms": 213.5
+   },
+   {
+    "tps": 1264.6,
+    "nonvote_tps": 1264.6,
+    "slot_ms": 216.6
    }
   ],
-  "tps": 1463.6,
-  "nonvote_tps": 1463.6,
-  "slot_time_ms": 214.2,
-  "est_daily_txs": 142921600,
-  "est_daily_nonvote_txs": 142921573,
-  "conf_lag_slots": 1,
-  "final_lag_slots": 1,
-  "confirmation_s": 0.21,
-  "finality_s": 0.21,
+  "tps": 1462.1,
+  "nonvote_tps": 1462.1,
+  "slot_time_ms": 214.3,
+  "est_daily_txs": 142917600,
+  "est_daily_nonvote_txs": 142917600,
+  "conf_lag_slots": 2,
+  "final_lag_slots": 2,
+  "confirmation_s": 0.43,
+  "finality_s": 0.43,
   "supply_total_sol": 639194477,
   "supply_circulating_sol": 594326769,
   "inflation_total_pct": 3.51,
@@ -1736,10 +1736,10 @@
   ]
  },
  "market": {
-  "sol_price_usd": 57.56,
-  "sol_mcap_usd": 34210702617.40386,
-  "sol_vol24h_usd": 1648854450.318606,
-  "sol_change24h_pct": 0.41,
+  "sol_price_usd": 57.57,
+  "sol_mcap_usd": 34215232640.57965,
+  "sol_vol24h_usd": 1649609345.141308,
+  "sol_change24h_pct": 0.39,
   "price_series_30d": [
    105.34,
    104.32,
@@ -1801,7 +1801,7 @@
    57.29,
    57.09,
    57.43,
-   57.57
+   57.58
   ]
  },
  "tvl": {
@@ -7044,23 +7044,23 @@
     "tone": -1
    },
    {
-    "title": "Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ybzljRmVad0QxZHN0ZHl5VWlYNkpTdV83WnZ1TVlSbXkxQjY4ZG9oMUxvLW9RV2J3amhSQWRzNGVjcWoxQml6ejdzX2M5dVdyRWxHSzhoVkNqX2YzaG9YY2F5SlM0UVcxemdzMXZNVHpOVnFBZ25IM1hSZnB2SUU?oc=5",
-    "tone": 0
-   },
-   {
     "title": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Motley Fool",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ05oYWVNV2otQWp3ZWtMQVl5cXdxSURNbGRJS19PVERpU081bEsxd1dwcEFzVzlXdkJ6VlpCSXd2NlVrRU9ISUctME4xamhjWS1vYkRMV3hhYkxGTHNCaVJTNWk3d0dFVlBMeXVsM0lYaUNmRzRnbmhINkxZck8tZmlOeE9WQVF1aG1qdHVJd09lVWVhdUlHdlp6N0VTWkppQjFxR3Q4ODBINDF5MHpoam5XZV9XM0x2RDdjMGl4NGU1elJYZUE?oc=5",
     "tone": 0
    },
    {
-    "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation - B",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
-    "tone": -1
+    "title": "Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ybzljRmVad0QxZHN0ZHl5VWlYNkpTdV83WnZ1TVlSbXkxQjY4ZG9oMUxvLW9RV2J3amhSQWRzNGVjcWoxQml6ejdzX2M5dVdyRWxHSzhoVkNqX2YzaG9YY2F5SlM0UVcxemdzMXZNVHpOVnFBZ25IM1hSZnB2SUU?oc=5",
+    "tone": 0
    },
    {
     "title": "EFG Bank Completes First Live Tokenized Transaction on Solana, With CHF 206 Billion in Client Assets - TradingView",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmNlNXgyMVZiTlZuRmNoWEV1MEFBczVWMk5ZbWNzRTJxNWo2bklyRS02UW9CUGFBWUNycTM1WGZZZlpYMlNxMXI3UU13ZDcxQzNDRzdidEZIeW5tX3Z1TGdjNGRDcUNEYzA2dnNHQjdBb0NBLTdiVXdVVERMamt4Z2JUWjFNTTl3eEZ2NHU2NUYwS0VOLWxyN3dCZDYxdF9oaUF6NmVtNHl2VTByTF9GTUJiUDBzS1JWcGVhbmFkY25PdlVXekJpYk1hbWFnWE9xMmh4V0tpVWdJNDZzN203S2Rwa0V4OUZGOWpsVU9RU0hsMG53?oc=5",
+    "tone": 0
+   },
+   {
+    "title": "Could a $50,000 Portfolio of XRP, Solana and Ethereum Fund Your Retirement? - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFTOHQyRmNuZ25Xd1VQU04zb2haWG50STdJSDRna295WDVORVdrMG9FN0JmclplaDJDNGxUWFdrMzMxYjBmTXhPaWp1SlFqVkR4Rm1SY05ENUNQcGJNVHMyajNHak9tVkRzUjYwY1dPdS1VNFZ4ZF9jQk82WGRfUjRNUThxM1NOU3ZmVjJaenctUDBZaVVtLVlLZ0x5eklFOUlCdk4tSVFldDlnTXQ0VlA1aHhiMXMxTzFHa2ozRF81VUlNWXhoTlRB?oc=5",
     "tone": 0
    },
    {
@@ -7069,22 +7069,22 @@
     "tone": 0
    },
    {
+    "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation - B",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
+    "tone": -1
+   },
+   {
     "title": "Hylo exploit drains $9.86 million from Solana protocol - grafa.com",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOURwcm0yaGNsb2VTS2R0MldJOUNGMVZRQjBrVEdxUVg2SGEwODFHOGd6VW1vRU8tSzBPTnBDSDlEYjM5OXVrbGVKUlZfYVJSSEhETlNtV2hhYnJKTmhldlZBd2VhSXN3ckE5V3kyZ0lGRWZvSnN2X3M0QjNTemlPOWxWczl1SEZRRzQ0?oc=5",
     "tone": -1
    },
    {
-    "title": "Could a $50,000 Portfolio of XRP, Solana and Ethereum Fund Your Retirement? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFTOHQyRmNuZ25Xd1VQU04zb2haWG50STdJSDRna295WDVORVdrMG9FN0JmclplaDJDNGxUWFdrMzMxYjBmTXhPaWp1SlFqVkR4Rm1SY05ENUNQcGJNVHMyajNHak9tVkRzUjYwY1dPdS1VNFZ4ZF9jQk82WGRfUjRNUThxM1NOU3ZmVjJaenctUDBZaVVtLVlLZ0x5eklFOUlCdk4tSVFldDlnTXQ0VlA1aHhiMXMxTzFHa2ozRF81VUlNWXhoTlRB?oc=5",
+    "title": "1 CONCENTRIC to SOL - Concentric to Solana Live Exchange Rate - Bleap",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44WnNiWDhUSk5XMllpdnVSMXR6VWNSYTNFVmxfWk1wbjFQaVZMdjhkcUJERTJjOHBIODZQWVU2dUNzMjQ5Q2RnTVE5UWNCQ0tUVjEzR3BENVUtYnJ4VnpVQ1RXZkFwa25neVhDTE51Q1B0QQ?oc=5",
     "tone": 0
-   },
-   {
-    "title": "Hylo Offers 10% Bounty After $9.86 Million Solana DeFi Exploit - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRW1rNGtWU3NBa0hmdnlRMXNoQVJLR1lnakU4QW1lVy1DWmtSVUhjR0N0a1JvclgxbV9sRzJsU2diTGJuOVVfQ0JESDNmNTZKLUZpVnFlaWNiYWdndkZ4WWUwRmNZNHZuRC1CcjNMUUFWVVV3ekVtTWpMQXM0bF9XUXJIakI1aVpDMlBnY210Zw?oc=5",
-    "tone": -1
    }
   ],
-  "headlines_net_tone": -4
+  "headlines_net_tone": -3
  },
  "dune": {
   "enabled": false,
@@ -7118,23 +7118,23 @@
   {
    "label": "Coinbase (hot)",
    "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
-   "balance_sol": 18535.3
+   "balance_sol": 18534.9
   }
  ],
  "program_pulse": [
   {
    "program": "Jupiter v6",
-   "tx_per_min": 1306.4,
+   "tx_per_min": 755.6,
    "newest_age_s": 1
   },
   {
    "program": "Raydium AMM v4",
-   "tx_per_min": 1306.4,
-   "newest_age_s": 0
+   "tx_per_min": 502.5,
+   "newest_age_s": 1
   },
   {
    "program": "Orca Whirlpool",
-   "tx_per_min": 1306.4,
+   "tx_per_min": 1500.0,
    "newest_age_s": 0
   },
   {
@@ -7145,35 +7145,35 @@
   {
    "program": "Tensor",
    "tx_per_min": 0.2,
-   "newest_age_s": 352
+   "newest_age_s": 388
   },
   {
    "program": "Magic Eden v2",
-   "tx_per_min": 40.4,
+   "tx_per_min": 44.1,
    "newest_age_s": 3
   },
   {
    "program": "Marinade",
    "tx_per_min": 0.0,
-   "newest_age_s": 941
+   "newest_age_s": 977
   }
  ],
  "derived": {
-  "jito_tips24h_usd": 75484,
-  "rev24h_usd": 331765,
-  "rev_per_min_usd": 230.39,
+  "jito_tips24h_usd": 75462,
+  "rev24h_usd": 331743,
+  "rev_per_min_usd": 230.38,
   "avg_fee_per_tx_usd": 0.001793,
   "epoch_eta_hours": 2.5,
   "simd525_step_active": true,
   "alpenglow_active": true,
   "pulse": {
-   "score": 37,
+   "score": 38,
    "label": "Bearish",
    "components": {
     "community": 76.2,
     "fear_greed": 6,
     "momentum": 31.8,
-    "news": 18
+    "news": 26
    }
   }
  },
@@ -7182,111 +7182,92 @@
   "incidents": [],
   "all_clear": true
  },
- "commentary": "Epoch 1113 is 90% complete (~2h remaining), with the cluster processing ~1,464 TPS (1,464 non-vote). Measured slot time is 214ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $331.8K of Real Economic Value over the last 24h ($230/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.56 (+0.4% / 24h). Decentralization: Nakamoto coefficient 18, 638 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.",
+ "commentary": "Epoch 1113 is 90% complete (~2h remaining), with the cluster processing ~1,462 TPS (1,462 non-vote). Measured slot time is 214ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $331.7K of Real Economic Value over the last 24h ($230/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.57 (+0.4% / 24h). Decentralization: Nakamoto coefficient 18, 638 active validators, 0.1% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.",
  "sources": {
   "solana_rpc": {
    "ok": true,
-   "latency_ms": 10216,
-   "fetched_at": "2026-12-14T00:18:48Z"
+   "latency_ms": 9149,
+   "fetched_at": "2026-12-14T00:19:24Z"
   },
   "solana_rpc_validators": {
    "ok": true,
-   "latency_ms": 205,
-   "fetched_at": "2026-12-14T00:18:48Z"
+   "latency_ms": 281,
+   "fetched_at": "2026-12-14T00:19:24Z"
   },
   "coingecko": {
    "ok": true,
-   "latency_ms": 1697,
-   "fetched_at": "2026-12-14T00:18:49Z"
+   "latency_ms": 1698,
+   "fetched_at": "2026-12-14T00:19:26Z"
   },
   "defillama_tvl": {
    "ok": true,
-   "latency_ms": 647,
-   "fetched_at": "2026-12-14T00:18:50Z"
+   "latency_ms": 45,
+   "fetched_at": "2026-12-14T00:19:26Z"
   },
   "defillama_dex": {
    "ok": true,
-   "latency_ms": 903,
-   "fetched_at": "2026-12-14T00:18:51Z"
+   "latency_ms": 1177,
+   "fetched_at": "2026-12-14T00:19:27Z"
   },
   "defillama_fees": {
    "ok": true,
-   "latency_ms": 1477,
-   "fetched_at": "2026-12-14T00:18:52Z"
+   "latency_ms": 1085,
+   "fetched_at": "2026-12-14T00:19:28Z"
   },
   "defillama_stablecoins": {
    "ok": true,
-   "latency_ms": 129,
-   "fetched_at": "2026-12-14T00:18:53Z"
+   "latency_ms": 792,
+   "fetched_at": "2026-12-14T00:19:29Z"
   },
   "defillama_xstocks": {
    "ok": false,
-   "latency_ms": 48,
+   "latency_ms": 34,
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload",
-   "fetched_at": "2026-12-14T00:18:53Z"
+   "fetched_at": "2026-12-14T00:19:29Z"
   },
   "jito_kobe": {
    "ok": true,
-   "latency_ms": 450,
-   "fetched_at": "2026-12-14T00:18:53Z"
+   "latency_ms": 203,
+   "fetched_at": "2026-12-14T00:19:29Z"
   },
   "stakewiz": {
    "ok": true,
-   "latency_ms": 1048,
-   "fetched_at": "2026-12-14T00:18:54Z"
+   "latency_ms": 1261,
+   "fetched_at": "2026-12-14T00:19:30Z"
   },
   "github": {
    "ok": true,
-   "latency_ms": 757,
-   "fetched_at": "2026-12-14T00:18:55Z"
+   "latency_ms": 742,
+   "fetched_at": "2026-12-14T00:19:31Z"
   },
   "solana_com_news": {
    "ok": false,
-   "latency_ms": 89,
+   "latency_ms": 59,
    "error": "HTTP Error 429: Too Many Requests",
-   "fetched_at": "2026-12-14T00:18:55Z"
+   "fetched_at": "2026-12-14T00:19:31Z"
   },
   "sentiment": {
    "ok": true,
-   "latency_ms": 2291,
-   "fetched_at": "2026-12-14T00:18:57Z"
+   "latency_ms": 2282,
+   "fetched_at": "2026-12-14T00:19:33Z"
   },
   "solana_status_page": {
    "ok": true,
-   "latency_ms": 304,
-   "fetched_at": "2026-12-14T00:18:58Z"
+   "latency_ms": 144,
+   "fetched_at": "2026-12-14T00:19:33Z"
   },
   "solana_rpc_whales": {
    "ok": true,
-   "latency_ms": 1086,
-   "fetched_at": "2026-12-14T00:18:59Z"
+   "latency_ms": 1025,
+   "fetched_at": "2026-12-14T00:19:34Z"
   },
   "solana_rpc_programs": {
    "ok": true,
-   "latency_ms": 2267,
-   "fetched_at": "2026-12-14T00:19:01Z"
+   "latency_ms": 2050,
+   "fetched_at": "2026-12-14T00:19:37Z"
   }
  },
  "history": [
-  {
-   "ts": "2026-12-10T03:02:05Z",
-   "failed_sources": [
-    "defillama_xstocks",
-    "solana_com_news"
-   ],
-   "slot": 479640967,
-   "tps": 1831.5,
-   "nonvote_tps": 1831.5,
-   "slot_ms": 214.0,
-   "conf_s": 0.21,
-   "final_s": 0.21,
-   "delinquent_stake_pct": 0.05,
-   "price": 61.1,
-   "tvl": 4343627914,
-   "rev_usd": 376715,
-   "anomaly_level": "ok",
-   "levels": {}
-  },
   {
    "ts": "2026-12-10T03:32:38Z",
    "failed_sources": [
@@ -11161,6 +11142,25 @@
    "price": 57.56,
    "tvl": 4015428704,
    "rev_usd": 331765,
+   "anomaly_level": "ok",
+   "levels": {}
+  },
+  {
+   "ts": "2026-12-14T00:19:15Z",
+   "failed_sources": [
+    "defillama_xstocks",
+    "solana_com_news"
+   ],
+   "slot": 481206401,
+   "tps": 1462.1,
+   "nonvote_tps": 1462.1,
+   "slot_ms": 214.3,
+   "conf_s": 0.43,
+   "final_s": 0.43,
+   "delinquent_stake_pct": 0.09,
+   "price": 57.57,
+   "tvl": 4015428704,
+   "rev_usd": 331743,
    "anomaly_level": "ok",
    "levels": {}
   }
