@@ -1130,6 +1130,53 @@ def render_markdown(snap):
 # Entry points
 # --------------------------------------------------------------------------
 
+_LEVEL_RANK = {"ok": 0, "warning": 1, "serious": 2}
+
+
+def render_alerts(snap):
+    """docs/alerts.json: machine-readable active alerts for agents, bots and
+    feed readers. Lists every fired anomaly, every classified incident and
+    every failing source, plus an overall status."""
+    anoms = snap.get("anomalies") or {}
+    findings = [{"metric": f["metric"], "level": f["level"], "text": f["text"]}
+                for f in anoms.get("findings", [])]
+    incidents = [{"class": i["class"], "level": i["level"], "text": i["text"]}
+                 for i in anoms.get("incidents", [])]
+    failures = [{"source": k, "error": s.get("error")}
+                for k, s in (snap.get("sources") or {}).items() if not s.get("ok")]
+    worst = "ok"
+    for item in findings + incidents:
+        if _LEVEL_RANK.get(item["level"], 0) > _LEVEL_RANK[worst]:
+            worst = item["level"]
+    status = worst if (findings or incidents) else "ok"
+    docs_path("alerts.json").write_text(json.dumps({
+        "schema_version": "1.0",
+        "generated_at": snap["generated_at"],
+        "status": status,
+        "active_count": len(findings) + len(incidents),
+        "anomalies": findings,
+        "incidents": incidents,
+        "source_failures": failures,
+    }, indent=1))
+
+
+def render_history_csv(history):
+    """docs/history.csv: the cross-run history as a spreadsheet-friendly export."""
+    import csv
+    import io
+    cols = ["ts", "slot", "tps", "nonvote_tps", "slot_ms", "conf_s", "final_s",
+            "delinquent_stake_pct", "price", "tvl", "rev_usd", "anomaly_level",
+            "failed_sources"]
+    buf = io.StringIO()
+    writer = csv.DictWriter(buf, fieldnames=cols, extrasaction="ignore")
+    writer.writeheader()
+    for h in history:
+        row = dict(h)
+        row["failed_sources"] = ";".join(h.get("failed_sources") or [])
+        writer.writerow(row)
+    docs_path("history.csv").write_text(buf.getvalue())
+
+
 def cmd_collect():
     snap = collect_snapshot()
     history = load_history()
@@ -1138,6 +1185,8 @@ def cmd_collect():
     save_history(history)
     snap["history"] = history[-200:]
     render_json(snap)
+    render_alerts(snap)
+    render_history_csv(history)
     ok = sum(1 for s in snap["sources"].values() if s["ok"])
     print(f"collected: {ok}/{len(snap['sources'])} sources ok -> docs/data.json")
     return snap
