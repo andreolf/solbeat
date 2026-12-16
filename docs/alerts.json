@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-16T02:44:31Z",
+ "generated_at": "2026-12-16T03:15:24Z",
  "status": "ok",
  "active_count": 0,
  "anomalies": [],
@@ -17,6 +17,10 @@
   {
    "source": "solana_com_news",
    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "sentiment",
+   "error": "https://api.coingecko.com/api/v3/coins/solana?localization=false&tickers=false&market_data=false&community_data=true&developer_data=false: HTTP Error 429: Too Many Requests"
   }
  ]
 }
