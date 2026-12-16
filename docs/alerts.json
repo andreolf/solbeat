@@ -1,24 +1,18 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-16T06:49:04Z",
- "status": "warning",
- "active_count": 1,
- "anomalies": [
-  {
-   "metric": "rev",
-   "level": "warning",
-   "text": "Real Economic Value deviating from its run-history baseline (z=-2.0)"
-  }
- ],
+ "generated_at": "2026-12-16T07:20:28Z",
+ "status": "ok",
+ "active_count": 0,
+ "anomalies": [],
  "incidents": [],
  "source_failures": [
   {
-   "source": "solana_rpc",
-   "error": "https://api.mainnet-beta.solana.com: The read operation timed out"
-  },
-  {
    "source": "defillama_xstocks",
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload"
+  },
+  {
+   "source": "github",
+   "error": "https://api.github.com/repos/anza-xyz/agave/releases/latest: HTTP Error 403: rate limit exceeded"
   },
   {
    "source": "solana_com_news",
