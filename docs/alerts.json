@@ -1,24 +1,14 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-17T14:40:06Z",
- "status": "warning",
- "active_count": 1,
- "anomalies": [
-  {
-   "metric": "tps",
-   "level": "warning",
-   "text": "TPS spike: 2,645 vs 12h mean 1,538 (z=+2.0)"
-  }
- ],
+ "generated_at": "2026-12-17T15:10:31Z",
+ "status": "ok",
+ "active_count": 0,
+ "anomalies": [],
  "incidents": [],
  "source_failures": [
   {
    "source": "defillama_xstocks",
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload"
-  },
-  {
-   "source": "github",
-   "error": "https://api.github.com/repos/anza-xyz/agave/releases/latest: HTTP Error 403: rate limit exceeded"
   },
   {
    "source": "solana_com_news",
