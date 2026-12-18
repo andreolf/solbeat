@@ -1,9 +1,15 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-18T14:10:03Z",
- "status": "ok",
- "active_count": 0,
- "anomalies": [],
+ "generated_at": "2026-12-18T14:40:31Z",
+ "status": "serious",
+ "active_count": 1,
+ "anomalies": [
+  {
+   "metric": "tps",
+   "level": "serious",
+   "text": "TPS spike: 2,256 vs 12h mean 1,375 (z=+4.2)"
+  }
+ ],
  "incidents": [],
  "source_failures": [
   {
