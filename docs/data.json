@@ -1,19 +1,19 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-21T20:28:12Z",
+ "generated_at": "2026-12-21T20:28:47Z",
  "generator": "solbeat",
  "network": {
   "health": "ok",
   "node_version": "4.5.1",
-  "chain_time": "2026-12-21T20:28:04Z",
-  "chain_clock_drift_s": 9,
+  "chain_time": "2026-12-21T20:28:39Z",
+  "chain_clock_drift_s": 10,
   "epoch": 1121,
-  "slot": 484333822,
-  "block_height": 462335278,
-  "epoch_slot_index": 61822,
+  "slot": 484333990,
+  "block_height": 462335446,
+  "epoch_slot_index": 61990,
   "epoch_slots_total": 432000,
-  "epoch_progress_pct": 14.31,
-  "tx_count_total": 572207391773,
+  "epoch_progress_pct": 14.35,
+  "tx_count_total": 572207505223,
   "perf_series": [
    {
     "tps": 2132.8,
@@ -1326,11 +1326,11 @@
   "slot_time_ms": 216.4,
   "est_daily_txs": 177805572,
   "est_daily_nonvote_txs": 177805406,
-  "conf_lag_slots": 0,
+  "conf_lag_slots": 1,
   "final_lag_slots": 1,
-  "confirmation_s": 0.0,
+  "confirmation_s": 0.22,
   "finality_s": 0.22,
-  "supply_total_sol": 639677065,
+  "supply_total_sol": 639677064,
   "supply_circulating_sol": 595968223,
   "inflation_total_pct": 3.5,
   "priority_fee_median": 0.0,
@@ -1486,7 +1486,7 @@
    57.69,
    60.26,
    59.47,
-   57.07
+   57.06
   ]
  },
  "tvl": {
@@ -6758,7 +6758,7 @@
    14
   ],
   "cg_votes_up_pct": 83.33,
-  "cg_watchlist_users": 1368612,
+  "cg_watchlist_users": 1368613,
   "headlines": [
    {
     "title": "Gala Games Warns Against Trading GALA on Solana - The Defiant",
@@ -6845,23 +6845,23 @@
   {
    "label": "Coinbase (hot)",
    "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
-   "balance_sol": 30542.9
+   "balance_sol": 30542.6
   }
  ],
  "program_pulse": [
   {
    "program": "Jupiter v6",
-   "tx_per_min": 1500.0,
+   "tx_per_min": 1374.4,
    "newest_age_s": 1
   },
   {
    "program": "Raydium AMM v4",
-   "tx_per_min": 809.5,
+   "tx_per_min": 485.2,
    "newest_age_s": 1
   },
   {
    "program": "Orca Whirlpool",
-   "tx_per_min": 1500.0,
+   "tx_per_min": 1374.4,
    "newest_age_s": 0
   },
   {
@@ -6872,17 +6872,17 @@
   {
    "program": "Tensor",
    "tx_per_min": 0.3,
-   "newest_age_s": 84
+   "newest_age_s": 127
   },
   {
    "program": "Magic Eden v2",
-   "tx_per_min": 39.6,
-   "newest_age_s": 4
+   "tx_per_min": 148.6,
+   "newest_age_s": -1
   },
   {
    "program": "Marinade",
    "tx_per_min": 0.2,
-   "newest_age_s": 616
+   "newest_age_s": 659
   }
  ],
  "derived": {
@@ -6890,7 +6890,7 @@
   "rev24h_usd": 324060,
   "rev_per_min_usd": 225.04,
   "avg_fee_per_tx_usd": 0.00137,
-  "epoch_eta_hours": 22.3,
+  "epoch_eta_hours": 22.2,
   "simd525_step_active": true,
   "alpenglow_active": true,
   "pulse": {
@@ -6913,108 +6913,88 @@
  "sources": {
   "solana_rpc": {
    "ok": true,
-   "latency_ms": 11448,
-   "fetched_at": "2026-12-21T20:28:24Z"
+   "latency_ms": 11480,
+   "fetched_at": "2026-12-21T20:28:59Z"
   },
   "solana_rpc_validators": {
    "ok": true,
-   "latency_ms": 102,
-   "fetched_at": "2026-12-21T20:28:24Z"
+   "latency_ms": 297,
+   "fetched_at": "2026-12-21T20:28:59Z"
   },
   "coingecko": {
    "ok": true,
-   "latency_ms": 1654,
-   "fetched_at": "2026-12-21T20:28:25Z"
+   "latency_ms": 1647,
+   "fetched_at": "2026-12-21T20:29:01Z"
   },
   "defillama_tvl": {
    "ok": true,
-   "latency_ms": 39,
-   "fetched_at": "2026-12-21T20:28:25Z"
+   "latency_ms": 1511,
+   "fetched_at": "2026-12-21T20:29:02Z"
   },
   "defillama_dex": {
    "ok": true,
-   "latency_ms": 50,
-   "fetched_at": "2026-12-21T20:28:25Z"
+   "latency_ms": 3650,
+   "fetched_at": "2026-12-21T20:29:06Z"
   },
   "defillama_fees": {
    "ok": true,
-   "latency_ms": 685,
-   "fetched_at": "2026-12-21T20:28:26Z"
+   "latency_ms": 1638,
+   "fetched_at": "2026-12-21T20:29:07Z"
   },
   "defillama_stablecoins": {
    "ok": true,
-   "latency_ms": 77,
-   "fetched_at": "2026-12-21T20:28:26Z"
+   "latency_ms": 632,
+   "fetched_at": "2026-12-21T20:29:08Z"
   },
   "defillama_xstocks": {
    "ok": false,
-   "latency_ms": 510,
+   "latency_ms": 604,
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload",
-   "fetched_at": "2026-12-21T20:28:27Z"
+   "fetched_at": "2026-12-21T20:29:09Z"
   },
   "jito_kobe": {
    "ok": true,
-   "latency_ms": 147,
-   "fetched_at": "2026-12-21T20:28:27Z"
+   "latency_ms": 374,
+   "fetched_at": "2026-12-21T20:29:09Z"
   },
   "stakewiz": {
    "ok": true,
-   "latency_ms": 935,
-   "fetched_at": "2026-12-21T20:28:28Z"
+   "latency_ms": 1137,
+   "fetched_at": "2026-12-21T20:29:10Z"
   },
   "github": {
    "ok": true,
-   "latency_ms": 632,
-   "fetched_at": "2026-12-21T20:28:28Z"
+   "latency_ms": 812,
+   "fetched_at": "2026-12-21T20:29:11Z"
   },
   "solana_com_news": {
    "ok": false,
-   "latency_ms": 55,
+   "latency_ms": 83,
    "error": "HTTP Error 429: Too Many Requests",
-   "fetched_at": "2026-12-21T20:28:28Z"
+   "fetched_at": "2026-12-21T20:29:11Z"
   },
   "sentiment": {
    "ok": true,
-   "latency_ms": 2026,
-   "fetched_at": "2026-12-21T20:28:30Z"
+   "latency_ms": 2281,
+   "fetched_at": "2026-12-21T20:29:13Z"
   },
   "solana_status_page": {
    "ok": true,
-   "latency_ms": 83,
-   "fetched_at": "2026-12-21T20:28:31Z"
+   "latency_ms": 241,
+   "fetched_at": "2026-12-21T20:29:14Z"
   },
   "solana_rpc_whales": {
    "ok": true,
-   "latency_ms": 776,
-   "fetched_at": "2026-12-21T20:28:31Z"
+   "latency_ms": 1091,
+   "fetched_at": "2026-12-21T20:29:15Z"
   },
   "solana_rpc_programs": {
    "ok": true,
-   "latency_ms": 1506,
-   "fetched_at": "2026-12-21T20:28:33Z"
+   "latency_ms": 1914,
+   "fetched_at": "2026-12-21T20:29:17Z"
   }
  },
  "history": [
-  {
-   "ts": "2026-12-17T22:45:45Z",
-   "failed_sources": [
-    "defillama_xstocks",
-    "solana_com_news",
-    "sentiment"
-   ],
-   "slot": 482777280,
-   "tps": 2360.6,
-   "nonvote_tps": 2360.6,
-   "slot_ms": 217.0,
-   "conf_s": 0.22,
-   "final_s": 0.22,
-   "delinquent_stake_pct": 0.01,
-   "price": 57.3,
-   "tvl": 3998536614,
-   "rev_usd": 379968,
-   "anomaly_level": "ok",
-   "levels": {}
-  },
   {
    "ts": "2026-12-17T23:16:12Z",
    "failed_sources": [
@@ -10819,6 +10799,25 @@
    "nonvote_tps": 2227.9,
    "slot_ms": 216.4,
    "conf_s": 0.0,
+   "final_s": 0.22,
+   "delinquent_stake_pct": 0.04,
+   "price": 57.07,
+   "tvl": 3950954795,
+   "rev_usd": 324060,
+   "anomaly_level": "ok",
+   "levels": {}
+  },
+  {
+   "ts": "2026-12-21T20:28:47Z",
+   "failed_sources": [
+    "defillama_xstocks",
+    "solana_com_news"
+   ],
+   "slot": 484333990,
+   "tps": 2227.9,
+   "nonvote_tps": 2227.9,
+   "slot_ms": 216.4,
+   "conf_s": 0.22,
    "final_s": 0.22,
    "delinquent_stake_pct": 0.04,
    "price": 57.07,
