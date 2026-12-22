@@ -1,25 +1,25 @@
 # Solbeat — State of the Solana Network
 
-> Generated 2026-12-22T04:17:48Z · zero API keys · Python stdlib + public endpoints
+> Generated 2026-12-22T04:48:10Z · zero API keys · Python stdlib + public endpoints
 
 ## Analyst commentary
 
-Epoch 1121 is 44% complete (~14h remaining), with the cluster processing ~1,348 TPS (1,348 non-vote). Measured slot time is 218ms — live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $378.9K of Real Economic Value over the last 24h ($263/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $58.12 (-1.4% / 24h). Decentralization: Nakamoto coefficient 18, 641 active validators, 0.0% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.
+Epoch 1121 is 46% complete (~14h remaining), with the cluster processing ~1,404 TPS (1,404 non-vote). Measured slot time is 217ms — live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $379.1K of Real Economic Value over the last 24h ($263/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.97 (-2.0% / 24h). Decentralization: Nakamoto coefficient 18, 641 active validators, 0.0% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.
 
 ## Network performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Slot | 484,463,977 |
-| Block height | 462,465,344 |
-| Epoch | 1121 (44.44% complete, ~14.5h left) |
-| TPS (10 min avg) | 1,348 |
-| Non-vote TPS | 1,348 |
-| Slot time (measured) | 218.1 ms |
+| Slot | 484,472,404 |
+| Block height | 462,473,771 |
+| Epoch | 1121 (46.39% complete, ~14.0h left) |
+| TPS (10 min avg) | 1,404 |
+| Non-vote TPS | 1,404 |
+| Slot time (measured) | 217.0 ms |
 | Confirmation time (measured) | 0.22 s |
 | Finality time (measured) | 0.22 s — **Alpenglow active** |
-| Est. daily transactions | 152,270,710 |
+| Est. daily transactions | 148,347,309 |
 | Median priority fee | 0.0 µ-lamports/CU |
 | Avg fee per user tx (24h) | $0.0020 |
 | Node version | 4.5.1 |
@@ -28,17 +28,17 @@ Epoch 1121 is 44% complete (~14h remaining), with the cluster processing ~1,348 
 
 | Metric | Value |
 |---|---|
-| SOL price | $58.12 (-1.4%/24h) |
+| SOL price | $57.97 (-2.0%/24h) |
 | Market cap | $34.6B |
-| **REV (24h)** | **$378.9K** (fees $297.6K + Jito tips $81.3K) |
+| **REV (24h)** | **$379.1K** (fees $297.6K + Jito tips $81.5K) |
 | Chain TVL | $4.0B |
 | Stablecoin supply | $12.7B |
 | DEX volume (24h) | $919.2M (6.8%/1d) |
 | Tokenized equities (xStocks TVL) | n/a |
-| Circulating supply | 595,968,075 SOL |
+| Circulating supply | 595,968,068 SOL |
 | Inflation | 3.5% |
 
-Top DEXs by 24h volume: Raydium AMM ($134.6M), Orca DEX ($133.2M), PumpSwap ($109.6M), BisonFi ($102.8M), Meteora DLMM ($73.6M)
+Top DEXs by 24h volume: Raydium AMM ($140.2M), Orca DEX ($133.2M), PumpSwap ($109.6M), BisonFi ($102.8M), Meteora DLMM ($73.6M)
 
 ## Validators
 
@@ -78,7 +78,7 @@ All clear — no anomalies across monitored metrics.
 |---|---|
 | community | 77.3 |
 | fear greed | 12 |
-| momentum | 61.0 |
+| momentum | 60.8 |
 | news | 42 |
 
 Crypto Fear & Greed: 12 (Extreme Fear) · CoinGecko votes bullish: 77.27% · headline tone (48h): -1
@@ -87,12 +87,12 @@ Crypto Fear & Greed: 12 (Extreme Fear) · CoinGecko votes bullish: 77.27% · hea
 
 | Program | Activity (tx/min, sampled) |
 |---|---|
-| Jupiter v6 | 1,172 |
-| Raydium AMM v4 | 350 |
-| Orca Whirlpool | 1,500 |
+| Jupiter v6 | 713 |
+| Raydium AMM v4 | 1,360 |
+| Orca Whirlpool | 1,360 |
 | Pump.fun | 1,500 |
-| Tensor | 2 |
-| Magic Eden v2 | 16 |
+| Tensor | 1 |
+| Magic Eden v2 | 20 |
 | Marinade | 1 |
 
 | Exchange wallet | Balance (SOL) |
@@ -100,11 +100,11 @@ Crypto Fear & Greed: 12 (Extreme Fear) · CoinGecko votes bullish: 77.27% · hea
 | Binance (hot) | 9,000,003 |
 | Binance (cold) | 67 |
 | OKX (attributed) | 40,573 |
-| Coinbase (hot) | 28,984 |
+| Coinbase (hot) | 29,322 |
 
 ## Upgrades & news
 
-- **SIMD-0525 (slot-time reduction)**: first step (350ms) confirmed ACTIVE — measured slot time 218ms · proposal merged.
+- **SIMD-0525 (slot-time reduction)**: first step (350ms) confirmed ACTIVE — measured slot time 217ms · proposal merged.
 - **Alpenglow (SIMD-0236)**: consensus overhaul (~150ms finality) targeted for activation via Agave v4.3; BLS-key registration at 100.0% of stake.
 - **Agave**: latest release v4.5.0 · running 4.5.1 on the polled node.
 - **Status page**: All Systems Operational (0 unresolved incidents).
@@ -113,21 +113,21 @@ Crypto Fear & Greed: 12 (Extreme Fear) · CoinGecko votes bullish: 77.27% · hea
 
 | Source | Status | Latency |
 |---|---|---|
-| solana_rpc | OK | 10092 ms |
-| solana_rpc_validators | OK | 144 ms |
-| coingecko | OK | 1738 ms |
-| defillama_tvl | OK | 144 ms |
-| defillama_dex | OK | 33 ms |
-| defillama_fees | OK | 699 ms |
-| defillama_stablecoins | OK | 155 ms |
-| defillama_xstocks | FAILED | 21 ms |
+| solana_rpc | OK | 10102 ms |
+| solana_rpc_validators | OK | 96 ms |
+| coingecko | OK | 1641 ms |
+| defillama_tvl | OK | 313 ms |
+| defillama_dex | OK | 43 ms |
+| defillama_fees | OK | 666 ms |
+| defillama_stablecoins | OK | 502 ms |
+| defillama_xstocks | FAILED | 22 ms |
 | jito_kobe | OK | 150 ms |
-| stakewiz | OK | 694 ms |
-| github | OK | 595 ms |
-| solana_com_news | FAILED | 46 ms |
-| sentiment | OK | 2071 ms |
-| solana_status_page | OK | 225 ms |
-| solana_rpc_whales | OK | 832 ms |
-| solana_rpc_programs | OK | 1334 ms |
+| stakewiz | OK | 678 ms |
+| github | OK | 665 ms |
+| solana_com_news | FAILED | 26 ms |
+| sentiment | OK | 2104 ms |
+| solana_status_page | OK | 190 ms |
+| solana_rpc_whales | OK | 790 ms |
+| solana_rpc_programs | OK | 1289 ms |
 
 *REV methodology: chain base+priority fees (DeFiLlama) + Jito MEV tips (Kobe API), following the Blockworks definition. All endpoints keyless.*
