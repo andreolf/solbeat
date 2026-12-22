@@ -1,21 +1,25 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-22T00:00:51Z",
+ "generated_at": "2026-12-22T00:31:20Z",
  "status": "ok",
  "active_count": 0,
  "anomalies": [],
  "incidents": [],
  "source_failures": [
   {
+   "source": "defillama_dex",
+   "error": "https://api.llama.fi/overview/dexs/solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true: The read operation timed out"
+  },
+  {
+   "source": "defillama_fees",
+   "error": "https://api.llama.fi/summary/fees/solana?dataType=dailyRevenue: The read operation timed out"
+  },
+  {
    "source": "defillama_xstocks",
-   "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload"
+   "error": "https://api.llama.fi/protocol/xstocks: The read operation timed out"
   },
   {
    "source": "solana_com_news",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "sentiment",
    "error": "HTTP Error 429: Too Many Requests"
   }
  ]
