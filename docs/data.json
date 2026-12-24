@@ -1,19 +1,19 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T21:11:13Z",
+ "generated_at": "2026-12-24T21:11:44Z",
  "generator": "solbeat",
  "network": {
   "health": "ok",
   "node_version": "4.5.1",
-  "chain_time": "2026-12-24T21:11:04Z",
+  "chain_time": "2026-12-24T21:11:35Z",
   "chain_clock_drift_s": 10,
   "epoch": 1123,
-  "slot": 485542635,
-  "block_height": 463543284,
-  "epoch_slot_index": 406635,
+  "slot": 485542783,
+  "block_height": 463543432,
+  "epoch_slot_index": 406783,
   "epoch_slots_total": 432000,
-  "epoch_progress_pct": 94.13,
-  "tx_count_total": 572667221472,
+  "epoch_progress_pct": 94.16,
+  "tx_count_total": 572667263331,
   "perf_series": [
    {
     "tps": 1857.0,
@@ -1609,13 +1609,18 @@
     "tps": 1740.9,
     "nonvote_tps": 1740.9,
     "slot_ms": 219.8
+   },
+   {
+    "tps": 1494.7,
+    "nonvote_tps": 1494.7,
+    "slot_ms": 212.0
    }
   ],
-  "tps": 1749.1,
-  "nonvote_tps": 1749.1,
-  "slot_time_ms": 216.2,
-  "est_daily_txs": 153768896,
-  "est_daily_nonvote_txs": 153768896,
+  "tps": 1705.5,
+  "nonvote_tps": 1705.5,
+  "slot_time_ms": 215.9,
+  "est_daily_txs": 153691938,
+  "est_daily_nonvote_txs": 153691938,
   "conf_lag_slots": 1,
   "final_lag_slots": 1,
   "confirmation_s": 0.22,
@@ -1776,7 +1781,7 @@
    57.98,
    60.37,
    59.15,
-   60.11
+   60.15
   ]
  },
  "tvl": {
@@ -7068,8 +7073,8 @@
    10,
    13
   ],
-  "cg_votes_up_pct": 76.92,
-  "cg_watchlist_users": 1369344,
+  "cg_votes_up_pct": 76.0,
+  "cg_watchlist_users": 1369343,
   "headlines": [
    {
     "title": "Solana SOL (SOL-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -7151,29 +7156,29 @@
   {
    "label": "OKX (attributed)",
    "address": "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2",
-   "balance_sol": 89474.2
+   "balance_sol": 89472.5
   },
   {
    "label": "Coinbase (hot)",
    "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
-   "balance_sol": 21419.4
+   "balance_sol": 21415.3
   }
  ],
  "program_pulse": [
   {
    "program": "Jupiter v6",
-   "tx_per_min": 813.9,
+   "tx_per_min": 1500.0,
    "newest_age_s": 1
   },
   {
    "program": "Raydium AMM v4",
-   "tx_per_min": 813.9,
+   "tx_per_min": 779.6,
    "newest_age_s": 1
   },
   {
    "program": "Orca Whirlpool",
-   "tx_per_min": 813.9,
-   "newest_age_s": 1
+   "tx_per_min": 1500.0,
+   "newest_age_s": 0
   },
   {
    "program": "Pump.fun",
@@ -7183,24 +7188,24 @@
   {
    "program": "Tensor",
    "tx_per_min": 0.2,
-   "newest_age_s": 1137
+   "newest_age_s": 1174
   },
   {
    "program": "Magic Eden v2",
-   "tx_per_min": 22.8,
-   "newest_age_s": 3
+   "tx_per_min": 20.3,
+   "newest_age_s": 4
   },
   {
    "program": "Marinade",
    "tx_per_min": 0.1,
-   "newest_age_s": 481
+   "newest_age_s": 518
   }
  ],
  "derived": {
-  "jito_tips24h_usd": 93549,
-  "rev24h_usd": 404213,
-  "rev_per_min_usd": 280.7,
-  "avg_fee_per_tx_usd": 0.00202,
+  "jito_tips24h_usd": 93679,
+  "rev24h_usd": 404343,
+  "rev_per_min_usd": 280.79,
+  "avg_fee_per_tx_usd": 0.002021,
   "epoch_eta_hours": 1.5,
   "simd525_step_active": true,
   "alpenglow_active": true,
@@ -7208,7 +7213,7 @@
    "score": 50,
    "label": "Neutral",
    "components": {
-    "community": 76.9,
+    "community": 76.0,
     "fear_greed": 13,
     "momentum": 55.4,
     "news": 50
@@ -7220,111 +7225,92 @@
   "incidents": [],
   "all_clear": true
  },
- "commentary": "Epoch 1123 is 94% complete (~2h remaining), with the cluster processing ~1,749 TPS (1,749 non-vote). Measured slot time is 216ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $404.2K of Real Economic Value over the last 24h ($281/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $60.13 (+1.9% / 24h). Decentralization: Nakamoto coefficient 18, 640 active validators, 0.3% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.",
+ "commentary": "Epoch 1123 is 94% complete (~2h remaining), with the cluster processing ~1,706 TPS (1,706 non-vote). Measured slot time is 216ms \u2014 live on-chain evidence that SIMD-0525's first slot-time reduction step (350ms target) is active on mainnet. The network earned $404.3K of Real Economic Value over the last 24h ($281/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $60.13 (+1.9% / 24h). Decentralization: Nakamoto coefficient 18, 640 active validators, 0.3% of stake delinquent. Alpenglow readiness: validators holding 100% of stake have registered BLS keys ahead of the consensus upgrade. Anomaly scan: all clear across every monitored metric.",
  "sources": {
   "solana_rpc": {
    "ok": true,
-   "latency_ms": 9530,
-   "fetched_at": "2026-12-24T21:11:22Z"
+   "latency_ms": 11312,
+   "fetched_at": "2026-12-24T21:11:55Z"
   },
   "solana_rpc_validators": {
    "ok": true,
-   "latency_ms": 93,
-   "fetched_at": "2026-12-24T21:11:22Z"
+   "latency_ms": 372,
+   "fetched_at": "2026-12-24T21:11:55Z"
   },
   "coingecko": {
    "ok": true,
-   "latency_ms": 1641,
-   "fetched_at": "2026-12-24T21:11:24Z"
+   "latency_ms": 1701,
+   "fetched_at": "2026-12-24T21:11:57Z"
   },
   "defillama_tvl": {
    "ok": true,
-   "latency_ms": 71,
-   "fetched_at": "2026-12-24T21:11:24Z"
+   "latency_ms": 676,
+   "fetched_at": "2026-12-24T21:11:58Z"
   },
   "defillama_dex": {
    "ok": true,
-   "latency_ms": 32,
-   "fetched_at": "2026-12-24T21:11:24Z"
+   "latency_ms": 952,
+   "fetched_at": "2026-12-24T21:11:59Z"
   },
   "defillama_fees": {
    "ok": true,
-   "latency_ms": 665,
-   "fetched_at": "2026-12-24T21:11:25Z"
+   "latency_ms": 129,
+   "fetched_at": "2026-12-24T21:11:59Z"
   },
   "defillama_stablecoins": {
    "ok": true,
-   "latency_ms": 56,
-   "fetched_at": "2026-12-24T21:11:25Z"
+   "latency_ms": 1140,
+   "fetched_at": "2026-12-24T21:12:00Z"
   },
   "defillama_xstocks": {
    "ok": false,
-   "latency_ms": 30,
+   "latency_ms": 628,
    "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload",
-   "fetched_at": "2026-12-24T21:11:25Z"
+   "fetched_at": "2026-12-24T21:12:01Z"
   },
   "jito_kobe": {
    "ok": true,
-   "latency_ms": 81,
-   "fetched_at": "2026-12-24T21:11:25Z"
+   "latency_ms": 280,
+   "fetched_at": "2026-12-24T21:12:01Z"
   },
   "stakewiz": {
    "ok": true,
-   "latency_ms": 685,
-   "fetched_at": "2026-12-24T21:11:26Z"
+   "latency_ms": 808,
+   "fetched_at": "2026-12-24T21:12:02Z"
   },
   "github": {
    "ok": true,
-   "latency_ms": 624,
-   "fetched_at": "2026-12-24T21:11:26Z"
+   "latency_ms": 842,
+   "fetched_at": "2026-12-24T21:12:03Z"
   },
   "solana_com_news": {
    "ok": false,
-   "latency_ms": 25,
+   "latency_ms": 141,
    "error": "HTTP Error 429: Too Many Requests",
-   "fetched_at": "2026-12-24T21:11:26Z"
+   "fetched_at": "2026-12-24T21:12:03Z"
   },
   "sentiment": {
    "ok": true,
-   "latency_ms": 2068,
-   "fetched_at": "2026-12-24T21:11:28Z"
+   "latency_ms": 2240,
+   "fetched_at": "2026-12-24T21:12:05Z"
   },
   "solana_status_page": {
    "ok": true,
-   "latency_ms": 220,
-   "fetched_at": "2026-12-24T21:11:28Z"
+   "latency_ms": 297,
+   "fetched_at": "2026-12-24T21:12:05Z"
   },
   "solana_rpc_whales": {
    "ok": true,
-   "latency_ms": 844,
-   "fetched_at": "2026-12-24T21:11:29Z"
+   "latency_ms": 1114,
+   "fetched_at": "2026-12-24T21:12:06Z"
   },
   "solana_rpc_programs": {
    "ok": true,
-   "latency_ms": 1503,
-   "fetched_at": "2026-12-24T21:11:31Z"
+   "latency_ms": 2091,
+   "fetched_at": "2026-12-24T21:12:09Z"
   }
  },
  "history": [
-  {
-   "ts": "2026-12-20T23:51:15Z",
-   "failed_sources": [
-    "defillama_xstocks",
-    "solana_com_news"
-   ],
-   "slot": 483990857,
-   "tps": 1324.9,
-   "nonvote_tps": 1324.9,
-   "slot_ms": 215.0,
-   "conf_s": 0.21,
-   "final_s": 0.21,
-   "delinquent_stake_pct": 0.06,
-   "price": 59.35,
-   "tvl": 4031055252,
-   "rev_usd": 328814,
-   "anomaly_level": "ok",
-   "levels": {}
-  },
   {
    "ts": "2026-12-21T00:21:36Z",
    "failed_sources": [
@@ -11132,6 +11118,25 @@
    "price": 60.13,
    "tvl": 4048421805,
    "rev_usd": 404213,
+   "anomaly_level": "ok",
+   "levels": {}
+  },
+  {
+   "ts": "2026-12-24T21:11:44Z",
+   "failed_sources": [
+    "defillama_xstocks",
+    "solana_com_news"
+   ],
+   "slot": 485542783,
+   "tps": 1705.5,
+   "nonvote_tps": 1705.5,
+   "slot_ms": 215.9,
+   "conf_s": 0.22,
+   "final_s": 0.22,
+   "delinquent_stake_pct": 0.28,
+   "price": 60.13,
+   "tvl": 4048421805,
+   "rev_usd": 404343,
    "anomaly_level": "ok",
    "levels": {}
   }
