@@ -1,14 +1,26 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T00:10:55Z",
+ "generated_at": "2026-12-28T00:41:20Z",
  "status": "ok",
  "active_count": 0,
  "anomalies": [],
  "incidents": [],
  "source_failures": [
   {
+   "source": "defillama_tvl",
+   "error": "https://api.llama.fi/v2/historicalChainTvl/Solana: The read operation timed out"
+  },
+  {
+   "source": "defillama_fees",
+   "error": "https://api.llama.fi/summary/fees/solana?dataType=dailyFees: The read operation timed out"
+  },
+  {
    "source": "defillama_xstocks",
-   "error": "xstocks delisted from DeFiLlama \u2014 empty TVL payload"
+   "error": "https://api.llama.fi/protocol/xstocks: The read operation timed out"
+  },
+  {
+   "source": "github",
+   "error": "https://api.github.com/repos/anza-xyz/agave/releases/latest: HTTP Error 403: rate limit exceeded"
   },
   {
    "source": "solana_com_news",
