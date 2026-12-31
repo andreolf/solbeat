@@ -64,13 +64,16 @@ PROGRAMS = {
 ANOMALY_THRESHOLDS = {
     "z_warn": 2.0,
     "z_serious": 3.0,
+    # Daily price/TVL/supply changes are fat-tailed: 2 sigma is routine.
+    "change_z_warn": 3.0,
+    "change_z_serious": 4.0,
     "delinquent_stake_warn_pct": 3.0,
     "delinquent_stake_serious_pct": 8.0,
     "slot_time_warn_ms": 500,
     "slot_time_serious_ms": 700,
 }
 
-UA = "solbeat/1.0 (+https://github.com/solbeat) python-stdlib"
+UA = "solbeat/1.0 (+https://github.com/andreolf/solbeat) python-stdlib"
 
 
 # --------------------------------------------------------------------------
@@ -249,6 +252,8 @@ def collect_rpc_core():
     out["inflation_total_pct"] = round(infl["total"] * 100, 2)
     time.sleep(0.1)
 
+    # Without account filters this returns each slot's MINIMUM landed fee, i.e.
+    # the floor for getting into a block — not what a typical user pays.
     fees = rpc("getRecentPrioritizationFees", [[]]) or []
     fee_vals = sorted(f["prioritizationFee"] for f in fees)
     if fee_vals:
@@ -374,18 +379,19 @@ def collect_stablecoins():
 
 
 def collect_xstocks():
-    d = _http_json("https://api.llama.fi/protocol/xstocks")
-    cur = (d.get("currentChainTvls") or {}).get("Solana")
-    hist = ((d.get("chainTvls") or {}).get("Solana") or {}).get("tvl") or []
-    series = [round(p["totalLiquidityUSD"]) for p in hist][-CONFIG["spark_points"]:]
-    if cur is None and not series:
-        # DeFiLlama delisted the xStocks protocol (Oct 2026): an HTTP 200 with
-        # empty data is still an outage — fail honestly so provenance and the
-        # status page show it, instead of a silent n/a. See issue #1 for the
-        # replacement source (Solana Data public feed).
-        raise RuntimeError("xstocks delisted from DeFiLlama — empty TVL payload")
-    return {"xstocks_tvl_usd": round(cur) if cur else (series[-1] if series else None),
-            "xstocks_series": series}
+    """Tokenized equities: combined market cap of CoinGecko's xStocks category.
+    (DeFiLlama delisted xStocks in Oct 2026.) Counts supply on every chain
+    xStocks are issued on, so it is labeled as market cap, not Solana TVL."""
+    time.sleep(1.5)  # keyless CoinGecko is touchy about bursts
+    coins = _http_json(
+        "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd"
+        "&category=xstocks-ecosystem&per_page=250")
+    mcap = sum(c.get("market_cap") or 0 for c in coins)
+    if not mcap:
+        raise RuntimeError("empty xStocks category")
+    return {"xstocks_mcap_usd": round(mcap),
+            "xstocks_vol24h_usd": round(sum(c.get("total_volume") or 0 for c in coins)),
+            "xstocks_count": len(coins)}
 
 
 def collect_jito():
@@ -453,21 +459,31 @@ def collect_github():
     return out
 
 
-def collect_news():
-    """Official Solana ecosystem news via solana.com's public RSS (keyless)."""
-    hdrs = {"User-Agent": "Mozilla/5.0 (compatible; solbeat/1.0)"}
-    req = urllib.request.Request("https://solana.com/news/rss.xml", headers=hdrs)
-    with urllib.request.urlopen(req, timeout=CONFIG["http_timeout"]) as resp:
-        root = ET.fromstring(resp.read())
+def parse_atom(raw, limit=6):
+    """Newest-first {title, link, published} items from an Atom feed."""
+    ns = "{http://www.w3.org/2005/Atom}"
     items = []
-    for item in root.findall(".//item")[:6]:
-        items.append({
-            "title": (item.findtext("title") or "").strip(),
-            "link": (item.findtext("link") or "").strip(),
-            "published": (item.findtext("pubDate") or "").strip(),
-        })
+    for e in ET.fromstring(raw).findall(f"{ns}entry"):
+        link = e.find(f"{ns}link")
+        href = link.get("href", "") if link is not None else ""
+        if not href.startswith("https://"):
+            continue
+        when = e.findtext(f"{ns}published") or e.findtext(f"{ns}updated") or ""
+        items.append({"title": (e.findtext(f"{ns}title") or "").strip(),
+                      "link": href, "published": when[:10]})
+    items.sort(key=lambda i: i["published"], reverse=True)
+    return items[:limit]
+
+
+def collect_news():
+    """Solana ecosystem news via the Helius blog's public feed (keyless).
+    solana.com retired its own RSS feed: that URL now serves a web page."""
+    hdrs = {"User-Agent": "Mozilla/5.0 (compatible; solbeat/1.0)"}
+    req = urllib.request.Request("https://www.helius.dev/blog/rss.xml", headers=hdrs)
+    with urllib.request.urlopen(req, timeout=CONFIG["http_timeout"]) as resp:
+        items = parse_atom(resp.read())
     if not items:
-        raise RuntimeError("empty RSS feed")
+        raise RuntimeError("empty news feed")
     return {"items": items}
 
 
@@ -628,6 +644,14 @@ def collect_program_pulse():
 # Derived metrics
 # --------------------------------------------------------------------------
 
+def simd525_step(slot_ms):
+    """(step, target_ms) of SIMD-0525's 400->200ms schedule nearest to the
+    measured slot time. Step 0 = the original 400ms target."""
+    targets = [400, 350, 300, 250, 200]
+    step = min(range(len(targets)), key=lambda i: abs(targets[i] - slot_ms))
+    return step, targets[step]
+
+
 def derive(snap):
     """Cross-source computed metrics — most importantly REV."""
     d = {}
@@ -657,9 +681,12 @@ def derive(snap):
         remaining = net["epoch_slots_total"] - net["epoch_slot_index"]
         d["epoch_eta_hours"] = round(remaining * slot_ms / 1000 / 3600, 1)
 
-    # Live upgrade evidence: measured slot time vs SIMD-0525's 350ms step.
+    # Live upgrade evidence: measured slot time vs SIMD-0525's four steps.
     if net.get("slot_time_ms"):
-        d["simd525_step_active"] = net["slot_time_ms"] < 390
+        step, target = simd525_step(net["slot_time_ms"])
+        d["simd525_step_active"] = step > 0
+        d["simd525_step"] = step
+        d["simd525_target_ms"] = target
     # Alpenglow evidence: TowerBFT finality is ~31 slots (~10s); Alpenglow
     # finalizes in ~1 slot. Sub-2s measured finality = the upgrade is live.
     if net.get("finality_s") is not None:
@@ -713,13 +740,24 @@ def _zscore(value, series):
     return round((value - mean) / sd, 2)
 
 
-def _grade(z):
+def _change_zscore(value, series):
+    """z-score of the latest daily CHANGE against the series' own daily
+    changes. Supply-like metrics trend for weeks, so scoring their level
+    against a 90-day mean flags every ordinary trend as an anomaly."""
+    if value is None or len(series) < 10 or not all(series):
+        return None
+    changes = [b / a - 1 for a, b in zip(series, series[1:])]
+    # The last point is the current, still-moving day: compare with the one before.
+    return _zscore(value / series[-2] - 1, changes[:-1])
+
+
+def _grade(z, prefix=""):
     t = ANOMALY_THRESHOLDS
     if z is None:
         return "ok"
-    if abs(z) >= t["z_serious"]:
+    if abs(z) >= t[prefix + "z_serious"]:
         return "serious"
-    if abs(z) >= t["z_warn"]:
+    if abs(z) >= t[prefix + "z_warn"]:
         return "warning"
     return "ok"
 
@@ -765,6 +803,7 @@ def detect_anomalies(snap, history):
                 f"Elevated delinquency: {dstake:.1f}% of stake delinquent")
 
     # Market/liquidity vs 30–90 day daily baselines from source history.
+    # Trending levels are scored on daily change; DEX volume is a daily flow.
     for metric, value, series, label in [
         ("price", mkt.get("sol_price_usd"), mkt.get("price_series_30d") or [], "SOL price"),
         ("tvl", (snap.get("tvl") or {}).get("tvl_usd"),
@@ -774,10 +813,13 @@ def detect_anomalies(snap, history):
         ("dex", (snap.get("dex") or {}).get("dex_vol24h_usd"),
          (snap.get("dex") or {}).get("dex_series") or [], "DEX volume"),
     ]:
-        z = _zscore(value, series[:-1] if series else [])
-        if z is not None and _grade(z) != "ok":
+        flow = metric == "dex"
+        z = _zscore(value, series[:-1]) if flow else _change_zscore(value, series)
+        level = _grade(z, "" if flow else "change_")
+        if level != "ok":
             direction = "surge" if z > 0 else "contraction"
-            add(metric, _grade(z), z, f"{label} {direction} (z={z:+.1f} vs its recent baseline)")
+            add(metric, level, z, f"{label} {direction} (z={z:+.1f} vs its recent "
+                + ("baseline)" if flow else "daily changes)"))
 
     ch = mkt.get("sol_change24h_pct")
     if ch is not None and abs(ch) >= 10:
@@ -854,8 +896,9 @@ def build_commentary(snap):
         if der.get("simd525_step_active"):
             parts.append(
                 f"Measured slot time is {net['slot_time_ms']:.0f}ms — live on-chain "
-                f"evidence that SIMD-0525's first slot-time reduction step (350ms "
-                f"target) is active on mainnet.")
+                f"evidence that SIMD-0525's slot-time reduction has reached step "
+                f"{der.get('simd525_step')} of 4 ({der.get('simd525_target_ms')}ms "
+                f"target) on mainnet.")
         else:
             parts.append(f"Measured slot time is {net['slot_time_ms']:.0f}ms.")
     if der.get("rev24h_usd"):
@@ -872,7 +915,11 @@ def build_commentary(snap):
             f"Decentralization: Nakamoto coefficient {val['nakamoto_coefficient']}, "
             f"{val.get('active_count', 0)} active validators, "
             f"{val.get('delinquent_stake_pct', 0):.1f}% of stake delinquent.")
-    if sw.get("bls_stake_pct"):
+    if der.get("alpenglow_active"):
+        parts.append(
+            f"Alpenglow is live: measured finality is {net['finality_s']:.2f}s, "
+            f"versus roughly 10s before the upgrade.")
+    elif sw.get("bls_stake_pct"):
         parts.append(
             f"Alpenglow readiness: validators holding {sw['bls_stake_pct']:.0f}% of "
             f"stake have registered BLS keys ahead of the consensus upgrade.")
@@ -900,11 +947,11 @@ def collect_snapshot():
     snap["dex"] = tracker.run("defillama_dex", collect_dex)
     snap["fees"] = tracker.run("defillama_fees", collect_fees)
     snap["stablecoins"] = tracker.run("defillama_stablecoins", collect_stablecoins)
-    snap["xstocks"] = tracker.run("defillama_xstocks", collect_xstocks)
+    snap["xstocks"] = tracker.run("coingecko_xstocks", collect_xstocks)
     snap["jito"] = tracker.run("jito_kobe", collect_jito)
     snap["stakewiz"] = tracker.run("stakewiz", collect_stakewiz)
     snap["github"] = tracker.run("github", collect_github)
-    snap["news"] = tracker.run("solana_com_news", collect_news)
+    snap["news"] = tracker.run("helius_news", collect_news)
     snap["sentiment"] = tracker.run("sentiment", collect_sentiment)
     if os.environ.get("DUNE_API_KEY") and os.environ.get("DUNE_QUERY_ID"):
         snap["dune"] = tracker.run("dune", collect_dune)
@@ -1022,7 +1069,7 @@ def render_markdown(snap):
           + (" — **Alpenglow active**" if der.get("alpenglow_active") else "")
           + " |")
     a(f"| Est. daily transactions | {net.get('est_daily_txs', 0):,} |")
-    a(f"| Median priority fee | {net.get('priority_fee_median')} µ-lamports/CU |")
+    a(f"| Priority fee floor (median slot) | {net.get('priority_fee_median')} µ-lamports/CU |")
     a(f"| Avg fee per user tx (24h) | ${der.get('avg_fee_per_tx_usd', 0) or 0:.4f} |")
     a(f"| Node version | {net.get('node_version')} |\n")
 
@@ -1034,7 +1081,7 @@ def render_markdown(snap):
     a(f"| Chain TVL | {_fmt_usd((snap.get('tvl') or {}).get('tvl_usd'))} |")
     a(f"| Stablecoin supply | {_fmt_usd((snap.get('stablecoins') or {}).get('stablecoin_supply_usd'))} |")
     a(f"| DEX volume (24h) | {_fmt_usd(dex.get('dex_vol24h_usd'))} ({dex.get('dex_change1d_pct')}%/1d) |")
-    a(f"| Tokenized equities (xStocks TVL) | {_fmt_usd((snap.get('xstocks') or {}).get('xstocks_tvl_usd'))} |")
+    a(f"| Tokenized equities (xStocks market cap, all chains) | {_fmt_usd((snap.get('xstocks') or {}).get('xstocks_mcap_usd'))} |")
     a(f"| Circulating supply | {net.get('supply_circulating_sol', 0):,} SOL |")
     a(f"| Inflation | {net.get('inflation_total_pct')}% |\n")
 
@@ -1095,12 +1142,14 @@ def render_markdown(snap):
     a("## Upgrades & news\n")
     slot_ms = net.get("slot_time_ms")
     a(f"- **SIMD-0525 (slot-time reduction)**: "
-      + ("first step (350ms) confirmed ACTIVE — measured slot time "
-         f"{slot_ms:.0f}ms" if der.get("simd525_step_active") and slot_ms else "tracking")
+      + (f"step {der.get('simd525_step')} of 4 ({der.get('simd525_target_ms')}ms) "
+         f"ACTIVE — measured slot time {slot_ms:.0f}ms" if der.get("simd525_step_active") and slot_ms else "tracking")
       + (f" · proposal {gh.get('simd525_state')}" if gh.get("simd525_state") else "") + ".")
-    a(f"- **Alpenglow (SIMD-0236)**: consensus overhaul (~150ms finality) targeted for "
-      f"activation via Agave v4.3; BLS-key registration at "
-      f"{sw.get('bls_stake_pct', '?')}% of stake.")
+    a("- **Alpenglow (SIMD-0236)**: "
+      + (f"ACTIVE on mainnet — measured finality {net['finality_s']:.2f}s."
+         if der.get("alpenglow_active") else
+         "consensus overhaul (~150ms finality); BLS-key registration at "
+         f"{sw.get('bls_stake_pct', '?')}% of stake."))
     a(f"- **Agave**: latest release {gh.get('agave_latest_tag')} · running "
       f"{net.get('node_version')} on the polled node.")
     a(f"- **Status page**: {stp.get('statuspage_description', 'n/a')} "
@@ -1108,7 +1157,7 @@ def render_markdown(snap):
 
     news = (snap.get("news") or {}).get("items") or []
     if news:
-        a("### Latest ecosystem news (solana.com)\n")
+        a("### Latest ecosystem news (Helius blog)\n")
         for it in news:
             a(f"- [{it['title']}]({it['link']}) — {it['published'][:16]}")
         a("")
