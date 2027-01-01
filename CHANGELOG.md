@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.7 — 2026-12-31
+- Live mode works again: the browser polls `/api/live`, a small cached proxy,
+  because public RPCs now reject browser origins.
+- Slot and transaction counters extrapolate from the snapshot time, not page load.
+- News now comes from the Helius blog (solana.com retired its RSS feed);
+  tokenized equities from CoinGecko (DeFiLlama delisted xStocks). The field is
+  now `xstocks_mcap_usd`: market cap across all chains, not Solana TVL.
+- Price, TVL and stablecoin anomalies score daily change instead of level.
+- SIMD-0525 step is derived from measured slot time; stale upgrade text fixed.
+- Priority fee is labeled as the per-slot floor, which is what the RPC returns.
+- Analytics on every page, clean sitemap/canonical URLs, daily screenshot.
+
 ## v1.6 — 2026-10-22
 - **Alpenglow is live — and measured.** New confirmation & finality metrics via
   single-node batched `getSlot` across commitment levels (separate requests hit

@@ -14,6 +14,17 @@ from pathlib import Path
 from solbeat_worldpath import WORLD_PATH
 
 BASE_URL = "https://www.solbeat.xyz/"
+
+# Vercel Web Analytics: injected only when served by Vercel (the script path
+# doesn't exist on GitHub Pages/localhost). docs/docs.html carries a copy.
+ANALYTICS_JS = r"""<script>
+if (!/^localhost$|^127\.|\.github\.io$/.test(location.hostname) && location.protocol === 'https:') {
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  const va = document.createElement('script');
+  va.defer = true; va.src = '/_vercel/insights/script.js';
+  document.head.appendChild(va);
+}
+</script>"""
 SITE_DESC = ("Live, auto-updating Solana network dashboard: TPS, slot time, "
              "validators, Real Economic Value (REV), TVL, stablecoins, DEX "
              "volume, tokenized equities, Alpenglow & SIMD-525 tracking, "
@@ -38,16 +49,22 @@ SOURCE_LABELS = {
     "defillama_dex": ("DeFiLlama · DEX volume", "api.llama.fi"),
     "defillama_fees": ("DeFiLlama · chain fees", "api.llama.fi"),
     "defillama_stablecoins": ("DeFiLlama · stablecoins", "stablecoins.llama.fi"),
-    "defillama_xstocks": ("DeFiLlama · xStocks", "api.llama.fi"),
+    "coingecko_xstocks": ("CoinGecko · xStocks", "api.coingecko.com"),
     "jito_kobe": ("Jito Kobe · MEV tips", "kobe.mainnet.jito.network"),
     "stakewiz": ("Stakewiz · validator meta", "api.stakewiz.com"),
     "github": ("GitHub · Agave & SIMDs", "api.github.com"),
-    "solana_com_news": ("solana.com · news RSS", "solana.com"),
+    "helius_news": ("Helius blog · news feed", "helius.dev"),
     "solana_status_page": ("Solana status page", "status.solana.com"),
     "dune": ("Dune Analytics (optional)", "api.dune.com"),
 }
 
+# Replaced sources: runs that recorded the old source predate the new one, so
+# the status page must not count them as uptime.
+REPLACED_SOURCES = {"coingecko_xstocks": "defillama_xstocks",
+                    "helius_news": "solana_com_news"}
+
 CHANGELOG = [
+    ("2026-12-31", "v1.7", "Live mode restored through our own cached endpoint, slot counter no longer lags on stale snapshots, working sources for news and tokenized equities, far fewer false anomaly alerts, correct SIMD-0525 step"),
     ("2026-10-22", "v1.6", "Alpenglow is live: measured confirmation & finality times (single-node batched getSlot by commitment), historical finality chart with the Alpenglow cliff (pre-upgrade bars protocol-implied from recorded slot times), dynamic upgrade card"),
     ("2026-08-31", "v1.5", "Solana Pulse sentiment composite (Fear & Greed, community votes, momentum, headline tone), status page + RSS, docs sidebar, anchor-scroll fix, scrollable changelog"),
     ("2026-08-31", "v1.3", "Real live mode: browser polls keyless RPC (slot re-sync, live TPS, ticking tx counter), `verify` self-audit command, SEO + llms.txt for agents"),
@@ -448,7 +465,7 @@ def _news_block(snap):
         rows += (f'<div class="newsrow">𝕏 <b>@{esc(p["handle"])}</b> '
                  f'<a href="{esc(p["url"])}" target="_blank" rel="noopener">'
                  f'{esc(p["text"][:140])}…</a></div>')
-    badge = provenance_badge(snap, "solana_com_news", "solana.com RSS")
+    badge = provenance_badge(snap, "helius_news", "Helius blog")
     return (f'<div class="newsblock"><div class="tile-label" style="margin:16px 0 8px">'
             f'LATEST ECOSYSTEM NEWS {badge}</div>{rows}</div>')
 
@@ -479,7 +496,7 @@ def render_html(snap):
 
     # ---- hero strip
     slot_ms = net.get("slot_time_ms")
-    simd_note = ("SIMD-525 350ms step live"
+    simd_note = (f"SIMD-525 step {der.get('simd525_step', 1)}/4 live"
                  if der.get("simd525_step_active") else "target 400ms")
     perf = net.get("perf_series") or []
     tps_series = [p["tps"] for p in perf if p.get("tps") is not None]
@@ -572,7 +589,7 @@ def render_html(snap):
   <div class="hero">
     <div class="hero-left">
       <div class="hero-label">CURRENT SLOT {B('solana_rpc', 'RPC')}
-        <span class="livedot" id="livedot" title="green = slot confirmed live from RPC in your browser (PublicNode); dim = extrapolated from measured slot time">LIVE</span></div>
+        <span class="livedot" id="livedot" title="green = slot confirmed live from RPC while you watch; dim = extrapolated from measured slot time">LIVE</span></div>
       <div class="hero-slot" id="slot">{net.get('slot', 0):,}</div>
       <div class="hero-under"><span id="txcount">{net.get('tx_count_total', 0):,}</span>
         lifetime txs · block height {net.get('block_height', 0):,} ·
@@ -640,10 +657,9 @@ def render_html(snap):
              spark=sparkline(dex.get("dex_series") or []),
              badge=B("defillama_dex", "DeFiLlama"),
              delta=dex.get("dex_change1d_pct")),
-        tile("Tokenized equities (xStocks)", fmt_usd(xst.get("xstocks_tvl_usd")),
-             sub="RWA equities TVL on Solana",
-             spark=sparkline(xst.get("xstocks_series") or []),
-             badge=B("defillama_xstocks", "DeFiLlama")),
+        tile("Tokenized equities (xStocks)", fmt_usd(xst.get("xstocks_mcap_usd")),
+             sub=f"market cap of {xst.get('xstocks_count', '?')} tokens, all chains",
+             badge=B("coingecko_xstocks", "CoinGecko")),
         tile("Circulating supply", f"{fmt_num(net.get('supply_circulating_sol'))} SOL",
              sub=f"inflation {net.get('inflation_total_pct', '?')}% · "
                  f"total {fmt_num(net.get('supply_total_sol'))} SOL",
@@ -651,11 +667,10 @@ def render_html(snap):
         tile("Transaction fees",
              (f"${der['avg_fee_per_tx_usd']:.4f}"
               if der.get("avg_fee_per_tx_usd") else "n/a"),
-             sub=f"avg fee per user tx (24h) · median priority fee "
+             sub=f"avg fee per user tx (24h) · priority fee floor "
                  f"{fmt_num(net.get('priority_fee_median'))} µ-lam/CU"
-                 + (" (uncongested)" if not net.get("priority_fee_median") else "")
                  + f" · {net.get('priority_fee_nonzero_share_pct', 0)}% of recent "
-                 f"slots paid priority",
+                 f"slots required one",
              badge=B("solana_rpc", "RPC")),
     ] + ([
         tile("Daily active addresses",
@@ -869,10 +884,10 @@ def render_html(snap):
   <div class="upgrid">
     <div class="upcard">
       <div class="up-name">SIMD-0525 · slot-time reduction</div>
-      <div class="up-status">{'<span class="live-dot"></span>STEP 1 ACTIVE — measured ' + f"{slot_ms:.0f}ms" if simd_live and slot_ms else 'tracking'}</div>
+      <div class="up-status">{'<span class="live-dot"></span>STEP ' + f"{der.get('simd525_step', 1)} OF 4 ACTIVE — measured {slot_ms:.0f}ms" if simd_live and slot_ms else 'tracking'}</div>
       <div class="muted small">400→200ms in four feature-gated steps. Our own RPC
         measurement of ~{f"{slot_ms:.0f}" if slot_ms else "?"}ms slot time is live,
-        on-chain proof the 350ms step is running.
+        on-chain proof{f" of the {der['simd525_target_ms']}ms step" if simd_live and der.get('simd525_target_ms') else ''}.
         Proposal state: {esc(gh.get('simd525_state') or 'n/a')}.</div>
     </div>
     <div class="upcard">
@@ -927,7 +942,7 @@ def render_html(snap):
   (DeFiLlama) + Jito MEV tips (Kobe), following the Blockworks methodology.
   Daily active addresses has no keyless source; non-vote TPS is the labeled
   activity proxy (or enable the optional Dune extractor). X/Twitter's keyless
-  endpoints are gone; announcements come from solana.com's official feed,
+  endpoints are gone; news comes from the Helius blog feed,
   GitHub and the status page instead.</p>
 </section>
 <section class="card footgrid-card">
@@ -1290,7 +1305,7 @@ footer {{ text-align:center; padding:8px 0 20px; }}
 <body><div class="wrap">
 <header class="top card">
   {LOGO_SVG}
-  <span class="wordmark">SOL<b>BEAT</b></span>
+  <h1 class="wordmark" aria-label="Solbeat — live Solana network dashboard">SOL<b>BEAT</b></h1>
   <span class="tagline hide-md">the zero-API-key Solana ecosystem terminal</span>
   <nav class="nav">
     <a href="#network">Network</a><a href="#economy">Economy</a>
@@ -1316,29 +1331,26 @@ footer {{ text-align:center; padding:8px 0 20px; }}
 const LIVE = {json.dumps(live)};
 const t0 = Date.now();
 const gen = Date.parse(LIVE.generatedAt);
-// Browser-side live layer: PublicNode is a keyless RPC that allows browser
-// origins (the official public endpoint 403s them). Graceful: on any failure
-// the page falls back to extrapolating from the snapshot's measured slot time.
-const RPC = 'https://solana-rpc.publicnode.com';
-let baseSlot = LIVE.slot, baseT = t0, liveOk = false;
+// Browser-side live layer: public RPCs reject browser origins, so poll our own
+// cached endpoint (api/live.js). Graceful: on any failure the page falls back
+// to extrapolating from the snapshot's measured slot time.
+const LIVE_URL = location.hostname.endsWith('solbeat.xyz') || location.hostname.endsWith('.vercel.app')
+  ? '/api/live' : '{BASE_URL}api/live';
+// Extrapolate from when the snapshot was taken, not from page load.
+let baseSlot = LIVE.slot, baseT = Math.min(gen || t0, t0);
 
-async function rpcCall(method, params) {{
-  const r = await fetch(RPC, {{
-    method: 'POST', headers: {{'Content-Type': 'application/json'}},
-    body: JSON.stringify({{jsonrpc: '2.0', id: 1, method, params: params || []}})
-  }});
-  return (await r.json()).result;
-}}
-async function pollSlot() {{
+async function poll() {{
+  if (document.hidden) return;
+  const dot = document.getElementById('livedot');
   try {{
-    const s = await rpcCall('getSlot');
-    if (s) {{ baseSlot = s; baseT = Date.now(); liveOk = true;
-      document.getElementById('livedot').classList.add('on'); }}
-  }} catch (e) {{ /* stay in extrapolation mode */ }}
-}}
-async function pollPerf() {{
-  try {{
-    const s = (await rpcCall('getRecentPerformanceSamples', [1]))[0];
+    const r = await fetch(LIVE_URL);
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json(), now = Date.now(), age = now - d.at;
+    if (!d.slot) throw new Error('no slot');
+    // Allow for CDN cache age, but ignore it if the visitor's clock is off.
+    baseSlot = d.slot; baseT = age > 0 && age < 120000 ? d.at : now;
+    dot.classList.add('on');
+    const s = d.perf;
     if (!s || !s.numSlots) return;
     const secs = s.samplePeriodSecs || 60;
     LIVE.tps = s.numTransactions / secs;
@@ -1348,18 +1360,18 @@ async function pollPerf() {{
     if (s.numNonVoteTransactions != null)
       set('v-nvtps', Math.round(s.numNonVoteTransactions / secs).toLocaleString('en-US'));
     set('v-slotms', Math.round(LIVE.slotMs) + 'ms');
-  }} catch (e) {{ /* keep snapshot values */ }}
+  }} catch (e) {{ dot.classList.remove('on'); /* keep extrapolating */ }}
 }}
 function tick() {{
   const el = Date.now() - t0;
-  // slot: real (re-synced every 10s from RPC) or extrapolated
+  // slot: real (re-synced every 15s) or extrapolated
   const slot = baseSlot + Math.floor((Date.now() - baseT) / LIVE.slotMs);
   const slotEl = document.getElementById('slot');
   if (slotEl) slotEl.textContent = slot.toLocaleString('en-US');
   // lifetime transactions, ticking at the live TPS rate
   const tx = document.getElementById('txcount');
   if (tx && LIVE.txTotal) tx.textContent =
-    Math.floor(LIVE.txTotal + LIVE.tps * el / 1000).toLocaleString('en-US');
+    Math.floor(LIVE.txTotal + LIVE.tps * Math.max(0, Date.now() - (gen || t0)) / 1000).toLocaleString('en-US');
   // data age
   const ageS = Math.max(0, Math.round((Date.now() - gen) / 1000));
   const ageEl = document.getElementById('age');
@@ -1372,8 +1384,8 @@ function tick() {{
     `+$${{(LIVE.revPerMin * el / 60000).toFixed(2)}} while you've watched`;
 }}
 setInterval(tick, 250); tick();
-pollSlot(); setInterval(pollSlot, 10000);
-pollPerf(); setInterval(pollPerf, 60000);
+poll(); setInterval(poll, 15000);
+document.addEventListener('visibilitychange', poll);
 // Tick inspector: click/tap or hover any strip tick for date + value details.
 const pop = document.createElement('div'); pop.id = 'tickpop';
 document.body.appendChild(pop);
@@ -1482,15 +1494,8 @@ document.addEventListener('click', e => {{
   const t = e.target.closest(TIP_SEL);
   if (t) {{ showTip(t); e.stopPropagation(); }}
   else pop.style.display = 'none'; }});
-// Vercel Web Analytics — inject only when served by Vercel (the script path
-// doesn't exist on GitHub Pages/localhost, so we skip it there).
-if (!/localhost|\\.github\\.io$/.test(location.hostname)) {{
-  window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
-  const va = document.createElement('script');
-  va.defer = true; va.src = '/_vercel/insights/script.js';
-  document.head.appendChild(va);
-}}
 </script>
+{ANALYTICS_JS}
 </body></html>"""
 
     Path("docs").mkdir(parents=True, exist_ok=True)
@@ -1517,14 +1522,18 @@ def _write_status(snap):
     rows = ""
     for name, s in sources.items():
         label, domain = SOURCE_LABELS.get(name, (name, ""))
-        fails = sum(1 for h in recent if name in (h.get("failed_sources") or []))
-        uptime = 100 * (1 - fails / len(recent)) if recent else 100.0
+        old = REPLACED_SOURCES.get(name)
+        seen = [h for h in recent if old not in (h.get("failed_sources") or [])]
+        fails = sum(1 for h in seen if name in (h.get("failed_sources") or []))
+        uptime = 100 * (1 - fails / len(seen)) if seen else 100.0
         ticks = ""
         for h in recent:
             bad = name in (h.get("failed_sources") or [])
-            c = STATUS_COLORS["critical" if bad else "ok"]
+            new = old in (h.get("failed_sources") or [])
+            c = STATUS_COLORS["na" if new else "critical" if bad else "ok"]
             t = f'{(h.get("ts") or "")[:16].replace("T", " ")} UTC · ' + \
-                ("outage" if bad else "operational")
+                ("source not added yet" if new else
+                 "outage" if bad else "operational")
             ticks += f'<i style="background:{c}" data-tip="{esc(t)}" tabindex="0"></i>'
         dot = STATUS_COLORS["good" if s.get("ok") else "critical"]
         state = f'{s.get("latency_ms", "?")}ms' if s.get("ok") else "FAILED"
@@ -1559,6 +1568,7 @@ def _write_status(snap):
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Solbeat Status</title>
+<link rel="canonical" href="{BASE_URL}status">
 <meta name="description" content="Live status of Solbeat's data sources and the Solana network — uptime history, incidents, RSS subscription.">
 <link rel="alternate" type="application/rss+xml" title="Solbeat status feed" href="status.xml">
 <link rel="icon" href='{FAVICON}'>
@@ -1645,6 +1655,7 @@ document.addEventListener('pointerover', e => {{
 document.addEventListener('pointerout', e => {{
   if (e.target.closest('.strip i')) pop.style.display = 'none'; }});
 </script>
+{ANALYTICS_JS}
 </body></html>"""
     Path("docs/status.html").write_text(page)
 
@@ -1688,7 +1699,7 @@ def _write_pulse(snap, sentiment_html, upgrades_html):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Solbeat Pulse — Solana Sentiment &amp; Almanac</title>
 <meta name="description" content="Solana sentiment composite (Fear &amp; Greed, community votes, momentum, headline tone), ecosystem news and upgrade tracking — Alpenglow, SIMD-525.">
-<link rel="canonical" href="{BASE_URL}pulse.html">
+<link rel="canonical" href="{BASE_URL}pulse">
 <link rel="icon" href='{FAVICON}'>
 <style>
 :root {{ --page:#0d0d0d; --surface:#1a1a19; --border:rgba(255,255,255,.10);
@@ -1776,7 +1787,9 @@ footer {{ text-align:center; color:var(--muted); font-size:12px; padding:8px 0 1
 {upgrades_html}
 <footer>Solbeat Pulse · generated {esc(gen)} · refreshes every 30 min ·
   sentiment is an experimental heuristic, not financial advice</footer>
-</div></body></html>"""
+</div>
+{ANALYTICS_JS}
+</body></html>"""
     Path("docs/pulse.html").write_text(page)
 
 
@@ -1806,7 +1819,9 @@ REV(24h) ${der.get('rev24h_usd', 0):,.0f}.
   tracking (Alpenglow, SIMD-525), anomaly findings with correlation incidents,
   per-source provenance. Schema-versioned; regenerated every 30 minutes.
 - [report.md]({BASE_URL}report.md): the same report as human-readable Markdown.
-- [history.json]({BASE_URL}history.json): rolling cross-run metric history.
+- [history.json]({BASE_URL}history.json) / [history.csv]({BASE_URL}history.csv):
+  rolling cross-run metric history.
+- [alerts.json]({BASE_URL}alerts.json): active anomalies, incidents, failing sources.
 - [Documentation](https://docs.solbeat.xyz): architecture, per-source
   collection details, glossary of every metric, FAQ.
 - [Status page]({BASE_URL}status.html) + [RSS]({BASE_URL}status.xml):
@@ -1815,7 +1830,7 @@ REV(24h) ${der.get('rev24h_usd', 0):,.0f}.
 ## Notes for agents
 
 - All values originate from public keyless endpoints (Solana mainnet RPC,
-  DeFiLlama, CoinGecko, Jito Kobe, Stakewiz, GitHub, solana.com RSS,
+  DeFiLlama, CoinGecko, Jito Kobe, Stakewiz, GitHub, Helius blog,
   status.solana.com); `sources` in data.json reports per-source status,
   latency and fetch time.
 - REV = chain base+priority fees (DeFiLlama) + Jito MEV tips (Kobe),
@@ -1828,8 +1843,7 @@ REV(24h) ${der.get('rev24h_usd', 0):,.0f}.
         f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n")
     urls = "".join(
         f"<url><loc>{BASE_URL}{p}</loc><lastmod>{gen[:10]}</lastmod></url>"
-        for p in ("", "pulse.html", "docs.html", "status.html",
-                  "data.json", "report.md", "llms.txt"))
+        for p in ("", "pulse", "docs", "status", "report.md"))
     Path("docs/sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

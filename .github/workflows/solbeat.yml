@@ -43,8 +43,9 @@ jobs:
           while :; do
             python3 solbeat.py run
 
+            # Once a day (06:xx UTC): a PNG in every commit was ~85% of repo growth.
             # Runners ship Chrome; a missing browser must never break the loop.
-            if command -v google-chrome >/dev/null 2>&1; then
+            if [ "$(date -u +%H)" = "06" ] && command -v google-chrome >/dev/null 2>&1; then
               google-chrome --headless --disable-gpu --no-sandbox \
                 --virtual-time-budget=2500 --hide-scrollbars \
                 --window-size=1240,720 \

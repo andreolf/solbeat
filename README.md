@@ -78,16 +78,16 @@ plus Jito MEV tips — see below), chain TVL, stablecoin supply, DEX volume with
 top venues, median priority fee (+ p90 and % of slots paying), estimated average
 fee per transaction, circulating supply, inflation rate.
 
-**Ecosystem growth** — **tokenized equities** (xStocks TVL with history), a
+**Ecosystem growth** — **tokenized equities** (xStocks market cap), a
 live **program activity pulse** for flagship protocols (Jupiter, Raydium, Orca,
 Pump.fun, Tensor, Magic Eden, Marinade) sampled from on-chain signatures, and
 exchange reserve tracking via `getBalance` on community-attributed wallets.
 
 **Upgrades & news** — SIMD-0525 slot-time reduction (with our own RPC
-measurement as live on-chain proof the 350ms step is active), Alpenglow /
+measurement as live on-chain proof of which step is active), Alpenglow /
 SIMD-0236 (with measured BLS-key registration), latest Agave release from
 GitHub, unresolved incidents from status.solana.com, and the latest official
-ecosystem headlines from solana.com's news feed.
+ecosystem headlines from the Helius blog.
 
 ## Bounty scope coverage
 
@@ -96,15 +96,15 @@ Every line of the brief, mapped to its implementation:
 | Brief requirement | Where it's satisfied |
 |---|---|
 | Dune Analytics extraction | Optional env-gated extractor (`DUNE_API_KEY`/`DUNE_QUERY_ID`) — Dune has no keyless path, and the brief prefers zero keys; trade-off documented above |
-| Key Solana ecosystem websites | solana.com news RSS (headlines), status.solana.com (incidents), GitHub (Agave releases, SIMD state); solana.com/data's headline metrics (tx counts, fees, price, stablecoins, DeFi) are reproduced from primary sources — its own backends (Dune/Allium/TopLedger) are keyed |
-| Twitter accounts (announcements/sentiment) | Optional env-gated X extractor (`X_BEARER_TOKEN` + `X_HANDLES`, sized to X's free tier — @solana, @mert by default); keyless fallback covers announcements via solana.com RSS + GitHub + status page, and sentiment via the Solana Pulse composite (Fear & Greed, community votes, headline tone) |
+| Key Solana ecosystem websites | Helius blog feed (headlines), status.solana.com (incidents), GitHub (Agave releases, SIMD state); solana.com/data's headline metrics (tx counts, fees, price, stablecoins, DeFi) are reproduced from primary sources — its own backends (Dune/Allium/TopLedger) are keyed |
+| Twitter accounts (announcements/sentiment) | Optional env-gated X extractor (`X_BEARER_TOKEN` + `X_HANDLES`, sized to X's free tier — @solana, @mert by default); keyless fallback covers announcements via the Helius blog feed + GitHub + status page, and sentiment via the Solana Pulse composite (Fear & Greed, community votes, headline tone) |
 | RPC: `getSlot`, `getBlockTime`, `getEpochInfo`, `getRecentPerformanceSamples`, `getVoteAccounts`, `getBalance`, `getSignaturesForAddress`, `getHealth`, `getSupply` | **All nine used**, plus `getVersion`, `getInflationRate`, `getRecentPrioritizationFees` |
 | DeFiLlama + CoinGecko | TVL/DEX/fees/stablecoins/xStocks + price/mcap |
 | TPS, slot time, block height, epoch progress | Hero strip + 12h TPS chart + 12h slot-performance strip |
 | Validator: active/delinquent, stake distribution, top validators, commission, delinquency alerts | Validators section (Nakamoto coefficient, top-10/20 share, per-validator commission, delinquent-stake alerts in the anomaly engine) |
-| Ecosystem & community news | Almanac section: RSS headlines + upgrade cards + status |
+| Ecosystem & community news | Almanac section: news headlines + upgrade cards + status |
 | SOL price, stablecoin supply, DEX volume, REV, median fees | Economic tiles; REV computed (Blockworks methodology); median priority fee + avg fee/user-tx |
-| Tokenized assets (especially equities), daily active addresses | xStocks TVL tile + history; DAA via optional Dune tile or labeled non-vote-TPS proxy |
+| Tokenized assets (especially equities), daily active addresses | xStocks market-cap tile; DAA via optional Dune tile or labeled non-vote-TPS proxy |
 | Upcoming upgrades (Alpenglow, SIMD-525) | Live-evidence cards: measured slot time proves SIMD-525 step 1; BLS registration measures Alpenglow readiness |
 | Automation, configurable intervals | Actions cron (30 min) + `SOLBEAT_REFRESH` env; SolPulse-inspired autonomous loop |
 | Anomaly detection: TPS drops/spikes, slow slots, delinquency, TVL/price moves | All implemented (z-scores + thresholds) **plus multi-source correlation** into classified incidents |
@@ -119,11 +119,11 @@ flowchart LR
     subgraph SRC["15 keyless public sources"]
         direction TB
         RPC["Solana RPC<br/>12 methods"]
-        DL["DeFiLlama<br/>TVL · DEX · fees · stables · xStocks"]
-        CG["CoinGecko<br/>price"]
+        DL["DeFiLlama<br/>TVL · DEX · fees · stables"]
+        CG["CoinGecko<br/>price · xStocks"]
         JK["Jito Kobe<br/>MEV tips"]
         SW["Stakewiz<br/>BLS keys"]
-        MORE["GitHub · solana.com RSS<br/>status page"]
+        MORE["GitHub · Helius blog<br/>status page"]
     end
     SRC --> COL["collectors<br/>(per-source provenance,<br/>graceful degradation)"]
     COL --> DER["derived metrics<br/>REV = fees + tips<br/>epoch ETA · fee/tx"]
@@ -152,12 +152,12 @@ panel rather than breaking the report.
 | Source | Endpoint | Used for |
 |---|---|---|
 | Solana mainnet RPC | `api.mainnet-beta.solana.com` | `getSlot`, `getBlockTime` (chain clock), `getEpochInfo`, `getRecentPerformanceSamples`, `getVoteAccounts`, `getSupply`, `getInflationRate`, `getRecentPrioritizationFees`, `getHealth`, `getVersion`, `getBalance` (exchange reserves), `getSignaturesForAddress` (program pulse) — every RPC method named in the bounty brief |
-| CoinGecko (free) | `api.coingecko.com` | SOL price, market cap, 24h change, 30-day price series |
-| DeFiLlama | `api.llama.fi`, `stablecoins.llama.fi` | Chain TVL + history, DEX volumes, chain fees/revenue, stablecoin supply + history, xStocks (tokenized equities) TVL |
+| CoinGecko (free) | `api.coingecko.com` | SOL price, market cap, 24h change, 30-day price series, xStocks market cap |
+| DeFiLlama | `api.llama.fi`, `stablecoins.llama.fi` | Chain TVL + history, DEX volumes, chain fees/revenue, stablecoin supply + history |
 | Jito Kobe | `kobe.mainnet.jito.network` | Network MEV tips per epoch (REV input) |
 | Stakewiz | `api.stakewiz.com` | BLS-key registration → Alpenglow readiness |
 | GitHub API | `api.github.com` | Latest Agave release; SIMD-0525 proposal state |
-| solana.com | `solana.com/news/rss.xml` | Official ecosystem news headlines |
+| Helius blog | `helius.dev/blog/rss.xml` | Solana ecosystem news headlines |
 | Solana status page | `status.solana.com` | Operational status, unresolved incidents |
 | Dune Analytics *(optional)* | `api.dune.com` | Latest results of any Dune query (e.g. daily active addresses) — enabled by setting `DUNE_API_KEY` + `DUNE_QUERY_ID`; off by default because Dune has no keyless path and Solbeat's core design is zero-key |
 
@@ -165,7 +165,7 @@ panel rather than breaking the report.
 (API and embeds), so its extractor ships as the one *optional*, env-gated
 integration — the zero-key default stays intact. X/Twitter's keyless endpoints
 (syndication CDN, nitter) are dead in 2026; official announcements are covered
-instead via solana.com's news RSS, the GitHub releases/SIMD tracker, and the
+instead via the Helius blog feed, the GitHub releases/SIMD tracker, and the
 status page. Daily active addresses has no keyless source (Solscan, Dune, and
 Blockworks all gate it): with a Dune key configured it appears as a first-class
 tile; without one, non-vote TPS is shown as the transparent, honestly-labeled
@@ -200,8 +200,8 @@ Two layers:
 
 1. **Per-metric scoring** — z-scores against the best available baseline for
    each metric: TPS and slot time against the last ~12h of RPC performance
-   samples; price/TVL/stablecoins/DEX volume against their 30–90 day daily
-   series (fetched from source history, so detection works from the very first
+   samples; DEX volume, and the daily change of price/TVL/stablecoins, against
+   30–90 day series (fetched from source history, so detection works from the very first
    run); REV against the cross-run history. Absolute-threshold rules cover
    delinquent stake share, slow slots, and >10% daily SOL moves.
 2. **Multi-source correlation** — co-firing signals are classified into named
@@ -234,13 +234,12 @@ and supply×price matching reported market cap to 0.0%.
 
 The dashboard isn't a static report wearing a dark theme — it moves:
 
-- The **slot counter is real**: the page polls a keyless, browser-friendly RPC
-  (PublicNode — the official public endpoint blocks browser origins) every
-  10 s and re-syncs; between polls it advances at the measured slot time. The
-  green **LIVE** badge shows which mode you're in, and everything degrades
-  gracefully to extrapolation if the network call fails.
-- TPS, non-vote TPS and slot time update every 60 s from live performance
-  samples fetched by your browser.
+- The **slot counter is real**: the page polls `/api/live` every 15 s, a small
+  cached Vercel function ([`api/live.js`](api/live.js)) in front of the public
+  RPC, which rejects browser origins. Between polls it advances at the measured
+  slot time. The green **LIVE** badge shows which mode you're in, and everything
+  degrades to extrapolation from the snapshot if the call fails.
+- TPS, non-vote TPS and slot time update from the same response.
 - The **lifetime transaction counter** ticks upward at the live TPS rate
   (~4,000+/second), and the **REV clock** counts the dollars of real economic
   value accrued while you watch.
@@ -276,6 +275,8 @@ the newest consumers of ecosystem data are agents, not humans:
 solbeat.py          # collectors, derived metrics, anomaly engine, MD/JSON renderers, CLI
 solbeat_html.py     # HTML dashboard renderer (SVG charts, strips, live JS layer)
 docs/               # generated site (Pages root): index.html, report.md, data.json, history.json
+api/live.js         # cached live-data endpoint for the browser layer (Vercel)
+tests/              # python3 -m unittest discover tests
 samples/            # committed sample outputs from a real run
 .github/workflows/  # the 30-minute refresh loop
 ```

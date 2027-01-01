@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Solbeat Docs — setup, architecture, contributing</title>
 <meta name="description" content="How Solbeat collects, analyzes and presents the state of the Solana network — setup, configuration, self-audit, deployment and contribution guide.">
-<link rel="canonical" href="https://docs.solbeat.xyz/">
+<link rel="canonical" href="https://www.solbeat.xyz/docs">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="%230d0d0d"/><polyline points="4,17 11,17 13,10 17,23 20,7 22,17 28,17" fill="none" stroke="%233987e5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'>
 <style>
 :root { --page:#0d0d0d; --surface:#1a1a19; --border:rgba(255,255,255,.10);
@@ -150,10 +150,11 @@ python3 solbeat.py serve     # serve docs/ on :8017, auto-refreshing every 30 mi
       <code>getHealth</code>, <code>getVersion</code>, <code>getBalance</code>
       (exchange reserves), <code>getSignaturesForAddress</code> (program pulse)</td></tr>
     <tr><td>CoinGecko (free)</td><td><code>api.coingecko.com</code></td>
-      <td>SOL price, market cap, 24h change, 60-day daily series</td></tr>
+      <td>SOL price, market cap, 24h change, price history, xStocks
+      (tokenized equities) market cap</td></tr>
     <tr><td>DeFiLlama</td><td><code>api.llama.fi</code> · <code>stablecoins.llama.fi</code></td>
       <td>Chain TVL + history, DEX volumes + venues, chain fees/revenue,
-      stablecoin supply + history, xStocks tokenized-equities TVL</td></tr>
+      stablecoin supply + history</td></tr>
     <tr><td>Jito Kobe</td><td><code>kobe.mainnet.jito.network</code></td>
       <td>Network MEV tips per epoch (REV input)</td></tr>
     <tr><td>Stakewiz</td><td><code>api.stakewiz.com</code></td>
@@ -161,8 +162,8 @@ python3 solbeat.py serve     # serve docs/ on :8017, auto-refreshing every 30 mi
       distribution, BLS-key registration (Alpenglow readiness)</td></tr>
     <tr><td>GitHub API</td><td><code>api.github.com</code></td>
       <td>Latest Agave release, SIMD-0525 proposal state</td></tr>
-    <tr><td>solana.com</td><td><code>solana.com/news/rss.xml</code></td>
-      <td>Official ecosystem news headlines</td></tr>
+    <tr><td>Helius blog</td><td><code>helius.dev/blog/rss.xml</code></td>
+      <td>Solana ecosystem news headlines</td></tr>
     <tr><td>Solana status page</td><td><code>status.solana.com</code></td>
       <td>Operational status, unresolved incidents</td></tr>
     <tr><td>Dune <span class="muted">(optional)</span></td><td><code>api.dune.com</code></td>
@@ -171,9 +172,8 @@ python3 solbeat.py serve     # serve docs/ on :8017, auto-refreshing every 30 mi
       preserve the zero-key design</td></tr>
   </table>
   <p class="small muted">The browser adds one more live layer at view time: the
-  page polls PublicNode (a keyless, browser-friendly RPC — the official public
-  endpoint rejects browser origins) to re-sync the slot counter every 10s and
-  refresh TPS/slot time every 60s, degrading gracefully to extrapolation.</p>
+  page polls <code>/api/live</code> (a small cached proxy, since public RPCs reject
+  browser origins) every 15s to re-sync the slot counter, TPS and slot time, degrading gracefully to extrapolation.</p>
 </section>
 <section class="card" id="analysis">
   <h2>How data is analyzed</h2>
@@ -188,7 +188,7 @@ python3 solbeat.py serve     # serve docs/ on :8017, auto-refreshing every 30 mi
     <li><strong>Nakamoto coefficient:</strong> minimum validators controlling
     &gt;⅓ of stake, from <code>getVoteAccounts</code>.</li>
     <li><strong>Upgrade evidence:</strong> measured slot time vs SIMD-0525's
-    350ms step; BLS-registered stake share as Alpenglow readiness.</li>
+    four steps (400→200ms); BLS-registered stake share as Alpenglow readiness.</li>
   </ul>
   <h3>Anomaly engine — two layers</h3>
   <ol>
@@ -334,8 +334,8 @@ python3 solbeat.py serve     # serve docs/ on :8017, auto-refreshing every 30 mi
   Non-vote TPS is shown as the transparent, labeled activity proxy — or enable
   the Dune extractor for a first-class DAA tile.</p>
   <h3>Why no X/Twitter feed?</h3>
-  <p>X's keyless endpoints (syndication CDN, nitter) are dead in 2026. Official
-  announcements come from solana.com's news RSS, GitHub releases/SIMD state,
+  <p>X's keyless endpoints (syndication CDN, nitter) are dead in 2026. News
+  comes from the Helius blog feed, GitHub releases/SIMD state,
   and the status page instead.</p>
 </section>
 <footer>Solbeat — built with 💙 by <a href="https://github.com/andreolf">andreolf</a>
@@ -355,5 +355,13 @@ const obs = new IntersectionObserver(entries => {
   });
 }, {rootMargin: '-15% 0px -75% 0px'});
 secs.forEach(s => s && obs.observe(s));
+</script>
+<script>
+if (!/^localhost$|^127\.|\.github\.io$/.test(location.hostname) && location.protocol === 'https:') {
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  const va = document.createElement('script');
+  va.defer = true; va.src = '/_vercel/insights/script.js';
+  document.head.appendChild(va);
+}
 </script>
 </body></html>
