@@ -38,6 +38,17 @@ STATUS_ICONS = {"ok": "●", "good": "●", "warning": "▲", "serious": "▲",
                 "critical": "■", "na": "·"}
 BLUE = "#3987e5"
 
+# Topic pages (solbeat_topics.py): slug -> link text. Drives the footer links,
+# the sitemap and llms.txt.
+TOPICS = [
+    ("solana-tps", "Solana TPS"),
+    ("solana-slot-time", "Slot time & finality"),
+    ("solana-epoch", "Current epoch"),
+    ("solana-validators", "Validator count"),
+    ("solana-tvl", "Solana TVL"),
+    ("solana-fees", "Fees & REV"),
+]
+
 # Friendly display names + endpoint domains for the provenance panel.
 SOURCE_LABELS = {
     "solana_rpc": ("Solana RPC · network core", "api.mainnet-beta.solana.com"),
@@ -64,6 +75,7 @@ REPLACED_SOURCES = {"coingecko_xstocks": "defillama_xstocks",
                     "helius_news": "solana_com_news"}
 
 CHANGELOG = [
+    ("2027-01-02", "v1.8", "Six topic pages with live numbers, daily history and plain explanations: TPS, slot time & finality, epoch, validators, TVL, fees & REV"),
     ("2026-12-31", "v1.7", "Live mode restored through our own cached endpoint, slot counter no longer lags on stale snapshots, working sources for news and tokenized equities, far fewer false anomaly alerts, correct SIMD-0525 step"),
     ("2026-10-22", "v1.6", "Alpenglow is live: measured confirmation & finality times (single-node batched getSlot by commitment), historical finality chart with the Alpenglow cliff (pre-upgrade bars protocol-implied from recorded slot times), dynamic upgrade card"),
     ("2026-08-31", "v1.5", "Solana Pulse sentiment composite (Fear & Greed, community votes, momentum, headline tone), status page + RSS, docs sidebar, anchor-scroll fix, scrollable changelog"),
@@ -927,6 +939,8 @@ def render_html(snap):
   <span class="srcchip-lat">{esc(state)}</span>
 </div>"""
 
+    topic_links = "".join(f'<a class="footlink" href="{slug}">{esc(name)}</a>'
+                          for slug, name in TOPICS)
     changelog_rows = "".join(
         f'<div class="clrow"><span class="clver">{esc(ver)}</span>'
         f'<span class="muted small">{esc(date)}</span>'
@@ -962,6 +976,10 @@ def render_html(snap):
       <a class="footlink" href="status.html">System status</a>
       <a class="footlink" href="https://github.com/andreolf/solbeat">GitHub</a>
       <a class="footlink" href="https://github.com/andreolf/solbeat/blob/main/CHANGELOG.md">Full changelog</a>
+    </div>
+    <div>
+      <div class="foot-head">Topics</div>
+      {topic_links}
     </div>
     <div>
       <div class="foot-head">Data</div>
@@ -1272,7 +1290,7 @@ footer {{ text-align:center; padding:8px 0 20px; }}
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace; white-space:nowrap;
   overflow:hidden; text-overflow:ellipsis; }}
 .srcchip-lat {{ font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums; }}
-.footgrid {{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1.6fr; gap:24px; }}
+.footgrid {{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr 1.6fr; gap:24px; }}
 @media (max-width:900px) {{ .footgrid {{ grid-template-columns:1fr 1fr; gap:18px; }} }}
 @media (max-width:540px) {{ .footgrid {{ grid-template-columns:1fr; }} }}
 * {{ scrollbar-width:thin; scrollbar-color:var(--grid) transparent; }}
@@ -1799,6 +1817,8 @@ def _write_agent_files(snap):
     der = snap.get("derived") or {}
     mkt = snap.get("market") or {}
     gen = snap.get("generated_at", "")
+    topics = "\n".join(f"- [{name}]({BASE_URL}{slug}): current value, history, explanation."
+                       for slug, name in TOPICS)
     llms = f"""# Solbeat
 
 > Live, keyless, auto-updating report on the state of the Solana network.
@@ -1822,6 +1842,7 @@ REV(24h) ${der.get('rev24h_usd', 0):,.0f}.
 - [history.json]({BASE_URL}history.json) / [history.csv]({BASE_URL}history.csv):
   rolling cross-run metric history.
 - [alerts.json]({BASE_URL}alerts.json): active anomalies, incidents, failing sources.
+{topics}
 - [Documentation](https://docs.solbeat.xyz): architecture, per-source
   collection details, glossary of every metric, FAQ.
 - [Status page]({BASE_URL}status.html) + [RSS]({BASE_URL}status.xml):
@@ -1843,7 +1864,8 @@ REV(24h) ${der.get('rev24h_usd', 0):,.0f}.
         f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n")
     urls = "".join(
         f"<url><loc>{BASE_URL}{p}</loc><lastmod>{gen[:10]}</lastmod></url>"
-        for p in ("", "pulse", "docs", "status", "report.md"))
+        for p in ["", *(slug for slug, _ in TOPICS),
+                  "pulse", "docs", "status", "report.md"])
     Path("docs/sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
