@@ -2,12 +2,12 @@
 
 > Live, keyless, auto-updating report on the state of the Solana network.
 > Open source (MIT), Python stdlib only, no API keys. Data refreshes every
-> 30 minutes via GitHub Actions. Last refresh: 2027-01-01T00:07:15Z.
+> 30 minutes via GitHub Actions. Last refresh: 2027-01-01T00:16:15Z.
 
-Current snapshot: slot 488,387,476, epoch 1130
-(52.66% complete), ~2,133 TPS,
-slot time 215.4ms, SOL $59.75,
-REV(24h) $431,912.
+Current snapshot: slot 488,389,991, epoch 1130
+(53.24% complete), ~2,061 TPS,
+slot time 214.9ms, SOL $59.94,
+REV(24h) $432,361.
 
 ## Data
 
@@ -18,7 +18,9 @@ REV(24h) $431,912.
   tracking (Alpenglow, SIMD-525), anomaly findings with correlation incidents,
   per-source provenance. Schema-versioned; regenerated every 30 minutes.
 - [report.md](https://www.solbeat.xyz/report.md): the same report as human-readable Markdown.
-- [history.json](https://www.solbeat.xyz/history.json): rolling cross-run metric history.
+- [history.json](https://www.solbeat.xyz/history.json) / [history.csv](https://www.solbeat.xyz/history.csv):
+  rolling cross-run metric history.
+- [alerts.json](https://www.solbeat.xyz/alerts.json): active anomalies, incidents, failing sources.
 - [Documentation](https://docs.solbeat.xyz): architecture, per-source
   collection details, glossary of every metric, FAQ.
 - [Status page](https://www.solbeat.xyz/status.html) + [RSS](https://www.solbeat.xyz/status.xml):
@@ -27,7 +29,7 @@ REV(24h) $431,912.
 ## Notes for agents
 
 - All values originate from public keyless endpoints (Solana mainnet RPC,
-  DeFiLlama, CoinGecko, Jito Kobe, Stakewiz, GitHub, solana.com RSS,
+  DeFiLlama, CoinGecko, Jito Kobe, Stakewiz, GitHub, Helius blog,
   status.solana.com); `sources` in data.json reports per-source status,
   latency and fetch time.
 - REV = chain base+priority fees (DeFiLlama) + Jito MEV tips (Kobe),
