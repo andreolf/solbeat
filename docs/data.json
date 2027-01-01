@@ -1,19 +1,19 @@
 {
  "schema_version": "1.0",
- "generated_at": "2027-01-01T18:05:47Z",
+ "generated_at": "2027-01-01T18:06:15Z",
  "generator": "solbeat",
  "network": {
   "health": "ok",
   "node_version": "4.5.2",
-  "chain_time": "2027-01-01T18:05:39Z",
+  "chain_time": "2027-01-01T18:06:07Z",
   "chain_clock_drift_s": 9,
   "epoch": 1131,
-  "slot": 488686914,
-  "block_height": 466685382,
-  "epoch_slot_index": 94914,
+  "slot": 488687042,
+  "block_height": 466685510,
+  "epoch_slot_index": 95042,
   "epoch_slots_total": 432000,
-  "epoch_progress_pct": 21.97,
-  "tx_count_total": 574081886753,
+  "epoch_progress_pct": 22.0,
+  "tx_count_total": 574081961301,
   "perf_series": [
    {
     "tps": 2596.3,
@@ -1375,8 +1375,8 @@
   ]
  },
  "xstocks": {
-  "xstocks_mcap_usd": 1118655609,
-  "xstocks_vol24h_usd": 30347354,
+  "xstocks_mcap_usd": 1118438201,
+  "xstocks_vol24h_usd": 30266024,
   "xstocks_count": 136
  },
  "jito": {
@@ -6347,38 +6347,38 @@
  "program_pulse": [
   {
    "program": "Jupiter v6",
-   "tx_per_min": 812.8,
+   "tx_per_min": 1500.0,
    "newest_age_s": 1
   },
   {
    "program": "Raydium AMM v4",
-   "tx_per_min": 812.8,
+   "tx_per_min": 570.1,
    "newest_age_s": 1
   },
   {
    "program": "Orca Whirlpool",
    "tx_per_min": 1500.0,
-   "newest_age_s": 0
+   "newest_age_s": 1
   },
   {
    "program": "Pump.fun",
    "tx_per_min": 1500.0,
-   "newest_age_s": 0
+   "newest_age_s": 1
   },
   {
    "program": "Tensor",
-   "tx_per_min": 1.1,
-   "newest_age_s": 31
+   "tx_per_min": 2.1,
+   "newest_age_s": 22
   },
   {
    "program": "Magic Eden v2",
-   "tx_per_min": 36.7,
-   "newest_age_s": 0
+   "tx_per_min": 66.3,
+   "newest_age_s": 4
   },
   {
    "program": "Marinade",
    "tx_per_min": 0.5,
-   "newest_age_s": 323
+   "newest_age_s": 352
   }
  ],
  "derived": {
@@ -6411,105 +6411,86 @@
  "sources": {
   "solana_rpc": {
    "ok": true,
-   "latency_ms": 9828,
-   "fetched_at": "2027-01-01T18:05:57Z"
+   "latency_ms": 10216,
+   "fetched_at": "2027-01-01T18:06:26Z"
   },
   "solana_rpc_validators": {
    "ok": true,
-   "latency_ms": 147,
-   "fetched_at": "2027-01-01T18:05:57Z"
+   "latency_ms": 123,
+   "fetched_at": "2027-01-01T18:06:26Z"
   },
   "coingecko": {
    "ok": true,
-   "latency_ms": 1625,
-   "fetched_at": "2027-01-01T18:05:59Z"
+   "latency_ms": 1589,
+   "fetched_at": "2027-01-01T18:06:27Z"
   },
   "defillama_tvl": {
    "ok": true,
-   "latency_ms": 132,
-   "fetched_at": "2027-01-01T18:05:59Z"
+   "latency_ms": 71,
+   "fetched_at": "2027-01-01T18:06:27Z"
   },
   "defillama_dex": {
    "ok": true,
-   "latency_ms": 37,
-   "fetched_at": "2027-01-01T18:05:59Z"
+   "latency_ms": 54,
+   "fetched_at": "2027-01-01T18:06:27Z"
   },
   "defillama_fees": {
    "ok": true,
-   "latency_ms": 69,
-   "fetched_at": "2027-01-01T18:05:59Z"
+   "latency_ms": 93,
+   "fetched_at": "2027-01-01T18:06:27Z"
   },
   "defillama_stablecoins": {
    "ok": true,
-   "latency_ms": 86,
-   "fetched_at": "2027-01-01T18:05:59Z"
+   "latency_ms": 83,
+   "fetched_at": "2027-01-01T18:06:28Z"
   },
   "coingecko_xstocks": {
    "ok": true,
-   "latency_ms": 1524,
-   "fetched_at": "2027-01-01T18:06:01Z"
+   "latency_ms": 1727,
+   "fetched_at": "2027-01-01T18:06:29Z"
   },
   "jito_kobe": {
    "ok": true,
-   "latency_ms": 142,
-   "fetched_at": "2027-01-01T18:06:01Z"
+   "latency_ms": 166,
+   "fetched_at": "2027-01-01T18:06:29Z"
   },
   "stakewiz": {
    "ok": true,
-   "latency_ms": 670,
-   "fetched_at": "2027-01-01T18:06:02Z"
+   "latency_ms": 907,
+   "fetched_at": "2027-01-01T18:06:30Z"
   },
   "github": {
    "ok": true,
-   "latency_ms": 623,
-   "fetched_at": "2027-01-01T18:06:02Z"
+   "latency_ms": 626,
+   "fetched_at": "2027-01-01T18:06:31Z"
   },
   "helius_news": {
    "ok": true,
-   "latency_ms": 164,
-   "fetched_at": "2027-01-01T18:06:02Z"
+   "latency_ms": 172,
+   "fetched_at": "2027-01-01T18:06:31Z"
   },
   "sentiment": {
    "ok": true,
-   "latency_ms": 2097,
-   "fetched_at": "2027-01-01T18:06:04Z"
+   "latency_ms": 2075,
+   "fetched_at": "2027-01-01T18:06:33Z"
   },
   "solana_status_page": {
    "ok": true,
-   "latency_ms": 132,
-   "fetched_at": "2027-01-01T18:06:05Z"
+   "latency_ms": 146,
+   "fetched_at": "2027-01-01T18:06:33Z"
   },
   "solana_rpc_whales": {
    "ok": true,
-   "latency_ms": 743,
-   "fetched_at": "2027-01-01T18:06:05Z"
+   "latency_ms": 765,
+   "fetched_at": "2027-01-01T18:06:34Z"
   },
   "solana_rpc_programs": {
    "ok": true,
-   "latency_ms": 1443,
-   "fetched_at": "2027-01-01T18:06:07Z"
+   "latency_ms": 1385,
+   "fetched_at": "2027-01-01T18:06:36Z"
   }
  },
  "history": [
-  {
-   "ts": "2026-12-28T21:52:03Z",
-   "failed_sources": [
-    "defillama_xstocks",
-    "solana_com_news"
-   ],
-   "slot": 487152441,
-   "tps": 1997.1,
-   "nonvote_tps": 1997.1,
-   "slot_ms": 216.9,
-   "conf_s": 0.22,
-   "final_s": 0.22,
-   "delinquent_stake_pct": 0.01,
-   "price": 59.24,
-   "tvl": 4043354131,
-   "rev_usd": 323551,
-   "anomaly_level": "ok",
-   "levels": {}
-  },
   {
    "ts": "2026-12-28T22:22:30Z",
    "failed_sources": [
@@ -10194,6 +10175,22 @@
    "ts": "2027-01-01T18:05:47Z",
    "failed_sources": [],
    "slot": 488686914,
+   "tps": 2755.2,
+   "nonvote_tps": 2755.2,
+   "slot_ms": 218.1,
+   "conf_s": 0.22,
+   "final_s": 0.22,
+   "delinquent_stake_pct": 0.02,
+   "price": 60.92,
+   "tvl": 4100913717,
+   "rev_usd": 432563,
+   "anomaly_level": "ok",
+   "levels": {}
+  },
+  {
+   "ts": "2027-01-01T18:06:15Z",
+   "failed_sources": [],
+   "slot": 488687042,
    "tps": 2755.2,
    "nonvote_tps": 2755.2,
    "slot_ms": 218.1,
