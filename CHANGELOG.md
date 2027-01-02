@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.8 — 2027-01-02
+- Six topic pages for people arriving from search: `/solana-tps`,
+  `/solana-slot-time`, `/solana-epoch`, `/solana-validators`, `/solana-tvl`,
+  `/solana-fees`. Each has the current number, Solbeat's own daily history or a
+  ranking, and a short explanation. They refresh with every run.
+- TPS, slot time and epoch pages update live through `/api/live`.
+- Pages are linked from the dashboard footer, `sitemap.xml` and `llms.txt`.
+
 ## v1.7 — 2026-12-31
 - Live mode works again: the browser polls `/api/live`, a small cached proxy,
   because public RPCs now reject browser origins.

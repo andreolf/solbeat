@@ -1249,7 +1249,8 @@ def cmd_render():
     snap = load_snapshot()
     render_markdown(snap)
     render_html(snap)
-    print("rendered: docs/index.html docs/report.md")
+    render_topics(snap, load_history())
+    print("rendered: docs/index.html docs/report.md + topic pages")
 
 
 def cmd_serve():
@@ -1267,8 +1268,13 @@ def cmd_serve():
             time.sleep(CONFIG["refresh_seconds"])
 
     threading.Thread(target=loop, daemon=True).start()
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler,
-                                directory=CONFIG["docs_dir"])
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def translate_path(self, path):
+            # Clean URLs (/solana-tps), as on Vercel and GitHub Pages.
+            p = super().translate_path(path)
+            return p if os.path.exists(p) or not os.path.exists(p + ".html") else p + ".html"
+
+    handler = functools.partial(Handler, directory=CONFIG["docs_dir"])
     port = 8017
     print(f"solbeat serving http://localhost:{port} "
           f"(refreshing every {CONFIG['refresh_seconds']}s)")
@@ -1390,6 +1396,7 @@ def main():
 
 # HTML renderer is defined in solbeat_html.py-style section appended below.
 from solbeat_html import render_html  # noqa: E402
+from solbeat_topics import render_topics  # noqa: E402
 
 if __name__ == "__main__":
     main()

@@ -123,9 +123,12 @@ python3 solbeat.py serve     # serve docs/ on :8017, auto-refreshing every 30 mi
     <span>snapshot (data.json)</span><i>→</i>
     <span>HTML · Markdown · JSON · llms.txt</span>
   </div>
-  <p>Two files: <a href="https://github.com/andreolf/solbeat/blob/main/solbeat.py">
+  <p>Three main files: <a href="https://github.com/andreolf/solbeat/blob/main/solbeat.py">
   <code>solbeat.py</code></a> (collectors, derived metrics, anomaly engine,
-  Markdown/JSON renderers, CLI) and
+  Markdown/JSON renderers, CLI),
+  <a href="https://github.com/andreolf/solbeat/blob/main/solbeat_topics.py">
+  <code>solbeat_topics.py</code></a> (topic pages such as
+  <a href="solana-tps">Solana TPS</a>) and
   <a href="https://github.com/andreolf/solbeat/blob/main/solbeat_html.py">
   <code>solbeat_html.py</code></a> (the HTML terminal: server-side SVG charts,
   world map, live-JS layer). A GitHub Actions cron runs the whole loop every

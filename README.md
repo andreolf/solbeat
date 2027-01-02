@@ -274,6 +274,7 @@ the newest consumers of ecosystem data are agents, not humans:
 ```
 solbeat.py          # collectors, derived metrics, anomaly engine, MD/JSON renderers, CLI
 solbeat_html.py     # HTML dashboard renderer (SVG charts, strips, live JS layer)
+solbeat_topics.py   # Topic pages (/solana-tps, /solana-epoch...) for search visitors
 docs/               # generated site (Pages root): index.html, report.md, data.json, history.json
 api/live.js         # cached live-data endpoint for the browser layer (Vercel)
 tests/              # python3 -m unittest discover tests
