@@ -92,14 +92,14 @@ footer { text-align:center; color:var(--muted); font-size:12px; padding:8px 0 18
 <div class="card">
   <div class="section-head"><h2>Solana Pulse — sentiment</h2>
     <span class="muted small">experimental composite · keyless signals</span></div>
-  <div class="pulse-score"><span class="pulse-num">36</span>
+  <div class="pulse-score"><span class="pulse-num">37</span>
     <span class="pulse-label">🐻 Bearish</span></div>
   <div class="meter" style="margin:10px 0 16px"><div class="meter-fill"
-    style="width:36%"></div></div>
+    style="width:37%"></div></div>
   <div class="prow">
   <span class="prow-label pl-wide">Market momentum (price·DEX·TVL)</span>
-  <div class="prow-track"><div class="prow-bar" style="width:36%"></div></div>
-  <span class="prow-val">36/100</span>
+  <div class="prow-track"><div class="prow-bar" style="width:37%"></div></div>
+  <span class="prow-val">37/100</span>
 </div>
   <div class="muted small" style="margin-top:10px">Composite of CoinGecko
     community votes (0 watchlists),
@@ -110,7 +110,7 @@ footer { text-align:center; color:var(--muted); font-size:12px; padding:8px 0 18
 </div>
 <div class="card">
   <div class="section-head"><h2>Headline tone</h2>
-    <span class="prov" title="Google News RSS · fetched 2027-01-02T06:01:07Z · 8442ms · FAILED: HTTP Error 503: Service Unavailable"><i style="background:#d03b3b"></i>Google News RSS</span></div>
+    <span class="prov" title="Google News RSS · fetched 2027-01-02T06:32:00Z · 20147ms · FAILED: https://api.coingecko.com/api/v3/coins/solana?localization=false&amp;tickers=false&amp;m"><i style="background:#d03b3b"></i>Google News RSS</span></div>
   <div class="muted">no fresh headlines</div>
   <div class="tile-label" style="margin:12px 0 2px">FEAR &amp; GREED — 30 DAYS</div>
   
@@ -119,28 +119,28 @@ footer { text-align:center; color:var(--muted); font-size:12px; padding:8px 0 18
 
 <section class="card" id="almanac">
   <div class="section-head"><h2>The Almanac — upgrades &amp; ecosystem watch</h2>
-    <span class="prov" title="GitHub · fetched 2027-01-02T06:00:59Z · 738ms"><i style="background:#0ca30c"></i>GitHub</span> <span class="prov" title="status.solana.com · fetched 2027-01-02T06:01:08Z · 147ms"><i style="background:#0ca30c"></i>status.solana.com</span></div>
-  <p class="commentary">Epoch 1131 is 68% complete (~8h remaining), with the cluster processing ~2,662 TPS (2,662 non-vote). Measured slot time is 215ms — live on-chain evidence that SIMD-0525&#x27;s slot-time reduction has reached step 4 of 4 (200ms target) on mainnet. The network earned $406.6K of Real Economic Value over the last 24h ($282/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.41 (-4.0% / 24h). Decentralization: Nakamoto coefficient 17, 636 active validators, 0.0% of stake delinquent. Alpenglow is live: measured finality is 0.21s, versus roughly 10s before the upgrade. Anomaly scan: all clear across every monitored metric.</p>
+    <span class="prov" title="GitHub · fetched 2027-01-02T06:31:39Z · 6143ms · FAILED: https://api.github.com/repos/anza-xyz/agave/releases/latest: HTTP Error 403: rat"><i style="background:#d03b3b"></i>GitHub</span> <span class="prov" title="status.solana.com · fetched 2027-01-02T06:32:00Z · 335ms"><i style="background:#0ca30c"></i>status.solana.com</span></div>
+  <p class="commentary">Epoch 1131 is 70% complete (~8h remaining), with the cluster processing ~2,388 TPS (2,388 non-vote). Measured slot time is 216ms — live on-chain evidence that SIMD-0525&#x27;s slot-time reduction has reached step 4 of 4 (200ms target) on mainnet. The network earned $406.5K of Real Economic Value over the last 24h ($282/minute), computed as base + priority fees plus Jito MEV tips. SOL trades at $57.60 (-4.0% / 24h). Decentralization: Nakamoto coefficient 17, 636 active validators, 0.0% of stake delinquent. Alpenglow is live: measured finality is 0.22s, versus roughly 10s before the upgrade. Anomaly scan: all clear across every monitored metric.</p>
   <div class="upgrid">
     <div class="upcard">
       <div class="up-name">SIMD-0525 · slot-time reduction</div>
-      <div class="up-status"><span class="live-dot"></span>STEP 4 OF 4 ACTIVE — measured 215ms</div>
+      <div class="up-status"><span class="live-dot"></span>STEP 4 OF 4 ACTIVE — measured 216ms</div>
       <div class="muted small">400→200ms in four feature-gated steps. Our own RPC
-        measurement of ~215ms slot time is live,
+        measurement of ~216ms slot time is live,
         on-chain proof of the 200ms step.
-        Proposal state: merged.</div>
+        Proposal state: n/a.</div>
     </div>
     <div class="upcard">
       <div class="up-name">Alpenglow · SIMD-0236</div>
-      <div class="up-status"><span class="live-dot"></span> ACTIVE — finality 0.21s measured</div>
+      <div class="up-status"><span class="live-dot"></span> ACTIVE — finality 0.22s measured</div>
       <div class="muted small">Consensus overhaul (Votor + Rotor) replacing
         TowerBFT, live on mainnet since October 2026. Our own RPC measurement of sub-second finality (vs ~10s under TowerBFT) is on-chain proof — see the finality chart above.</div>
     </div>
     <div class="upcard">
       <div class="up-name">Agave client</div>
-      <div class="up-status">v4.5.2 latest</div>
+      <div class="up-status">n/a latest</div>
       <div class="muted small">Polled node runs v4.5.2.
-        Latest release published 2026-12-22.</div>
+        Latest release published .</div>
     </div>
     <div class="upcard">
       <div class="up-name">Network status</div>
@@ -149,9 +149,9 @@ footer { text-align:center; color:var(--muted); font-size:12px; padding:8px 0 18
         on status.solana.com · RPC health check: ok.</div>
     </div>
   </div>
-  <div class="newsblock"><div class="tile-label" style="margin:16px 0 8px">LATEST ECOSYSTEM NEWS <span class="prov" title="Helius blog · fetched 2027-01-02T06:00:59Z · 444ms"><i style="background:#0ca30c"></i>Helius blog</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/solana-quantum-readiness" target="_blank" rel="noopener">How Solana Is Going Post-Quantum: A Technical Overview</a><span class="muted small"> — 2026-12-09</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/agave-v4-5" target="_blank" rel="noopener">Agave 4.5 Update: All You Need to Know</a><span class="muted small"> — 2026-12-02</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/solana-privacy-rings" target="_blank" rel="noopener">Introducing Solana Privacy Rings</a><span class="muted small"> — 2026-11-10</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/parsed-events-scan" target="_blank" rel="noopener">Introducing the Parsed Events Scan API</a><span class="muted small"> — 2026-11-03</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/agave-v4-4" target="_blank" rel="noopener">Agave 4.4 Update: All You Need to Know</a><span class="muted small"> — 2026-10-28</span></div></div>
+  <div class="newsblock"><div class="tile-label" style="margin:16px 0 8px">LATEST ECOSYSTEM NEWS <span class="prov" title="Helius blog · fetched 2027-01-02T06:31:40Z · 209ms"><i style="background:#0ca30c"></i>Helius blog</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/solana-quantum-readiness" target="_blank" rel="noopener">How Solana Is Going Post-Quantum: A Technical Overview</a><span class="muted small"> — 2026-12-09</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/agave-v4-5" target="_blank" rel="noopener">Agave 4.5 Update: All You Need to Know</a><span class="muted small"> — 2026-12-02</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/solana-privacy-rings" target="_blank" rel="noopener">Introducing Solana Privacy Rings</a><span class="muted small"> — 2026-11-10</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/parsed-events-scan" target="_blank" rel="noopener">Introducing the Parsed Events Scan API</a><span class="muted small"> — 2026-11-03</span></div><div class="newsrow"><a href="https://www.helius.dev/blog/agave-v4-4" target="_blank" rel="noopener">Agave 4.4 Update: All You Need to Know</a><span class="muted small"> — 2026-10-28</span></div></div>
 </section>
-<footer>Solbeat Pulse · generated 2027-01-02T06:00:39Z · refreshes every 30 min ·
+<footer>Solbeat Pulse · generated 2027-01-02T06:31:14Z · refreshes every 30 min ·
   sentiment is an experimental heuristic, not financial advice</footer>
 </div>
 <script>
