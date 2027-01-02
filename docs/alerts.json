@@ -1,9 +1,14 @@
 {
  "schema_version": "1.0",
- "generated_at": "2027-01-02T01:54:56Z",
+ "generated_at": "2027-01-02T02:25:21Z",
  "status": "ok",
  "active_count": 0,
  "anomalies": [],
  "incidents": [],
- "source_failures": []
+ "source_failures": [
+  {
+   "source": "github",
+   "error": "https://api.github.com/repos/anza-xyz/agave/releases/latest: HTTP Error 403: rate limit exceeded"
+  }
+ ]
 }
