@@ -1,23 +1,11 @@
 {
  "schema_version": "1.0",
- "generated_at": "2027-01-02T03:26:36Z",
+ "generated_at": "2027-01-02T03:58:04Z",
  "status": "ok",
  "active_count": 0,
  "anomalies": [],
  "incidents": [],
  "source_failures": [
-  {
-   "source": "coingecko",
-   "error": "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=60&interval=daily: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "coingecko_xstocks",
-   "error": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=xstocks-ecosystem&per_page=250: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "github",
-   "error": "https://api.github.com/repos/anza-xyz/agave/releases/latest: HTTP Error 403: rate limit exceeded"
-  },
   {
    "source": "sentiment",
    "error": "https://api.coingecko.com/api/v3/coins/solana?localization=false&tickers=false&market_data=false&community_data=true&developer_data=false: HTTP Error 429: Too Many Requests"
